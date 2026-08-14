@@ -1,0 +1,66 @@
+[
+  {
+    "id": "premonetal",
+    "orden": 1,
+    "titulo": "Antes de la moneda",
+    "rango": "s. VIII - c. 300 a. C.",
+    "sumario": "Roma pasa medio milenio sin acunar. El valor se mide en cabezas de ganado y despues en bronce pesado a peso: primero informe, luego en lingotes marcados por el Estado.",
+    "texto": "Durante los primeros cuatro siglos y medio de su historia Roma no tuvo moneda. La palabra que hoy usamos para el dinero lo delata: pecunia viene de pecus, el ganado, porque la unidad de cuenta arcaica era la res. Las multas de las XII Tablas todavia se expresan en bueyes y ovejas. Cuando el bronce sustituye al ganado, no lo hace en forma de moneda sino de metal a peso: trozos informes que habia que pesar en cada transaccion. El salto siguiente, los lingotes fundidos con un tipo en relieve, es ya una declaracion politica: alguien garantiza el metal y firma esa garantia con una imagen."
+  },
+  {
+    "id": "aes-grave",
+    "orden": 2,
+    "titulo": "El bronce fundido",
+    "rango": "c. 280 - 210 a. C.",
+    "sumario": "El aes grave: monedas redondas coladas en molde, enormes y pesadisimas, con un sistema de valores legible a simple vista mediante puntos y letras.",
+    "texto": "Hacia 280 a. C. Roma empieza a producir piezas circulares fundidas en molde, no acunadas: el aes grave. El as pesaba en origen una libra romana, unos 324 gramos, y sus divisores se leian sin saber leer, porque el valor iba marcado con puntos: seis unciae hacen un semis, cuatro un triens, tres un quadrans, dos un sextans, una la uncia. Cada denominacion lleva ademas su propia divinidad en el anverso, de modo que la serie completa es un pequeno panteon ordenado por valor. Todas comparten el mismo reverso, la proa de nave, que es la marca de identidad de Roma frente a las cecas griegas de Italia."
+  },
+  {
+    "id": "plata-arcaica",
+    "orden": 3,
+    "titulo": "La plata antes del denario",
+    "rango": "c. 310 - 212 a. C.",
+    "sumario": "Para comerciar con el sur griego Roma necesita plata. Nacen los didracmas romano-campanos, el quadrigatus y el victoriatus, monedas romanas con gramatica griega.",
+    "texto": "El bronce pesado servia dentro del Lacio, pero era inutil para tratar con las ciudades griegas del sur de Italia, acostumbradas a la plata. Roma responde acunando didracmas de patron griego, probablemente en Campania, con la leyenda ROMANO y luego ROMA. Son monedas romanas escritas en un idioma visual ajeno, y en ellas aparece por primera vez la iconografia fundacional de la ciudad. La serie culmina en el quadrigatus, con Jupiter en cuadriga, y en el victoriatus, pensado para pagar fuera de Italia. La Segunda Guerra Punica se llevo por delante todo el sistema."
+  },
+  {
+    "id": "denario",
+    "orden": 4,
+    "titulo": "La reforma del denario",
+    "rango": "c. 211 a. C.",
+    "sumario": "En plena guerra contra Anibal, Roma rehace su moneda entera y crea el denario: la pieza de plata que sostendra el Mediterraneo durante cuatro siglos y medio.",
+    "texto": "Hacia 211 a. C., con Anibal en Italia y el sistema anterior arruinado por las devaluaciones de guerra, Roma reconstruye su moneda desde cero. Aparece el denario, unos 4,5 gramos de plata casi pura, con sus divisores quinario y sestercio, y con una marca de valor explicita: la X que dice que vale diez ases. El tipo es rigidamente fijo: cabeza de Roma con casco alado en el anverso, los Dioscuros al galope en el reverso. Esa uniformidad no es falta de imaginacion, es una decision: la moneda representa al Estado, no a quien la firma. Tardara casi un siglo en romperse."
+  },
+  {
+    "id": "mitos-republica",
+    "orden": 5,
+    "titulo": "El mito como apellido",
+    "rango": "c. 137 - 60 a. C.",
+    "sumario": "Los magistrados monetales descubren que el reverso es un espacio publicitario y empiezan a poner en el la mitologia de su propia familia.",
+    "texto": "A partir de mediados del siglo II a. C. los tresviri monetales, magistrados jovenes al principio de su carrera, dejan de repetir a los Dioscuros y empiezan a elegir tema. Lo que eligen casi siempre es un mito que legitima a su propia gens: el pastor que crio a los gemelos, el rey sabino del que dicen descender, la diosa de su ciudad de origen. El resultado es la mejor coleccion de mitologia romana ilustrada que conservamos, y tambien el momento en que la moneda deja de hablar de Roma para empezar a hablar de romanos concretos. El paso siguiente, poner la cara de uno mismo, ya solo es cuestion de tiempo."
+  },
+  {
+    "id": "propaganda",
+    "orden": 6,
+    "titulo": "La moneda como arma",
+    "rango": "c. 82 - 44 a. C.",
+    "sumario": "Sila, Pompeyo y Cesar convierten la ceca en instrumento personal. En 44 a. C. se cruza la ultima linea: el retrato de un romano vivo.",
+    "texto": "Cuando los generales empiezan a pagar ejercitos propios, la moneda deja de emitirse solo en Roma y bajo control del Senado: viaja con las legiones. Sila acuna con su nombre y su titulo de imperator, Pompeyo se hace acunar por sus hijos, y Cesar monta una ceca movil que cruza el Rubicon con el. Sus tipos ya no argumentan desde el mito familiar sino desde el poder presente. En febrero de 44 a. C., con Cesar nombrado dictador perpetuo, aparece lo que ningun romano vivo habia tenido nunca: su propio rostro en el dinero de la Republica. Un mes despues lo mataban."
+  },
+  {
+    "id": "guerras-civiles",
+    "orden": 7,
+    "titulo": "Las guerras civiles",
+    "rango": "44 - 31 a. C.",
+    "sumario": "Cada faccion acuna su version de los hechos. El asesinato de Cesar, la flota de Sexto Pompeyo y las legiones de Marco Antonio dejan las monedas mas explicitas de la Antiguedad.",
+    "texto": "Entre la muerte de Cesar y Accio, la moneda funciona como el unico medio de comunicacion que llega simultaneamente a todos los ejercitos. Bruto acuna la pieza politica mas descarada que se conserva de la Antiguedad: su propio retrato al lado de dos punales y la fecha del magnicidio. Sexto Pompeyo reivindica el mar y a Neptuno desde Sicilia. Marco Antonio emite en Grecia una montana de plata rebajada para pagar a treinta legiones, moneda por moneda, unidad por unidad. Y Octavio empieza a firmarse como hijo de un dios."
+  },
+  {
+    "id": "augusto",
+    "orden": 8,
+    "titulo": "El sistema de Augusto",
+    "rango": "27 a. C. - 14 d. C.",
+    "sumario": "La reforma de c. 23 a. C. ordena por primera vez oro, plata y bronce en un solo sistema coherente, y fija el lenguaje visual que el Imperio usara trescientos anios.",
+    "texto": "Augusto hereda un caos monetario y lo convierte en un sistema. Hacia 23 a. C. quedan articuladas todas las denominaciones en una sola escala: el aureo de oro vale veinticinco denarios de plata, el denario cuatro sestercios, el sestercio dos dupondios, el dupondio dos ases, el as cuatro cuadrantes. La novedad tecnica es el oricalco, un laton amarillo que distingue de un vistazo el sestercio y el dupondio del cobre rojizo del as. La novedad politica es mas profunda: los tipos ya no celebran gestas de familia sino los pilares del nuevo regimen, la piedad, la victoria sin sangre, la paz y la sucesion. El Principado se explica a si mismo en la palma de la mano."
+  }
+]

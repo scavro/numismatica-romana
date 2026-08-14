@@ -1,0 +1,206 @@
+[
+  {
+    "id": "didracma-marte-caballo",
+    "nombre": "Didracma romano-campano de Marte",
+    "bloque": "plata-arcaica",
+    "denominacion": "Didracma",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 7.3,
+    "diametroMm": 20,
+    "fecha": { "desde": -320, "hasta": -300, "texto": "c. 320 - 300 a. C." },
+    "ceca": "Campania, probablemente Neapolis",
+    "autoridad": "Republica romana",
+    "anverso": {
+      "descripcion": "Cabeza de Marte joven a izquierda, imberbe, tocada con casco corintio adornado con cimera. El estilo del grabado es plenamente griego, obra de talleres campanos que trabajaban para Roma."
+    },
+    "reverso": {
+      "descripcion": "Cabeza de caballo a derecha sobre linea de suelo, con la crin trenzada; detras, una espiga de trigo. En el campo, la leyenda que identifica al emisor.",
+      "leyenda": "ROMANO",
+      "leyendaTraducida": "De los romanos"
+    },
+    "mito": {
+      "titulo": "Marte, padre de la ciudad",
+      "texto": "Para los romanos Marte no era solo el dios de la guerra sino el padre biologico de Romulo y Remo, engendrados con la vestal Rea Silvia. Esa paternidad convertia a Roma en pueblo literalmente descendiente del dios, y explica por que Marte ocupa en el calendario romano el primer mes del anio antiguo, martius, cuando se abria la campana militar. La cabeza de caballo del reverso remite al mismo campo simbolico: el animal de la guerra y del prestigio aristocratico, y probablemente tambien un guino a Cartago, que lo usaba como emblema."
+    },
+    "significado": "Es la primera plata romana propiamente dicha y una pieza de identidad ambigua: la fabrica, el peso y el estilo son griegos, pero la leyenda dice ROMANO, es decir, declara de quien es el dinero. Documenta el momento en que Roma, duena ya de Campania tras las guerras samnitas, necesita un instrumento de pago aceptable en el circuito comercial del sur de Italia y decide adaptarse al patron ajeno en lugar de imponer el propio.",
+    "variantes": "Existen emisiones muy proximas con espiga en distinta posicion y sin ella. Se recoge la variante mayoritaria con espiga.",
+    "referencias": { "rrc": "RRC 13/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-13.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/didracma-marte-caballo/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-13.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de plata con cabeza de Marte joven con casco corintio de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/didracma-marte-caballo/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-13.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata con cabeza de caballo y espiga de trigo, leyenda ROMANO"
+      }
+    },
+    "etiquetas": ["plata", "didracma", "Marte", "romano-campano", "caballo"],
+    "revision": "verificada"
+  },
+  {
+    "id": "didracma-hercules-loba",
+    "nombre": "Didracma de Hercules y la loba",
+    "bloque": "plata-arcaica",
+    "denominacion": "Didracma",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 7.2,
+    "diametroMm": 20,
+    "fecha": { "desde": -269, "hasta": -266, "texto": "c. 269 - 266 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana",
+    "anverso": {
+      "descripcion": "Cabeza de Hercules joven a derecha, con la piel del leon anudada al cuello y la clava apoyada sobre el hombro, asomando tras la nuca."
+    },
+    "reverso": {
+      "descripcion": "La loba a derecha, con la cabeza vuelta hacia atras, amamantando a los gemelos Romulo y Remo, que se agarran a sus ubres. En exergo, la leyenda del emisor.",
+      "leyenda": "ROMANO",
+      "leyendaTraducida": "De los romanos"
+    },
+    "mito": {
+      "titulo": "La loba y los gemelos",
+      "texto": "Amulio habia usurpado el trono de Alba Longa a su hermano Numitor y obligo a la hija de este, Rea Silvia, a hacerse vestal para que no tuviera descendencia. Marte la dejo encinta igualmente y nacieron Romulo y Remo, a quienes el usurpador mando arrojar al Tiber. La cesta encallo al pie del Palatino, junto a una higuera llamada Ruminal, y una loba bajo a amamantarlos hasta que los encontro el pastor Fastulo. La escena es el acto fundacional de la identidad romana: una ciudad criada por una fiera y fundada por un hijo de dios."
+    },
+    "significado": "Es la primera aparicion en moneda del mito fundacional de Roma, y llega en un momento muy concreto: hacia 269 a. C., cuando Roma acaba de completar la conquista de Italia peninsular y empieza a acunar plata en la propia ciudad. La moneda deja de imitar a Grecia en el contenido y pasa a contar la historia propia. Todo el repertorio mitologico republicano posterior arranca aqui.",
+    "variantes": "Se conocen ejemplares con pequenas diferencias en la posicion de la clava y en el trazado de la higuera. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 20/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-20.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/didracma-hercules-loba/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-20.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de plata con cabeza de Hercules joven con piel de leon y clava al hombro"
+      },
+      "reverso": {
+        "src": "/assets/monedas/didracma-hercules-loba/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-20.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata con la loba amamantando a Romulo y Remo, leyenda ROMANO"
+      }
+    },
+    "etiquetas": ["plata", "didracma", "loba", "Romulo y Remo", "Hercules", "fundacion"],
+    "revision": "verificada"
+  },
+  {
+    "id": "quadrigatus",
+    "nombre": "Quadrigatus de Jupiter en cuadriga",
+    "bloque": "plata-arcaica",
+    "denominacion": "Quadrigatus (didracma)",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 6.8,
+    "diametroMm": 22,
+    "fecha": { "desde": -225, "hasta": -212, "texto": "c. 225 - 212 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Busto juvenil bifronte laureado, con dos rostros imberbes unidos por la nuca mirando en direcciones opuestas. Se identifica habitualmente con los Dioscuros representados como cabeza jano."
+    },
+    "reverso": {
+      "descripcion": "Jupiter de pie en una cuadriga a derecha, blandiendo el rayo con la mano derecha y sosteniendo el cetro con la izquierda; a las riendas, Victoria conduciendo los cuatro caballos. Debajo, la leyenda en tablilla en relieve.",
+      "leyenda": "ROMA",
+      "leyendaTraducida": "Roma"
+    },
+    "mito": {
+      "titulo": "Jupiter Optimo Maximo, el que decide la victoria",
+      "texto": "Jupiter no es solo el rey de los dioses: en la practica religiosa romana es el garante del pacto entre la ciudad y lo divino. Su templo del Capitolio era el punto final del desfile triunfal, donde el general vencedor depositaba los laureles y, con el rostro pintado de rojo, se presentaba momentaneamente como imagen viva del dios. Que sea Victoria quien conduzca sus caballos expresa una teologia politica muy concreta: la victoria no se conquista, se concede, y quien la concede es Jupiter."
+    },
+    "significado": "Es la ultima gran moneda romana antes del denario y la que da nombre al periodo. Su reverso inaugura el motivo del carro triunfal que dominara la plata romana durante mas de un siglo. La serie se emitio en volumenes enormes para financiar la Segunda Guerra Punica y se degrado progresivamente en peso y ley conforme la guerra se hacia insostenible, hasta obligar a la reforma de 211 a. C.",
+    "variantes": "Hay ejemplares con la leyenda ROMA incusa y otros en relieve sobre tablilla. Se recoge la variante mayoritaria en relieve.",
+    "referencias": { "rrc": "RRC 28/3" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-28.3",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/quadrigatus/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-28.3",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de plata con busto juvenil bifronte laureado de los Dioscuros"
+      },
+      "reverso": {
+        "src": "/assets/monedas/quadrigatus/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-28.3",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata con Jupiter lanzando el rayo en cuadriga conducida por Victoria"
+      }
+    },
+    "etiquetas": ["plata", "quadrigatus", "Jupiter", "Victoria", "cuadriga", "guerra punica"],
+    "revision": "verificada"
+  },
+  {
+    "id": "victoriatus",
+    "nombre": "Victoriato",
+    "bloque": "plata-arcaica",
+    "denominacion": "Victoriato",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.4,
+    "diametroMm": 17,
+    "fecha": { "desde": -211, "hasta": -170, "texto": "c. 211 - 170 a. C." },
+    "ceca": "Roma y cecas itinerantes",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Jupiter a derecha, barbada y de rasgos severos, sin marca de valor. La ausencia de marca es significativa: el victoriato no formaba parte de la escala del denario."
+    },
+    "reverso": {
+      "descripcion": "Victoria de pie a derecha coronando con una guirnalda un trofeo formado por casco, coraza y armas colgadas de un tronco. En exergo, la leyenda.",
+      "leyenda": "ROMA",
+      "leyendaTraducida": "Roma"
+    },
+    "mito": {
+      "titulo": "Victoria y el trofeo",
+      "texto": "Victoria es la traduccion romana de la Nike griega, y su gesto habitual es coronar: no combate, sanciona. El trofeo que corona no es un objeto decorativo sino un rito real. Tras una batalla ganada, los vencedores colgaban de un tronco de arbol desmochado las armas capturadas al enemigo y lo dejaban en pie sobre el campo, consagrado a los dioses. La escena de la moneda congela ese momento: no la lucha, sino la senal que queda cuando la lucha ha terminado."
+    },
+    "significado": "El victoriato es una rareza conceptual: moneda romana de plata sin marca de valor, con peso y ley distintos del denario, pensada sobre todo para circular fuera del sistema romano, en el norte de Italia, Iliria y el mundo galo. Es dinero para tratar con extranjeros. Su nombre pasa despues al lenguaje comun y el propio tipo reaparecera en el quinario del siglo I a. C.",
+    "variantes": "Las emisiones posteriores llevan marcas de ceca y simbolos de control muy variados. Se recoge el tipo anonimo mayoritario.",
+    "referencias": { "rrc": "RRC 44/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-44.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/victoriatus/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-44.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de plata con cabeza laureada y barbada de Jupiter de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/victoriatus/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-44.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata con Victoria coronando un trofeo de armas, leyenda ROMA"
+      }
+    },
+    "etiquetas": ["plata", "victoriato", "Jupiter", "Victoria", "trofeo"],
+    "revision": "verificada"
+  }
+]

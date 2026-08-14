@@ -1,0 +1,375 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CoinViewer from "../components/CoinViewer.astro";
+import { monedaPorId, monedas } from "../lib/monedas";
+
+const ejemplo = monedaPorId("pompeius-fostlus-loba") ?? monedas[0]!;
+
+const partes = [
+  {
+    id: "tipo",
+    nombre: "Tipo",
+    texto:
+      "La imagen principal de la cara. Es lo que primero identifica la pieza y lo que los catalogos usan para clasificarla."
+  },
+  {
+    id: "leyenda",
+    nombre: "Leyenda",
+    texto:
+      "El texto, casi siempre abreviado. Puede rodear el tipo, cruzar el campo o alojarse en el exergo. Los romanos escribian sin espacios ni puntuacion moderna, con interpuncion en forma de punto medio."
+  },
+  {
+    id: "campo",
+    nombre: "Campo",
+    texto:
+      "La superficie lisa alrededor del tipo. Aloja marcas de valor, letras y simbolos de control que identificaban el lote de produccion."
+  },
+  {
+    id: "exergo",
+    nombre: "Exergo",
+    texto:
+      "La franja inferior separada por una linea horizontal. Es donde suele ir el nombre del emisor o la ceca, y en las monedas mas politicas, la fecha."
+  },
+  {
+    id: "canto",
+    nombre: "Canto",
+    texto:
+      "El borde lateral. Los denarios serrados republicanos lo llevan dentado, con muescas practicadas en el cospel antes de acunar."
+  },
+  {
+    id: "marca",
+    nombre: "Marca de valor",
+    texto:
+      "El signo que declara cuanto vale la pieza: X, V, IIS, I o los globulos del bronce fraccionario."
+  }
+];
+
+const pasos = [
+  {
+    titulo: "1. Se prepara el cospel",
+    texto:
+      "Un disco de metal en bruto, obtenido por colada en molde o cortado de una barra. Su peso se ajustaba limando, a veces uno a uno, para respetar el patron oficial."
+  },
+  {
+    titulo: "2. Se graban los cunos",
+    texto:
+      "Dos troqueles de metal endurecido con el tipo grabado en hueco y al reves. El del anverso iba fijo en el yunque; el del reverso, suelto en la mano del operario."
+  },
+  {
+    titulo: "3. Se golpea",
+    texto:
+      "El cospel, a menudo calentado para ablandarlo, se coloca entre ambos cunos y se golpea el superior con un mazo. Un solo golpe bien dado bastaba; dos golpes mal alineados producen las dobles acunaciones que hoy delatan el proceso."
+  },
+  {
+    titulo: "4. Se agota el cuno",
+    texto:
+      "El cuno movil se rompia mucho antes que el fijo, por eso hay muchos mas reversos distintos que anversos. Estudiar que cunos comparten monedas permite reconstruir el orden y el volumen de una emision entera."
+  }
+];
+---
+
+<BaseLayout
+  titulo="Como se lee una moneda | Numismatica Romana"
+  descripcion="Anatomia de una moneda romana: anverso, reverso, leyenda, campo, exergo y marca de valor, y como se fabricaba."
+>
+  <header class="cabecera">
+    <p class="nr-eyebrow">Metodo</p>
+    <h1 class="cabecera__titulo">Como se lee una moneda romana</h1>
+    <p class="nr-lede">
+      Una moneda antigua es un documento comprimido. Sabiendo donde mirar, en veinte milimetros
+      caben quien la emitio, cuando, con que autoridad y que queria que pensaras.
+    </p>
+  </header>
+
+  <section class="diagrama">
+    <figure class="diagrama__figura">
+      <svg viewBox="0 0 440 440" role="img" aria-labelledby="titulo-diagrama">
+        <title id="titulo-diagrama">
+          Diagrama de las partes de una moneda romana: tipo, leyenda, campo, exergo, marca de
+          valor y canto
+        </title>
+
+        <defs>
+          <radialGradient id="metal" cx="38%" cy="30%" r="80%">
+            <stop offset="0%" stop-color="#c3cad0" stop-opacity="0.55" />
+            <stop offset="60%" stop-color="#c3cad0" stop-opacity="0.22" />
+            <stop offset="100%" stop-color="#000" stop-opacity="0.5" />
+          </radialGradient>
+        </defs>
+
+        <circle cx="220" cy="220" r="150" fill="url(#metal)" stroke="rgba(195,202,208,0.5)" stroke-width="2" />
+        <circle cx="220" cy="220" r="150" fill="none" stroke="rgba(201,162,39,0.55)" stroke-width="6" data-parte="canto" />
+        <circle cx="220" cy="220" r="132" fill="none" stroke="rgba(195,202,208,0.28)" stroke-width="1.5" />
+
+        <!-- Tipo -->
+        <g data-parte="tipo">
+          <circle cx="220" cy="205" r="62" fill="rgba(201,162,39,0.13)" stroke="rgba(201,162,39,0.6)" stroke-width="1.5" />
+          <text x="220" y="210" text-anchor="middle" font-size="15" fill="#e2c469" font-family="Georgia, serif">
+            TIPO
+          </text>
+        </g>
+
+        <!-- Leyenda circular -->
+        <g data-parte="leyenda">
+          <path id="arco-leyenda" d="M 220 220 m -118 0 a 118 118 0 1 1 236 0" fill="none" />
+          <text font-size="19" fill="#dde2e6" font-family="Georgia, serif" letter-spacing="6">
+            <textPath href="#arco-leyenda" startOffset="50%" text-anchor="middle">LEYENDA</textPath>
+          </text>
+        </g>
+
+        <!-- Marca de valor -->
+        <g data-parte="marca">
+          <text x="318" y="212" text-anchor="middle" font-size="26" fill="#e2c469" font-family="Georgia, serif">
+            X
+          </text>
+        </g>
+
+        <!-- Campo -->
+        <g data-parte="campo">
+          <circle cx="128" cy="248" r="5" fill="rgba(195,202,208,0.6)" />
+          <text x="112" y="278" text-anchor="middle" font-size="12" fill="#8a7d6c" font-family="Georgia, serif">
+            campo
+          </text>
+        </g>
+
+        <!-- Exergo -->
+        <g data-parte="exergo">
+          <line x1="146" y1="298" x2="294" y2="298" stroke="rgba(201,162,39,0.6)" stroke-width="1.5" />
+          <text x="220" y="326" text-anchor="middle" font-size="18" fill="#dde2e6" font-family="Georgia, serif" letter-spacing="4">
+            EXERGO
+          </text>
+        </g>
+      </svg>
+      <figcaption class="nr-meta">
+        Esquema de un denario republicano tipo. Pasa el raton o toca cada parte de la lista.
+      </figcaption>
+    </figure>
+
+    <ul class="partes" data-partes>
+      {
+        partes.map((parte) => (
+          <li>
+            <button type="button" class="parte" data-objetivo={parte.id}>
+              <span class="parte__nombre">{parte.nombre}</span>
+              <span class="parte__texto">{parte.texto}</span>
+            </button>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="nr-section anverso-reverso">
+    <div>
+      <p class="nr-eyebrow">La regla basica</p>
+      <h2 class="seccion__titulo">Anverso y reverso no son cara y cruz</h2>
+      <p class="nr-prose">
+        El anverso es la cara golpeada por el cuno fijo, el que iba encastrado en el yunque, y
+        lleva siempre el tipo de mayor jerarquia: una divinidad, la personificacion de Roma y,
+        desde el siglo I a. C., un retrato. El reverso es la cara del cuno movil, el que sujetaba
+        el operario y se rompia con frecuencia.
+      </p>
+      <p class="nr-prose">
+        Esa diferencia tecnica tiene una consecuencia historica enorme. Como el anverso cambiaba
+        poco y el reverso cambiaba constantemente, todo el discurso politico de la moneda
+        republicana se concentro en el reverso. Ahi es donde los magistrados metieron sus mitos
+        familiares, sus antepasados y sus obras publicas.
+      </p>
+      <p class="nr-prose">
+        Prueba a girar la moneda de la derecha: puedes arrastrarla o pulsarla, y la luz sigue al
+        puntero para revelar el relieve como haria un flexo sobre la mesa de un gabinete.
+      </p>
+    </div>
+    <CoinViewer moneda={ejemplo} tamano={300} />
+  </section>
+
+  <section class="nr-section">
+    <p class="nr-eyebrow">Fabricacion</p>
+    <h2 class="seccion__titulo">Como se hacia una moneda acunada</h2>
+    <ol class="pasos">
+      {
+        pasos.map((paso) => (
+          <li class="paso">
+            <h3 class="paso__titulo">{paso.titulo}</h3>
+            <p class="paso__texto">{paso.texto}</p>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="nr-prose">
+      El aes grave es la excepcion: con piezas de un cuarto de kilo no hay martillo que valga, y
+      se fundian en moldes. Por eso su superficie es porosa, sus bordes redondeados y su relieve
+      mucho mas blando que el de un denario.
+    </p>
+  </section>
+</BaseLayout>
+
+<style>
+  .cabecera {
+    padding-block: clamp(16px, 3vw, 32px) 8px;
+  }
+
+  .cabecera__titulo {
+    font-size: clamp(1.8rem, 4.4vw, 2.8rem);
+    margin-bottom: 16px;
+  }
+
+  .diagrama {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(24px, 5vw, 56px);
+    align-items: start;
+    margin-block: clamp(30px, 5vw, 54px);
+  }
+
+  @media (max-width: 880px) {
+    .diagrama {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .diagrama__figura {
+    margin: 0;
+    display: grid;
+    gap: 12px;
+    justify-items: center;
+  }
+
+  .diagrama svg {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .diagrama svg [data-parte] {
+    transition: opacity 0.25s ease;
+  }
+
+  .diagrama svg[data-resaltando="true"] [data-parte] {
+    opacity: 0.2;
+  }
+
+  .diagrama svg [data-parte][data-activo="true"] {
+    opacity: 1;
+  }
+
+  .partes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1px;
+    background: var(--nr-border);
+    border-block: 1px solid var(--nr-border);
+  }
+
+  .parte {
+    display: grid;
+    gap: 4px;
+    width: 100%;
+    text-align: left;
+    padding: 15px 12px 15px 4px;
+    background: var(--nr-bg);
+    border: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    transition: background 0.2s ease, padding-left 0.2s ease;
+  }
+
+  .parte:hover,
+  .parte:focus-visible {
+    background: var(--nr-surface);
+    padding-left: 12px;
+  }
+
+  .parte__nombre {
+    font-family: var(--nr-font-display);
+    font-size: 1rem;
+    color: var(--nr-gold-soft);
+  }
+
+  .parte__texto {
+    font-size: 0.9rem;
+    color: var(--nr-text-soft);
+  }
+
+  .anverso-reverso {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: clamp(24px, 5vw, 56px);
+    align-items: center;
+  }
+
+  @media (max-width: 880px) {
+    .anverso-reverso {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .seccion__titulo {
+    font-size: clamp(1.4rem, 3.2vw, 2rem);
+    margin-bottom: 16px;
+  }
+
+  .pasos {
+    list-style: none;
+    margin: 26px 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: clamp(16px, 3vw, 28px);
+  }
+
+  .paso {
+    padding-top: 16px;
+    border-top: 2px solid var(--nr-gold-dim);
+  }
+
+  .paso__titulo {
+    font-size: 1rem;
+    margin-bottom: 8px;
+  }
+
+  .paso__texto {
+    font-size: 0.92rem;
+    color: var(--nr-text-soft);
+    margin: 0;
+  }
+</style>
+
+<script>
+  const svg = document.querySelector<SVGSVGElement>(".diagrama svg");
+  const lista = document.querySelector<HTMLElement>("[data-partes]");
+
+  if (svg && lista) {
+    const limpiar = () => {
+      svg.removeAttribute("data-resaltando");
+      for (const nodo of svg.querySelectorAll("[data-parte]")) {
+        nodo.removeAttribute("data-activo");
+      }
+    };
+
+    const resaltar = (id: string) => {
+      svg.setAttribute("data-resaltando", "true");
+      for (const nodo of svg.querySelectorAll("[data-parte]")) {
+        if (nodo.getAttribute("data-parte") === id) {
+          nodo.setAttribute("data-activo", "true");
+        } else {
+          nodo.removeAttribute("data-activo");
+        }
+      }
+    };
+
+    for (const boton of lista.querySelectorAll<HTMLButtonElement>(".parte")) {
+      const objetivo = boton.dataset.objetivo;
+      if (!objetivo) continue;
+      boton.addEventListener("pointerenter", () => resaltar(objetivo));
+      boton.addEventListener("focus", () => resaltar(objetivo));
+      boton.addEventListener("pointerleave", limpiar);
+      boton.addEventListener("blur", limpiar);
+      boton.addEventListener("click", () => resaltar(objetivo));
+    }
+
+    lista.addEventListener("pointerleave", limpiar);
+  }
+</script>

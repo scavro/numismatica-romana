@@ -1,0 +1,195 @@
+---
+/**
+ * Una cara de moneda.
+ *
+ * Si la fotografia existe en `public/` en el momento del build, se emite un
+ * `<img>`. Si no existe, se emite un facsimil SVG con la forma, el metal y la
+ * leyenda reales de la pieza, de modo que el catalogo es legible y utilizable
+ * antes de tener las fotografias. Ambos casos alimentan igual al shader de
+ * relieve.
+ *
+ * El facsimil no imita el tipo: no dibuja la loba ni a Jupiter, porque
+ * inventar la imagen de una moneda seria justo lo contrario de lo que hace un
+ * catalogo. Reproduce lo que si es objetivo: el modulo, el metal, la leyenda
+ * y la marca de valor.
+ */
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import type { Imagen } from "../lib/schemas/coin.schema";
+
+type Props = {
+  imagen: Imagen;
+  metal: string;
+  leyenda?: string | undefined;
+  denominacion: string;
+  cara: "anverso" | "reverso";
+  forma?: "disco" | "lingote";
+};
+
+const { imagen, metal, leyenda, denominacion, cara, forma = "disco" } = Astro.props;
+
+const rutaEnDisco = join(process.cwd(), "public", imagen.src);
+const hayFoto = existsSync(rutaEnDisco);
+
+const colorMetal = `var(--metal-${metal}, #b9a179)`;
+
+// Una marca de valor es un signo corto: X, V, I, S, IIS o globulos.
+const leyendaLimpia = leyenda?.trim() ?? "";
+const marcaDeValor = /^[XVIS·]{1,4}$/.test(leyendaLimpia) ? leyendaLimpia : null;
+
+const denominacionCorta = denominacion.replace(/\s*\(.*\)\s*/, "").trim();
+
+// Si la marca de valor ocupa el centro, el borde lleva la denominacion; si no,
+// lleva la leyenda, que es lo que de verdad esta escrito en la pieza.
+const textoBorde = (marcaDeValor ? denominacionCorta : leyendaLimpia || denominacionCorta)
+  .replace(/\s*\/\s*/g, " · ")
+  .toUpperCase()
+  .slice(0, 42);
+
+const uid = `${cara}-${imagen.src.split("/").at(-2) ?? "x"}`;
+---
+
+{
+  hayFoto ? (
+    <img
+      class="coin-face__img"
+      src={imagen.src}
+      alt={imagen.alt}
+      loading="lazy"
+      decoding="async"
+      draggable="false"
+    />
+  ) : (
+    <svg
+      class="coin-face__img coin-face__facsimil"
+      viewBox="0 0 400 400"
+      role="img"
+      aria-label={`Facsimil esquematico, sin fotografia todavia. ${imagen.alt}`}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <defs>
+        <radialGradient id={`disco-${uid}`} cx="38%" cy="30%" r="78%">
+          <stop offset="0%" stop-color={colorMetal} stop-opacity="0.95" />
+          <stop offset="55%" stop-color={colorMetal} stop-opacity="0.55" />
+          <stop offset="100%" stop-color="#000" stop-opacity="0.72" />
+        </radialGradient>
+        <radialGradient id={`hueco-${uid}`} cx="50%" cy="50%" r="50%">
+          <stop offset="70%" stop-color="#000" stop-opacity="0" />
+          <stop offset="100%" stop-color="#000" stop-opacity="0.5" />
+        </radialGradient>
+        <path
+          id={`arco-${uid}`}
+          d="M 200 200 m -150 0 a 150 150 0 1 1 300 0 a 150 150 0 1 1 -300 0"
+          fill="none"
+        />
+      </defs>
+
+      {forma === "lingote" ? (
+        <>
+          <rect x="14" y="70" width="372" height="260" rx="14" fill={`url(#disco-${uid})`} />
+          <rect
+            x="32"
+            y="88"
+            width="336"
+            height="224"
+            rx="8"
+            fill="none"
+            stroke={colorMetal}
+            stroke-opacity="0.45"
+            stroke-width="3"
+          />
+        </>
+      ) : (
+        <>
+          <circle cx="200" cy="200" r="196" fill={`url(#disco-${uid})`} />
+          <circle
+            cx="200"
+            cy="200"
+            r="176"
+            fill="none"
+            stroke={colorMetal}
+            stroke-opacity="0.45"
+            stroke-width="3"
+          />
+          <circle
+            cx="200"
+            cy="200"
+            r="112"
+            fill="none"
+            stroke={colorMetal}
+            stroke-opacity="0.26"
+            stroke-width="1.5"
+          />
+          {Array.from({ length: 72 }, (_, i) => {
+            const a = (i / 72) * Math.PI * 2;
+            return (
+              <circle
+                cx={200 + Math.cos(a) * 187}
+                cy={200 + Math.sin(a) * 187}
+                r="3"
+                fill={colorMetal}
+                fill-opacity="0.4"
+              />
+            );
+          })}
+        </>
+      )}
+
+      {marcaDeValor && (
+        <text
+          x="200"
+          y="200"
+          text-anchor="middle"
+          dominant-baseline="central"
+          font-family="Georgia, 'Times New Roman', serif"
+          font-size="86"
+          letter-spacing="6"
+          fill={colorMetal}
+          fill-opacity="0.9"
+        >
+          {marcaDeValor}
+        </text>
+      )}
+
+      {forma === "lingote" ? (
+        <text
+          x="200"
+          y="356"
+          text-anchor="middle"
+          font-family="Georgia, 'Times New Roman', serif"
+          font-size="24"
+          letter-spacing="4"
+          fill={colorMetal}
+          fill-opacity="0.7"
+        >
+          {textoBorde}
+        </text>
+      ) : (
+        <text
+          font-family="Georgia, 'Times New Roman', serif"
+          font-size="27"
+          letter-spacing="5"
+          fill={colorMetal}
+          fill-opacity="0.78"
+        >
+          <textPath href={`#arco-${uid}`} startOffset="25%" text-anchor="middle">
+            {textoBorde}
+          </textPath>
+        </text>
+      )}
+
+      {forma === "disco" && <circle cx="200" cy="200" r="196" fill={`url(#hueco-${uid})`} />}
+    </svg>
+  )
+}
+
+<style>
+  .coin-face__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+</style>

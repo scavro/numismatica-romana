@@ -1,0 +1,269 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CoinViewer from "../components/CoinViewer.astro";
+import { monedas, bloques, monedasDeBloque } from "../lib/monedas";
+
+const destacada = monedas.find((m) => m.id === "denario-anonimo-dioscuros") ?? monedas[0]!;
+
+const cifras = [
+  { valor: String(monedas.length), etiqueta: "piezas catalogadas" },
+  { valor: String(bloques.length), etiqueta: "etapas del periodo" },
+  { valor: "767", etiqueta: "anios cubiertos" },
+  { valor: "6", etiqueta: "metales y aleaciones" }
+];
+---
+
+<BaseLayout
+  titulo="Numismatica Romana | De la fundacion de Roma a la muerte de Augusto"
+  descripcion="Catalogo divulgativo de la moneda romana entre 753 a. C. y 14 d. C.: tipos, denominaciones, mitos y contexto politico, pieza a pieza."
+>
+  <section class="hero">
+    <div>
+      <p class="nr-eyebrow">753 a. C. — 14 d. C.</p>
+      <h1 class="hero__titulo">La historia de Roma contada en el metal que la pago</h1>
+      <p class="nr-lede">
+        Durante cuatro siglos y medio Roma no tuvo moneda. Cuando por fin la acuno, la convirtio
+        en el medio de comunicacion mas eficaz de la Antiguedad: un objeto que cabe en la mano,
+        circula por todo el Mediterraneo y lleva impreso quien manda y por que.
+      </p>
+      <p class="nr-lede">
+        Este catalogo recorre ese proceso completo, del bronce informe que se pesaba en cada
+        transaccion al sistema de Augusto, deteniendose en los mitos que los romanos eligieron
+        grabar en el dinero.
+      </p>
+      <div class="hero__acciones">
+        <a class="boton boton--principal" href="/catalogo">Ver el catalogo</a>
+        <a class="boton" href="/tipos">Empezar por los tipos de moneda</a>
+      </div>
+    </div>
+
+    <div class="hero__moneda">
+      <CoinViewer moneda={destacada} tamano={300} />
+      <p class="nr-meta hero__pie">{destacada.nombre} · {destacada.fecha.texto}</p>
+    </div>
+  </section>
+
+  <section class="nr-section">
+    <dl class="cifras">
+      {
+        cifras.map((c) => (
+          <div class="cifras__item">
+            <dt class="cifras__valor">{c.valor}</dt>
+            <dd class="cifras__etiqueta">{c.etiqueta}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section class="nr-section">
+    <p class="nr-eyebrow">El recorrido</p>
+    <h2 class="seccion__titulo">Ocho etapas, de la res al aureo</h2>
+    <p class="nr-prose">
+      Cada etapa responde a un problema distinto: como pagar sin moneda, como tratar con los
+      griegos del sur, como financiar una guerra que se pierde, como convencer a treinta legiones
+      de que su general tiene razon.
+    </p>
+
+    <ol class="etapas">
+      {
+        bloques.map((bloque, indice) => {
+          const piezas = monedasDeBloque(bloque.id);
+          return (
+            <li class="etapa">
+              <a href={`/catalogo#${bloque.id}`} class="etapa__enlace">
+                <span class="etapa__numero">{String(indice + 1).padStart(2, "0")}</span>
+                <span class="etapa__cuerpo">
+                  <span class="etapa__cabecera">
+                    <h3 class="etapa__titulo">{bloque.titulo}</h3>
+                    <span class="nr-meta">{bloque.rango}</span>
+                  </span>
+                  <span class="etapa__sumario">{bloque.sumario}</span>
+                  <span class="nr-meta etapa__cuenta">{piezas.length} piezas</span>
+                </span>
+              </a>
+            </li>
+          );
+        })
+      }
+    </ol>
+  </section>
+
+  <section class="nr-section nr-panel">
+    <h3>Una advertencia sobre las variantes</h3>
+    <p>
+      Casi todos los tipos romanos existen en decenas de variantes: la lanza a un lado o a otro,
+      un simbolo de control distinto, una letra en el campo. Este catalogo recoge
+      <strong>solo la variante mayoritaria</strong> de cada tipo, y explica en cada ficha que se ha
+      dejado fuera. Para el detalle exhaustivo estan los enlaces a CRRO y OCRE.
+    </p>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(28px, 5vw, 60px);
+    align-items: center;
+    padding-block: clamp(24px, 5vw, 56px);
+  }
+
+  @media (max-width: 900px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+    .hero__moneda {
+      order: -1;
+    }
+  }
+
+  .hero__titulo {
+    font-size: clamp(2rem, 5.2vw, 3.4rem);
+    margin-bottom: 20px;
+  }
+
+  .hero__moneda {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hero__pie {
+    text-align: center;
+  }
+
+  .hero__acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+  }
+
+  .boton {
+    display: inline-flex;
+    align-items: center;
+    padding: 11px 22px;
+    font-family: var(--nr-font-sans);
+    font-size: 0.76rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--nr-text);
+    border: 1px solid var(--nr-border-strong);
+    border-radius: var(--nr-radius);
+    transition: all 0.25s ease;
+  }
+
+  .boton:hover {
+    border-color: var(--nr-gold);
+    color: var(--nr-gold-soft);
+  }
+
+  .boton--principal {
+    background: linear-gradient(140deg, var(--nr-gold-dim), #6b5514);
+    border-color: transparent;
+    color: #17130a;
+    font-weight: 600;
+  }
+
+  .boton--principal:hover {
+    background: linear-gradient(140deg, var(--nr-gold), var(--nr-gold-dim));
+    color: #17130a;
+  }
+
+  .cifras {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    margin: 0;
+    background: var(--nr-border);
+    border: 1px solid var(--nr-border);
+    border-radius: var(--nr-radius-lg);
+    overflow: hidden;
+  }
+
+  .cifras__item {
+    background: var(--nr-bg);
+    padding: 22px 18px;
+    text-align: center;
+  }
+
+  .cifras__valor {
+    font-family: var(--nr-font-display);
+    font-size: 2rem;
+    color: var(--nr-gold-soft);
+  }
+
+  .cifras__etiqueta {
+    margin: 4px 0 0;
+    font-family: var(--nr-font-sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--nr-text-muted);
+  }
+
+  .seccion__titulo {
+    font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+    margin-bottom: 14px;
+  }
+
+  .etapas {
+    list-style: none;
+    margin: 30px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 1px;
+    background: var(--nr-border);
+    border-block: 1px solid var(--nr-border);
+  }
+
+  .etapa__enlace {
+    display: flex;
+    gap: clamp(14px, 3vw, 28px);
+    padding: 22px 4px;
+    background: var(--nr-bg);
+    text-decoration: none;
+    color: inherit;
+    transition: background 0.25s ease, padding-left 0.25s ease;
+  }
+
+  .etapa__enlace:hover {
+    background: var(--nr-surface);
+    padding-left: 14px;
+  }
+
+  .etapa__numero {
+    font-family: var(--nr-font-mono);
+    font-size: 0.8rem;
+    color: var(--nr-gold-dim);
+    padding-top: 4px;
+  }
+
+  .etapa__cuerpo {
+    display: grid;
+    gap: 6px;
+  }
+
+  .etapa__cabecera {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .etapa__titulo {
+    font-size: 1.15rem;
+  }
+
+  .etapa__sumario {
+    color: var(--nr-text-soft);
+    max-width: 70ch;
+  }
+
+  .etapa__cuenta {
+    color: var(--nr-text-faint);
+  }
+</style>

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "aes-rude",
+    "nombre": "Aes rude",
+    "bloque": "premonetal",
+    "denominacion": "Bronce informe a peso",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": null,
+    "diametroMm": null,
+    "fecha": { "desde": -750, "hasta": -300, "texto": "s. VIII - c. 300 a. C." },
+    "ceca": "Italia central, sin ceca",
+    "autoridad": "Ninguna: metal privado sin garantia publica",
+    "anverso": {
+      "descripcion": "Fragmento de bronce sin forma definida, de superficie irregular y rugosa, resultado de romper una torta de fundicion. No hay anverso ni reverso: la pieza carece por completo de tipos, leyendas y contorno regular."
+    },
+    "reverso": {
+      "descripcion": "Identica a la otra cara. La ausencia total de imagen es precisamente el dato historico: se trata de metal medido, no de moneda emitida, y su valor se establecia pesandolo en cada transaccion."
+    },
+    "mito": {
+      "titulo": "Pecus, pecunia: cuando el dinero era ganado",
+      "texto": "La palabra latina para el dinero, pecunia, deriva de pecus, ganado. No es una metafora poetica sino un fosil linguistico: en la Roma arcaica el patrimonio se contaba en cabezas de ganado y las multas de la Ley de las XII Tablas se tasaban en bueyes y ovejas. La tradicion atribuia a Servio Tulio la primera marca sobre el bronce, y aunque hoy sabemos que esa cronologia es legendaria, conserva un nucleo cierto: el paso del ganado al metal fue recordado por los romanos como un acto fundacional de su vida civica."
+    },
+    "significado": "Es el punto cero de la numismatica romana y explica por que no hay monedas de la Roma de los reyes: sencillamente no existian. Durante mas de cuatro siglos el bronce circulo como mercancia pesada, no como moneda contada. Entender el aes rude evita el error mas comun al acercarse al periodo, que es buscar monedas de Romulo o de Numa. La moneda romana no nace con la ciudad: llega con cinco siglos de retraso, cuando Roma ya domina el Lacio y necesita tratar con un mundo mediterraneo que si acuna.",
+    "variantes": "No aplica el concepto de variante: cada pieza es unica por definicion, ya que procede de fracturar tortas de fundicion. Los pesos conservados van de unos pocos gramos a mas de un kilo.",
+    "referencias": { "hn": "Historia Numorum Italy, Aes rude" },
+    "enlacePermanente": null,
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-rude/anverso.webp",
+        "origen": null,
+        "referencia": null,
+        "institucion": "Por asignar",
+        "licencia": "pendiente",
+        "credito": "Pendiente de asignacion",
+        "alt": "Fragmento irregular de bronce antiguo sin ningun tipo acunado, forma de terron"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-rude/reverso.webp",
+        "origen": null,
+        "referencia": null,
+        "institucion": "Por asignar",
+        "licencia": "pendiente",
+        "credito": "Pendiente de asignacion",
+        "alt": "Cara opuesta del mismo fragmento de bronce informe, igualmente sin imagen"
+      }
+    },
+    "etiquetas": ["premonetal", "bronce", "aes rude", "origenes"],
+    "revision": "verificada"
+  },
+  {
+    "id": "ramo-secco",
+    "nombre": "Lingote ramo secco",
+    "bloque": "premonetal",
+    "denominacion": "Lingote fraccionado",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": null,
+    "diametroMm": null,
+    "dimensionesMm": null,
+    "fecha": { "desde": -600, "hasta": -300, "texto": "s. VI - IV a. C." },
+    "ceca": "Etruria y valle del Po",
+    "autoridad": "Comunidades de Italia central y septentrional",
+    "anverso": {
+      "descripcion": "Superficie de lingote plano recorrida por un nervio central del que salen ramificaciones transversales, un dibujo que recuerda a una rama seca y que da nombre al tipo. La pieza aparece casi siempre fracturada, porque el relieve marcaba las lineas de rotura."
+    },
+    "reverso": {
+      "descripcion": "Cara lisa o con el mismo motivo ramificado mas tosco. No hay tipos figurativos ni leyendas de ninguna clase."
+    },
+    "mito": null,
+    "significado": "El ramo secco es el eslabon intermedio entre el metal informe y el lingote garantizado por el Estado. Su relieve no es decorativo sino funcional: facilita partir la pieza en fracciones aproximadamente iguales, es decir, resuelve el problema del cambio antes de que exista la idea de denominacion. Circulaba por Etruria y el norte de Italia, y su presencia en depositos junto a aes rude demuestra que ambos sistemas convivieron durante generaciones.",
+    "variantes": "El patron ramificado varia mucho de un taller a otro. Se recoge aqui el tipo generico, sin entrar en las clasificaciones regionales por densidad de nervaduras.",
+    "referencias": { "hn": "Historia Numorum Italy 1 ss." },
+    "enlacePermanente": null,
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/ramo-secco/anverso.webp",
+        "origen": null,
+        "referencia": null,
+        "institucion": "Por asignar",
+        "licencia": "pendiente",
+        "credito": "Pendiente de asignacion",
+        "alt": "Fragmento de lingote de bronce con relieve de nervio central y ramificaciones laterales"
+      },
+      "reverso": {
+        "src": "/assets/monedas/ramo-secco/reverso.webp",
+        "origen": null,
+        "referencia": null,
+        "institucion": "Por asignar",
+        "licencia": "pendiente",
+        "credito": "Pendiente de asignacion",
+        "alt": "Cara lisa del fragmento de lingote ramo secco de bronce"
+      }
+    },
+    "etiquetas": ["premonetal", "bronce", "lingote", "Etruria"],
+    "revision": "verificada"
+  },
+  {
+    "id": "aes-signatum-elefante-cerda",
+    "nombre": "Aes signatum con elefante y cerda",
+    "bloque": "premonetal",
+    "denominacion": "Lingote marcado (quincussis)",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": 1600,
+    "diametroMm": null,
+    "dimensionesMm": { "alto": 90, "ancho": 170 },
+    "fecha": { "desde": -280, "hasta": -270, "texto": "c. 280 - 270 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana",
+    "anverso": {
+      "descripcion": "Elefante de guerra caminando a derecha, con la trompa recogida y las orejas marcadas, ocupando todo el campo de un lingote rectangular de bronce fundido de gran tamano y borde en resalte."
+    },
+    "reverso": {
+      "descripcion": "Cerda caminando a izquierda sobre linea de suelo, tratada con el mismo relieve plano y esquematico que el elefante de la otra cara."
+    },
+    "mito": {
+      "titulo": "El animal que aterrorizo a Roma",
+      "texto": "El elefante entra en la imagineria romana por la puerta del miedo. En 280 a. C., en Heraclea, las legiones se enfrentaron por primera vez a los elefantes de guerra de Pirro de Epiro y fueron arrolladas; los romanos los llamaron entonces bueyes de Lucania, porque no tenian palabra para ellos. La cerda del reverso se ha interpretado como respuesta a esa misma guerra: existia la creencia de que los elefantes se espantaban con el chillido de los cerdos. Poner las dos bestias enfrentadas en las dos caras de un lingote es, leido asi, la primera narracion visual de una victoria romana sobre un enemigo exotico."
+    },
+    "significado": "Es la primera vez que el Estado romano garantiza metal con una imagen propia. El aes signatum no es todavia moneda, porque su peso no esta normalizado y sigue funcionando a peso, pero ya es dinero publico: alguien firma el bronce. Que la firma elegida sea una escena de guerra reciente inaugura, cinco siglos antes de que exista el Imperio, el uso romano del dinero como soporte de propaganda.",
+    "variantes": "Se conocen varios tipos de lingote de esta serie con parejas de motivos distintas, entre ellas aguila y pegaso, o toro y toro. Se recoge aqui el elefante y cerda por ser el mas reproducido y el de lectura historica mas clara.",
+    "referencias": { "rrc": "RRC 9/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-9.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-signatum-elefante-cerda/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-9.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Lingote rectangular de bronce con un elefante de guerra caminando hacia la derecha en relieve"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-signatum-elefante-cerda/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-9.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso del lingote de bronce con una cerda caminando hacia la izquierda en relieve"
+      }
+    },
+    "etiquetas": ["premonetal", "bronce", "aes signatum", "Pirro", "elefante", "propaganda"],
+    "revision": "verificada"
+  },
+  {
+    "id": "aes-signatum-aguila-pegaso",
+    "nombre": "Aes signatum con aguila y pegaso",
+    "bloque": "premonetal",
+    "denominacion": "Lingote marcado (quincussis)",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": 1550,
+    "diametroMm": null,
+    "dimensionesMm": { "alto": 90, "ancho": 175 },
+    "fecha": { "desde": -270, "hasta": -260, "texto": "c. 270 - 260 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana",
+    "anverso": {
+      "descripcion": "Aguila de pie a izquierda sobre un rayo, con las alas plegadas y la cabeza vuelta, en relieve muy plano sobre lingote rectangular de bronce fundido."
+    },
+    "reverso": {
+      "descripcion": "Pegaso volando a derecha, con las alas desplegadas, ocupando la anchura del lingote y con linea de suelo esquematica bajo los cascos."
+    },
+    "mito": {
+      "titulo": "El aguila de Jupiter y el caballo alado",
+      "texto": "El aguila que pisa el rayo es el ave de Jupiter, y en la Roma republicana funciona como signo de soberania mas que como divinidad: es el mismo animal que acabara coronando los estandartes de las legiones tras la reforma de Mario. Pegaso, en cambio, es prestamo griego: nacido de la sangre de Medusa cuando Perseo la decapito, era el caballo alado que hizo brotar la fuente Hipocrene de una coz. Verlos emparejados en un lingote romano resume el momento cultural: Roma toma prestado el repertorio visual griego y lo pone al servicio de simbolos propios de poder."
+    },
+    "significado": "Confirma que la serie de lingotes marcados no fue un experimento aislado sino un programa continuado, con tipos que se renuevan. La combinacion de un simbolo de soberania romano con una criatura del mito griego documenta el momento exacto en que Roma empieza a hablar el idioma visual del Mediterraneo helenistico, justo cuando su expansion por el sur de Italia la obliga a entenderse con ciudades griegas.",
+    "variantes": "Existen ejemplares con el aguila mirando en sentido contrario y con distinta disposicion del rayo. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 12/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-12.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-signatum-aguila-pegaso/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-12.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Lingote de bronce con un aguila de pie sobre un rayo en relieve plano"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-signatum-aguila-pegaso/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-12.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso del lingote de bronce con un pegaso volando hacia la derecha"
+      }
+    },
+    "etiquetas": ["premonetal", "bronce", "aes signatum", "Jupiter", "Pegaso"],
+    "revision": "verificada"
+  }
+]

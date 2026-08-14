@@ -1,0 +1,315 @@
+[
+  {
+    "id": "brutus-eid-mar",
+    "nombre": "Denario EID MAR de Bruto",
+    "bloque": "guerras-civiles",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -43, "hasta": -42, "texto": "43 - 42 a. C." },
+    "ceca": "Ceca militar itinerante en Grecia o Asia Menor",
+    "autoridad": "M. Iunius Brutus, imperator; L. Plaetorius Cestianus",
+    "anverso": {
+      "descripcion": "Cabeza descubierta y barbada de Bruto a derecha, de retrato duro y anguloso. Alrededor, su titulo y el nombre del magistrado responsable de la emision.",
+      "leyenda": "BRVT IMP L·PLAET·CEST",
+      "leyendaTraducida": "Bruto imperator. Lucio Pletorio Cestiano"
+    },
+    "reverso": {
+      "descripcion": "Un pileo, el gorro conico de fieltro que se entregaba al esclavo liberado, entre dos punales de hojas ligeramente distintas y empunaduras diferenciadas, apuntando hacia abajo. En exergo, la fecha.",
+      "leyenda": "EID·MAR",
+      "leyendaTraducida": "Idus de marzo"
+    },
+    "mito": {
+      "titulo": "El pileo, sombrero de los que dejan de ser esclavos",
+      "texto": "El pileo era el gorro que se colocaba al esclavo en el momento de su manumision, y por eso funcionaba en Roma como emblema inmediato de libertad recuperada. No es un simbolo abstracto sino un objeto cotidiano cuyo significado entendia cualquiera. Bruto reclamaba ademas un linaje que reforzaba el mensaje: decia descender de Lucio Junio Bruto, el que expulso al ultimo rey Tarquinio el Soberbio y fundo la Republica en 509 a. C. La moneda afirma que matar a Cesar fue repetir el acto fundacional de la libertad romana."
+    },
+    "significado": "Es la moneda politica mas explicita que se conserva de la Antiguedad y probablemente la mas audaz jamas acunada: un magnicidio reivindicado por su autor, con su rostro, sus armas y la fecha del crimen. La ironia es total, porque Bruto lo hace en el mismo formato que denunciaba, el retrato personal que Cesar habia estrenado meses antes. Se acuno para pagar al ejercito que perderia en Filipos, y Dion Casio la menciona expresamente. Se conservan muy pocos ejemplares autenticos.",
+    "variantes": "Existe una version en oro, extremadamente rara. Se recoge el denario de plata, la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 508/3", "sydenham": "Syd. 1301" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-508.3",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/brutus-eid-mar/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-508.3",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con el retrato barbado de Marco Junio Bruto de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/brutus-eid-mar/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-508.3",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con un gorro de la libertad entre dos punales y la leyenda EID MAR"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Bruto", "idus de marzo", "libertas", "pileo", "magnicidio"],
+    "revision": "verificada"
+  },
+  {
+    "id": "brutus-libertas-lictores",
+    "nombre": "Denario de Bruto con el primer consul",
+    "bloque": "guerras-civiles",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -54, "hasta": -54, "texto": "54 a. C." },
+    "ceca": "Roma",
+    "autoridad": "M. Iunius Brutus, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza de Libertas a derecha, con el cabello recogido y diadema; detras, la leyenda con su nombre.",
+      "leyenda": "LIBERTAS",
+      "leyendaTraducida": "Libertad"
+    },
+    "reverso": {
+      "descripcion": "El consul Lucio Junio Bruto caminando a izquierda entre dos lictores que portan las fasces al hombro, precedidos por un accensus o ujier. En exergo, el nombre del monetario.",
+      "leyenda": "BRVTVS",
+      "leyendaTraducida": "Bruto"
+    },
+    "mito": {
+      "titulo": "Lucio Junio Bruto, el que expulso a los reyes",
+      "texto": "La tradicion contaba que Lucio Junio Bruto fingio ser necio, de ahi su apodo, para sobrevivir bajo Tarquinio el Soberbio, y que tras el suicidio de Lucrecia encabezo la revuelta que expulso a los reyes en 509 a. C. Fue uno de los dos primeros consules de la Republica, y llevo su rigor hasta el extremo de presidir la ejecucion de sus propios hijos cuando conspiraron para restaurar la monarquia. Para los romanos era el paradigma de la virtud republicana llevada hasta la crueldad."
+    },
+    "significado": "Acunada diez anios antes del asesinato de Cesar, esta moneda es el aviso previo. Bruto usa su magistratura monetal para recordar que su gens fundo la Republica derribando a un rey, y lo hace en el momento en que Pompeyo y Cesar dominan la politica romana. Leida junto al denario EID MAR forma un arco perfecto: primero el argumento, diez anios despues el acto.",
+    "variantes": "El mismo monetario emitio en paralelo un tipo con Ahala, el otro antepasado tiranicida de su familia. Se recoge el de los lictores.",
+    "referencias": { "rrc": "RRC 433/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-433.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/brutus-libertas-lictores/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-433.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza femenina de Libertas y la leyenda LIBERTAS"
+      },
+      "reverso": {
+        "src": "/assets/monedas/brutus-libertas-lictores/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-433.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con el consul Lucio Junio Bruto caminando entre lictores con fasces"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Bruto", "Libertas", "Republica", "lictores"],
+    "revision": "verificada"
+  },
+  {
+    "id": "sextus-pompeius-escila",
+    "nombre": "Denario de Sexto Pompeyo con Escila",
+    "bloque": "guerras-civiles",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.86,
+    "diametroMm": 20,
+    "fecha": { "desde": -37, "hasta": -36, "texto": "37 - 36 a. C." },
+    "ceca": "Ceca militar en Sicilia",
+    "autoridad": "Sex. Pompeius Magnus Pius, prefecto de la flota",
+    "anverso": {
+      "descripcion": "El faro de Mesina coronado por una estatua de Neptuno con tridente y timon, apoyando el pie sobre una proa; delante, una nave de guerra a izquierda con un aguila legionaria en la proa y un cetro con cinta en la popa.",
+      "leyenda": "MAG·PIVS IMP·ITER",
+      "leyendaTraducida": "Magno Pio, imperator por segunda vez"
+    },
+    "reverso": {
+      "descripcion": "Escila de pie a izquierda, monstruo de torso femenino, cuerpo terminado en perros marinos y cola de pez, blandiendo un timon con ambas manos como si fuera un arma.",
+      "leyenda": "PRAEF CLAS·ET·ORAE MARIT·EX·S·C",
+      "leyendaTraducida": "Prefecto de la flota y de la costa maritima, por decreto del Senado"
+    },
+    "mito": {
+      "titulo": "Escila, el monstruo del estrecho",
+      "texto": "Escila habia sido una ninfa a la que Circe, por celos, transformo en monstruo: de la cintura para abajo le brotaron cabezas de perro rabiosas. Se instalo en una roca del estrecho de Mesina, frente al remolino de Caribdis, y de ahi viene la expresion de estar entre Escila y Caribdis. Homero cuenta que arrebato a seis companeros de Ulises al pasar. Que Sexto Pompeyo la ponga en su moneda es una eleccion agresiva: el monstruo del estrecho que el controla, y que devora a quien intente cruzarlo."
+    },
+    "significado": "Es propaganda naval en estado puro. Sexto Pompeyo dominaba Sicilia y con ella el trigo que alimentaba a Roma, y se presentaba como hijo de Neptuno, con el sobrenombre Pius por vengar a su padre. La moneda combina las tres piezas de su poder: el faro que marca su territorio, la flota que lo sostiene y el monstruo que lo defiende. Octavio y Agripa tardaran anios en derrotarlo, y solo lo conseguiran en Nauloco en 36 a. C.",
+    "variantes": "La emision presenta variantes en la titulatura del anverso. Se recoge la mayoritaria.",
+    "referencias": { "rrc": "RRC 511/4" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-511.4",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/sextus-pompeius-escila/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-511.4",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con el faro de Mesina coronado por Neptuno y una nave de guerra"
+      },
+      "reverso": {
+        "src": "/assets/monedas/sextus-pompeius-escila/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-511.4",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con el monstruo Escila blandiendo un timon, con perros marinos en el cuerpo"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Sexto Pompeyo", "Escila", "Neptuno", "Sicilia", "flota"],
+    "revision": "verificada"
+  },
+  {
+    "id": "antonio-legionario",
+    "nombre": "Denario legionario de Marco Antonio",
+    "bloque": "guerras-civiles",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.6,
+    "diametroMm": 18,
+    "fecha": { "desde": -32, "hasta": -31, "texto": "32 - 31 a. C." },
+    "ceca": "Ceca militar itinerante, probablemente Patras",
+    "autoridad": "M. Antonius, triunviro",
+    "anverso": {
+      "descripcion": "Galera de guerra a derecha con el mastil, los remos esquematizados y el estandarte en la popa, navegando sobre linea de agua. Alrededor, la titulatura del emisor.",
+      "leyenda": "ANT·AVG III·VIR·R·P·C",
+      "leyendaTraducida": "Antonio, augur, triunviro para la reorganizacion de la Republica"
+    },
+    "reverso": {
+      "descripcion": "Aguila legionaria entre dos estandartes militares, todos plantados en el suelo. Alrededor, el numero de la legion a la que iba destinado el lote.",
+      "leyenda": "LEG VI",
+      "leyendaTraducida": "Legion sexta"
+    },
+    "mito": null,
+    "significado": "Es la emision de plata mas voluminosa de toda la Republica y la unica moneda romana emitida con nombre y apellido para cada unidad militar: hay tipos desde la LEG I hasta mas alla de la LEG XXIII, uno por legion. Se acuno en visperas de Accio para pagar a un ejercito enorme, y su plata iba deliberadamente rebajada de ley, lo que tuvo una consecuencia curiosa: al valer menos que los denarios buenos, nadie las fundio, y siguieron circulando gastadisimas hasta bien entrado el siglo III d. C. Es la moneda romana que mas tiempo estuvo en uso.",
+    "variantes": "Existe un tipo por legion y algunas emisiones especiales para cohortes pretorianas y speculatores. Se recoge la LEG VI como representante de la serie.",
+    "referencias": { "rrc": "RRC 544/19" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-544.19",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/antonio-legionario/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-544.19",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata gastado con una galera de guerra romana navegando a derecha"
+      },
+      "reverso": {
+        "src": "/assets/monedas/antonio-legionario/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-544.19",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con aguila legionaria entre dos estandartes y la leyenda LEG VI"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Marco Antonio", "legiones", "Accio", "galera"],
+    "revision": "verificada"
+  },
+  {
+    "id": "antonio-cleopatra",
+    "nombre": "Denario de Marco Antonio y Cleopatra",
+    "bloque": "guerras-civiles",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -32, "hasta": -32, "texto": "c. 32 a. C." },
+    "ceca": "Alejandria o ceca oriental itinerante",
+    "autoridad": "M. Antonius y Cleopatra VII",
+    "anverso": {
+      "descripcion": "Cabeza descubierta de Marco Antonio a derecha, de retrato robusto y cuello grueso; detras, una tiara armenia. Alrededor, la leyenda que anuncia la conquista.",
+      "leyenda": "ANTONI ARMENIA DEVICTA",
+      "leyendaTraducida": "De Antonio, conquistada Armenia"
+    },
+    "reverso": {
+      "descripcion": "Busto diademado de Cleopatra VII a derecha, con el peinado de mono caracteristico y un collar de perlas; delante, la proa de una nave. Alrededor, su titulatura.",
+      "leyenda": "CLEOPATRAE REGINAE REGVM FILIORVM REGVM",
+      "leyendaTraducida": "De Cleopatra, reina de reyes y de los hijos que son reyes"
+    },
+    "mito": null,
+    "significado": "Es la moneda que Octavio necesitaba para ganar la guerra de propaganda. Un triunviro romano comparte el dinero con una reina extranjera, le concede un titulo helenistico desmesurado y coloca su rostro en el reverso de una moneda romana. Para el publico de Roma no habia mejor prueba de que Antonio se habia convertido en un monarca oriental. Es tambien uno de los pocos retratos monetales seguros de Cleopatra, y su realismo sin concesiones contrasta con la imagen legendaria posterior.",
+    "variantes": "Hay variantes en la ortografia de la leyenda y en la presencia de la proa. Se recoge la mayoritaria.",
+    "referencias": { "rrc": "RRC 543/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-543.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/antonio-cleopatra/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-543.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con el retrato de Marco Antonio y una tiara armenia detras"
+      },
+      "reverso": {
+        "src": "/assets/monedas/antonio-cleopatra/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-543.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con el busto diademado de Cleopatra VII y una proa de nave delante"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Marco Antonio", "Cleopatra", "Egipto", "Armenia"],
+    "revision": "verificada"
+  },
+  {
+    "id": "octavio-divi-filius",
+    "nombre": "Denario de Octavio, hijo del divino",
+    "bloque": "guerras-civiles",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -38, "hasta": -36, "texto": "c. 38 - 36 a. C." },
+    "ceca": "Ceca militar itinerante en Italia",
+    "autoridad": "C. Iulius Caesar Octavianus, triunviro",
+    "anverso": {
+      "descripcion": "Cabeza descubierta de Octavio a derecha, con barba corta de luto por su padre adoptivo, retrato juvenil de mandibula marcada. Alrededor, su titulatura.",
+      "leyenda": "IMP·CAESAR DIVI·F III·VIR·ITER·R·P·C",
+      "leyendaTraducida": "Imperator Cesar, hijo del divino, triunviro por segunda vez para la reorganizacion de la Republica"
+    },
+    "reverso": {
+      "descripcion": "Cabeza laureada de Julio Cesar divinizado a derecha, enfrentada en composicion a la del anverso, con la leyenda que proclama su condicion divina.",
+      "leyenda": "DIVOS IVLIVS",
+      "leyendaTraducida": "El divino Julio"
+    },
+    "mito": {
+      "titulo": "El cometa que convirtio a Cesar en dios",
+      "texto": "En julio del 44 a. C., pocos meses despues del asesinato, durante los juegos que Octavio celebraba en honor de su padre adoptivo, aparecio en el cielo de Roma un cometa visible durante siete dias. La interpretacion oficial fue inmediata: era el alma de Cesar ascendiendo al cielo. Ese sidus Iulium, el astro juliano, sirvio de base para la divinizacion formal de Cesar por el Senado en 42 a. C., y convirtio a su heredero en algo sin precedentes en Roma: el hijo legal de un dios del Estado."
+    },
+    "significado": "Aqui empieza el argumento que sostendra todo el Principado. Octavio no reclama poder por su curriculum, que a los veinticinco anios era escaso, sino por filiacion divina, y lo imprime en cada moneda con que paga a sus tropas. Divi filius acompanara su titulatura durante el resto de su vida, incluso despues de recibir el nombre de Augusto en 27 a. C.",
+    "variantes": "Existen variantes en la titulatura y en la presencia o ausencia de barba. Se recoge la mayoritaria del periodo triunviral.",
+    "referencias": { "rrc": "RRC 535/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-535.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/octavio-divi-filius/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-535.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con el retrato juvenil y barbado de Octavio de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/octavio-divi-filius/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-535.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con la cabeza laureada de Julio Cesar divinizado y la leyenda DIVOS IVLIVS"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Octavio", "Cesar", "divinizacion", "triunvirato"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en CRRO la subdivision exacta de RRC 535 y su datacion; existen tipos muy proximos con distinta titulatura."
+  }
+]

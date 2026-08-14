@@ -1,0 +1,255 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CoinCard from "../components/CoinCard.astro";
+import { bloques, monedas, monedasDeBloque, metalesPresentes } from "../lib/monedas";
+
+const metales = metalesPresentes();
+---
+
+<BaseLayout
+  titulo="Catalogo | Numismatica Romana"
+  descripcion="Las 53 piezas del catalogo ordenadas cronologicamente, con filtro por metal, etapa y busqueda libre."
+>
+  <header class="cabecera">
+    <p class="nr-eyebrow">Catalogo</p>
+    <h1 class="cabecera__titulo">{monedas.length} piezas, de 753 a. C. a 14 d. C.</h1>
+    <p class="nr-lede">
+      Ordenadas por fecha dentro de cada etapa. Cada ficha recoge una sola variante, la
+      mayoritaria, y enlaza al catalogo de referencia para el resto.
+    </p>
+  </header>
+
+  <div class="filtros" data-filtros>
+    <label class="filtros__buscar">
+      <span class="sr-only">Buscar en el catalogo</span>
+      <input
+        type="search"
+        placeholder="Buscar por nombre, divinidad, magistrado…"
+        data-buscar
+        autocomplete="off"
+      />
+    </label>
+
+    <div class="filtros__grupo" role="group" aria-label="Filtrar por metal">
+      <button class="nr-chip filtro" data-metal="" aria-pressed="true">Todos</button>
+      {
+        metales.map((metal) => (
+          <button
+            class="nr-chip nr-chip--metal filtro"
+            style={`--chip-metal:var(--metal-${metal})`}
+            data-metal={metal}
+            aria-pressed="false"
+          >
+            {metal}
+          </button>
+        ))
+      }
+    </div>
+
+    <p class="nr-meta" data-cuenta aria-live="polite"></p>
+  </div>
+
+  {
+    bloques.map((bloque) => (
+      <section class="bloque" id={bloque.id} data-bloque-seccion={bloque.id}>
+        <header class="bloque__cabecera">
+          <div>
+            <p class="nr-eyebrow">{bloque.rango}</p>
+            <h2 class="bloque__titulo">{bloque.titulo}</h2>
+          </div>
+          <p class="bloque__texto nr-prose">{bloque.texto}</p>
+        </header>
+
+        <div class="nr-grid">
+          {monedasDeBloque(bloque.id).map((moneda) => (
+            <CoinCard moneda={moneda} />
+          ))}
+        </div>
+      </section>
+    ))
+  }
+
+  <p class="sin-resultados" data-sin-resultados hidden>
+    Ninguna pieza coincide con el filtro. Prueba con otro termino o vuelve a
+    <button type="button" class="enlace-boton" data-limpiar>ver todas</button>.
+  </p>
+</BaseLayout>
+
+<style>
+  .cabecera {
+    padding-block: clamp(16px, 3vw, 32px) 8px;
+  }
+
+  .cabecera__titulo {
+    font-size: clamp(1.8rem, 4.4vw, 2.8rem);
+    margin-bottom: 16px;
+  }
+
+  .filtros {
+    position: sticky;
+    top: 62px;
+    z-index: 20;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding-block: 16px;
+    margin-bottom: 8px;
+    background: linear-gradient(to bottom, var(--nr-bg) 72%, transparent);
+    backdrop-filter: blur(6px);
+  }
+
+  .filtros__buscar input {
+    width: min(320px, 70vw);
+    padding: 9px 14px;
+    background: var(--nr-surface);
+    border: 1px solid var(--nr-border);
+    border-radius: var(--nr-radius);
+    color: var(--nr-text);
+    font-family: var(--nr-font-sans);
+    font-size: 0.86rem;
+  }
+
+  .filtros__buscar input::placeholder {
+    color: var(--nr-text-faint);
+  }
+
+  .filtros__grupo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .filtro {
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.02);
+    transition: all 0.2s ease;
+  }
+
+  .filtro:hover {
+    color: var(--nr-text);
+    border-color: var(--nr-border-strong);
+  }
+
+  .filtro[aria-pressed="true"] {
+    color: var(--nr-gold-soft);
+    border-color: var(--nr-border-gold);
+    background: rgba(201, 162, 39, 0.1);
+  }
+
+  .bloque {
+    margin-block: clamp(40px, 7vw, 72px);
+    scroll-margin-top: 130px;
+  }
+
+  .bloque__cabecera {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(18px, 4vw, 44px);
+    align-items: start;
+    padding-bottom: 26px;
+    margin-bottom: 26px;
+    border-bottom: 1px solid var(--nr-border);
+  }
+
+  @media (max-width: 820px) {
+    .bloque__cabecera {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .bloque__titulo {
+    font-size: clamp(1.4rem, 3.2vw, 2rem);
+  }
+
+  .bloque__texto {
+    margin: 0;
+    font-size: 0.98rem;
+  }
+
+  .bloque[hidden] {
+    display: none;
+  }
+
+  .sin-resultados {
+    text-align: center;
+    color: var(--nr-text-muted);
+    padding-block: 60px;
+  }
+
+  .enlace-boton {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: var(--nr-gold-soft);
+    font: inherit;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+</style>
+
+<script>
+  const contenedor = document.querySelector<HTMLElement>("[data-filtros]");
+  if (contenedor) {
+    const entrada = contenedor.querySelector<HTMLInputElement>("[data-buscar]");
+    const botones = [...contenedor.querySelectorAll<HTMLButtonElement>(".filtro")];
+    const cuenta = contenedor.querySelector<HTMLElement>("[data-cuenta]");
+    const vacio = document.querySelector<HTMLElement>("[data-sin-resultados]");
+    const limpiar = document.querySelector<HTMLButtonElement>("[data-limpiar]");
+
+    const tarjetas = [...document.querySelectorAll<HTMLElement>(".coin-card")];
+    const secciones = [...document.querySelectorAll<HTMLElement>("[data-bloque-seccion]")];
+
+    let metal = "";
+    let texto = "";
+
+    const aplicar = () => {
+      let visibles = 0;
+
+      for (const tarjeta of tarjetas) {
+        const coincideMetal = !metal || tarjeta.dataset.metal === metal;
+        const coincideTexto = !texto || (tarjeta.dataset.buscar ?? "").includes(texto);
+        const visible = coincideMetal && coincideTexto;
+        tarjeta.hidden = !visible;
+        if (visible) visibles += 1;
+      }
+
+      // Una etapa sin piezas visibles se oculta entera, cabecera incluida.
+      for (const seccion of secciones) {
+        const alguna = [...seccion.querySelectorAll<HTMLElement>(".coin-card")].some((t) => !t.hidden);
+        seccion.hidden = !alguna;
+      }
+
+      if (cuenta) {
+        cuenta.textContent =
+          visibles === tarjetas.length ? `${tarjetas.length} piezas` : `${visibles} de ${tarjetas.length} piezas`;
+      }
+      if (vacio) vacio.hidden = visibles > 0;
+    };
+
+    for (const boton of botones) {
+      boton.addEventListener("click", () => {
+        metal = boton.dataset.metal ?? "";
+        for (const otro of botones) {
+          otro.setAttribute("aria-pressed", String(otro === boton));
+        }
+        aplicar();
+      });
+    }
+
+    entrada?.addEventListener("input", () => {
+      texto = entrada.value.trim().toLowerCase();
+      aplicar();
+    });
+
+    limpiar?.addEventListener("click", () => {
+      metal = "";
+      texto = "";
+      if (entrada) entrada.value = "";
+      for (const otro of botones) otro.setAttribute("aria-pressed", String(otro.dataset.metal === ""));
+      aplicar();
+    });
+
+    aplicar();
+  }
+</script>

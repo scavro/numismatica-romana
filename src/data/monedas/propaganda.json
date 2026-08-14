@@ -1,0 +1,317 @@
+[
+  {
+    "id": "sulla-imperator-cuadriga",
+    "nombre": "Aureo de Sila con la cuadriga triunfal",
+    "bloque": "propaganda",
+    "denominacion": "Aureo",
+    "metal": "oro",
+    "tecnica": "acunacion",
+    "pesoG": 10.8,
+    "diametroMm": 20,
+    "fecha": { "desde": -82, "hasta": -81, "texto": "c. 82 - 81 a. C." },
+    "ceca": "Ceca militar itinerante",
+    "autoridad": "L. Cornelius Sulla, imperator",
+    "anverso": {
+      "descripcion": "Cabeza diademada de Venus a derecha; delante, Cupido de pie sosteniendo una palma. La diosa es la protectora personal que Sila reivindicaba con el sobrenombre de Felix.",
+      "leyenda": "L·SVLLA",
+      "leyendaTraducida": "Lucio Sila"
+    },
+    "reverso": {
+      "descripcion": "Jarra ritual y lituo augural entre dos trofeos de armas enfrentados, aludiendo a las victorias del general y a su autoridad religiosa.",
+      "leyenda": "IMPER ITERVM",
+      "leyendaTraducida": "Imperator por segunda vez"
+    },
+    "mito": {
+      "titulo": "Venus Felix, la diosa de la buena suerte de Sila",
+      "texto": "Sila se hizo llamar Felix, el afortunado, y en griego Epafrodito, el favorito de Afrodita. No era una pose literaria: creia sinceramente que Venus lo protegia de forma personal y que su carrera era prueba de ello. Al poner a la diosa en su moneda con Cupido y la palma de la victoria, esta afirmando que sus triunfos no son merito sino eleccion divina, un argumento imposible de rebatir politicamente. Cesar, que reivindicaba a Venus como antepasada de la gens Julia, heredara el mismo recurso y lo llevara mas lejos."
+    },
+    "significado": "Es el punto en que la moneda romana se personaliza. Sila acuna con su nombre, su titulo de imperator y su divinidad protectora, fuera de Roma y sin autorizacion del Senado, para pagar a un ejercito que le es leal a el y no al Estado. Todo lo que haran despues Pompeyo, Cesar, Bruto y Antonio esta ya contenido aqui.",
+    "variantes": "Existen emisiones paralelas en denario con los mismos tipos. Se recoge el aureo, la pieza mas representativa del programa.",
+    "referencias": { "rrc": "RRC 359/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-359.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/sulla-imperator-cuadriga/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-359.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de oro con cabeza diademada de Venus y Cupido con palma delante"
+      },
+      "reverso": {
+        "src": "/assets/monedas/sulla-imperator-cuadriga/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-359.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de oro con jarra ritual y lituo entre dos trofeos de armas"
+      }
+    },
+    "etiquetas": ["oro", "aureo", "Sila", "Venus", "imperator", "propaganda"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en CRRO la correspondencia exacta entre RRC 359/1 y 359/2 y la denominacion de cada uno."
+  },
+  {
+    "id": "caesar-elefante",
+    "nombre": "Denario del elefante de Cesar",
+    "bloque": "propaganda",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -49, "hasta": -48, "texto": "49 - 48 a. C." },
+    "ceca": "Ceca militar itinerante con el ejercito de Cesar",
+    "autoridad": "C. Iulius Caesar, imperator",
+    "anverso": {
+      "descripcion": "Elefante avanzando a derecha, con la trompa recogida, pisoteando una serpiente cornuda o dragon que se revuelve bajo sus patas. En exergo, el nombre en letras grandes.",
+      "leyenda": "CAESAR",
+      "leyendaTraducida": "Cesar"
+    },
+    "reverso": {
+      "descripcion": "Emblemas del pontificado dispuestos en el campo: simpulum o cazo ritual, aspergillum o hisopo, securis o hacha sacrificial coronada por una cabeza de animal, y apex, el gorro conico de los flamines."
+    },
+    "mito": {
+      "titulo": "El elefante contra la serpiente",
+      "texto": "La imagen no ilustra un mito clasico sino una alegoria moral que circulaba en la Antiguedad: el elefante, animal proverbialmente noble, pisando a la serpiente, imagen del mal y de la traicion. Plinio recogia la creencia de que ambos animales eran enemigos naturales. Se ha propuesto tambien que el elefante fuera un juego con el propio nombre Caesar, que segun una etimologia antigua significaba elefante en lengua punica, y que la gens Julia habria adoptado tras una hazana en las guerras contra Cartago. Cesar, que jamas explico el tipo, dejo que ambas lecturas funcionasen a la vez."
+    },
+    "significado": "Es la primera moneda de plata que lleva el nombre de Cesar y se acuna en el momento exacto del cruce del Rubicon, para pagar a las legiones que inician la guerra civil. Su mensaje combina las dos fuentes de su autoridad: la fuerza militar en el anverso y el cargo de pontifice maximo en el reverso. Fue una emision gigantesca, y por eso sigue siendo hoy uno de los denarios romanos mas accesibles.",
+    "variantes": "Se conocen diferencias menores en el dibujo de la serpiente y en la disposicion de los emblemas sacerdotales. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 443/1", "sydenham": "Syd. 1006" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-443.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/caesar-elefante/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-443.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con elefante pisoteando una serpiente y la leyenda CAESAR"
+      },
+      "reverso": {
+        "src": "/assets/monedas/caesar-elefante/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-443.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con instrumentos del pontificado: cazo, hisopo, hacha y gorro sacerdotal"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Cesar", "elefante", "Rubicon", "pontifice", "propaganda"],
+    "revision": "verificada"
+  },
+  {
+    "id": "caesar-venus-eneas",
+    "nombre": "Denario de Cesar con Eneas y Anquises",
+    "bloque": "propaganda",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -47, "hasta": -46, "texto": "47 - 46 a. C." },
+    "ceca": "Ceca militar en Africa",
+    "autoridad": "C. Iulius Caesar, imperator",
+    "anverso": {
+      "descripcion": "Cabeza diademada de Venus a derecha, de perfil sereno y cabello recogido bajo la diadema, sin leyenda en el campo."
+    },
+    "reverso": {
+      "descripcion": "Eneas caminando a izquierda, desnudo salvo por el manto, llevando sobre el hombro izquierdo a su padre Anquises y sosteniendo en la mano derecha extendida el Paladion, la estatuilla sagrada de Troya. A la derecha, en vertical, el nombre.",
+      "leyenda": "CAESAR",
+      "leyendaTraducida": "Cesar"
+    },
+    "mito": {
+      "titulo": "La huida de Troya",
+      "texto": "Cuando Troya ardia, Eneas, hijo de la diosa Venus y del mortal Anquises, escapo de la ciudad cargando a su padre anciano sobre los hombros y llevando de la mano a su hijo Ascanio, sin soltar los objetos sagrados de la ciudad. Tras anios de viaje llego al Lacio, y de su hijo Ascanio, llamado tambien Julo, decia descender la gens Julia. La escena condensa las tres virtudes romanas por excelencia: la pietas hacia el padre, hacia los dioses y hacia la patria. Virgilio la convertira en el nucleo de la Eneida apenas veinte anios despues de acunarse esta moneda."
+    },
+    "significado": "Es la genealogia divina de Cesar impresa en dinero. Venus en el anverso, el antepasado troyano en el reverso y su nombre al lado: la moneda afirma que quien la emite desciende de una diosa. Se acuna durante la campana de Africa contra los pompeyanos, cuando Cesar necesita justificar ante el mundo romano que su causa es algo mas que ambicion personal. El Paladion aniade otra capa: los objetos sagrados de Troya pasan a Roma con Eneas, y Cesar es su heredero.",
+    "variantes": "Hay ejemplares con y sin letra de control en el campo del reverso. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 458/1", "sydenham": "Syd. 1013" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-458.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/caesar-venus-eneas/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-458.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza diademada de Venus de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/caesar-venus-eneas/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-458.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con Eneas cargando a Anquises al hombro y sosteniendo el Paladion"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Cesar", "Venus", "Eneas", "Anquises", "Troya", "pietas"],
+    "revision": "verificada"
+  },
+  {
+    "id": "caesar-aureo-vesta",
+    "nombre": "Aureo triunfal de Cesar",
+    "bloque": "propaganda",
+    "denominacion": "Aureo",
+    "metal": "oro",
+    "tecnica": "acunacion",
+    "pesoG": 8.1,
+    "diametroMm": 20,
+    "fecha": { "desde": -46, "hasta": -46, "texto": "46 a. C." },
+    "ceca": "Roma",
+    "autoridad": "C. Iulius Caesar, con A. Hirtius como prefecto",
+    "anverso": {
+      "descripcion": "Busto femenino velado a derecha, identificado habitualmente con Vesta o con la Piedad; delante, el titulo del emisor en el campo.",
+      "leyenda": "C·CAESAR COS·TER",
+      "leyendaTraducida": "Cayo Cesar, consul por tercera vez"
+    },
+    "reverso": {
+      "descripcion": "Emblemas del augurado y del pontificado alineados: lituo, jarra ritual y hacha sacrificial. Alrededor, el nombre del magistrado responsable de la emision.",
+      "leyenda": "A·HIRTIVS PR",
+      "leyendaTraducida": "Aulo Hircio, pretor"
+    },
+    "mito": {
+      "titulo": "Vesta y el fuego que no puede apagarse",
+      "texto": "Vesta era la diosa del hogar publico de Roma, y su templo redondo del Foro no guardaba estatua sino una llama que las Vestales debian mantener encendida perpetuamente. Si el fuego se apagaba se consideraba presagio de catastrofe para la ciudad y la vestal responsable era azotada. La leyenda vinculaba ademas el culto a los origenes: el fuego habria llegado de Troya con Eneas, junto al Paladion. Velar el rostro de la diosa, como aqui, es la forma canonica de representar la pietas romana."
+    },
+    "significado": "Es la mayor emision de oro de la Republica y marca un cambio de escala en la economia romana. Se acuna en 46 a. C. para financiar los cuadruples triunfos de Cesar y las gratificaciones a veteranos y plebe, con el botin de las Galias. Hasta entonces el oro romano era excepcional y ligado a emergencias; a partir de aqui empieza a ser instrumento ordinario de poder, y Augusto lo institucionalizara.",
+    "variantes": "Existen variantes en la titulatura y en la disposicion de los emblemas. Se recoge la mayoritaria.",
+    "referencias": { "rrc": "RRC 466/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-466.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/caesar-aureo-vesta/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-466.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de oro con busto femenino velado de perfil y leyenda de Cesar consul"
+      },
+      "reverso": {
+        "src": "/assets/monedas/caesar-aureo-vesta/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-466.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de oro con lituo, jarra ritual y hacha sacrificial alineados"
+      }
+    },
+    "etiquetas": ["oro", "aureo", "Cesar", "Vesta", "triunfo", "Hircio"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en CRRO la identificacion de la figura del anverso y la titulatura exacta de RRC 466/1."
+  },
+  {
+    "id": "caesar-retrato-dict-perpetuo",
+    "nombre": "Denario del retrato de Cesar",
+    "bloque": "propaganda",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 19,
+    "fecha": { "desde": -44, "hasta": -44, "texto": "febrero - marzo de 44 a. C." },
+    "ceca": "Roma",
+    "autoridad": "C. Iulius Caesar, dictador perpetuo; L. Aemilius Buca, monetario",
+    "anverso": {
+      "descripcion": "Cabeza de Julio Cesar a derecha, ceniida con corona de laurel, con el cuello largo y descarnado, las arrugas marcadas y la calvicie disimulada por la corona. Es un retrato realista, no idealizado. Alrededor, su titulo.",
+      "leyenda": "CAESAR·DICT PERPETVO",
+      "leyendaTraducida": "Cesar, dictador perpetuo"
+    },
+    "reverso": {
+      "descripcion": "Venus de pie a izquierda sosteniendo una Victoria en la mano derecha y apoyandose en un cetro; a sus pies, un escudo. A los lados, el nombre del monetario.",
+      "leyenda": "L·AEMILIVS BVCA",
+      "leyendaTraducida": "Lucio Emilio Buca"
+    },
+    "mito": {
+      "titulo": "Venus Genetrix, madre del linaje",
+      "texto": "Cesar dedico en 46 a. C. un templo a Venus Genetrix, Venus madre, en el foro que llevaba su nombre. La advocacion es precisa: no es la diosa del amor sino la que engendra un linaje, el de Eneas y por tanto el de los Julios. Al ponerla en el reverso de la moneda que lleva su propio retrato coronado, Cesar completa el argumento en las dos caras: el poder presente en el anverso, el origen divino que lo justifica en el reverso."
+    },
+    "significado": "Es la moneda que rompe el tabu fundacional de la Republica. Durante cuatrocientos anios el retrato de un romano vivo estuvo excluido de la moneda, porque poner la propia cara en el dinero publico era lo que hacian los reyes helenisticos. En febrero de 44 a. C. el Senado autoriza a Cesar a hacerlo. La leyenda DICT PERPETVO, dictador a perpetuidad, confirma lo que muchos temian. A las pocas semanas lo asesinaban, y una de las acusaciones era precisamente esta.",
+    "variantes": "Existen varias emisiones de retrato de 44 a. C. con distintos monetarios y titulos, entre ellos CAESAR IMP y CAESAR DICT QVART. Se recoge aqui la variante con DICT PERPETVO por ser la mas significativa politicamente.",
+    "referencias": { "rrc": "RRC 480/8" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-480.8",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/caesar-retrato-dict-perpetuo/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-480.8",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con retrato laureado y realista de Julio Cesar de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/caesar-retrato-dict-perpetuo/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-480.8",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con Venus de pie sosteniendo una Victoria y apoyada en un cetro"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Cesar", "retrato", "Venus Genetrix", "dictadura"],
+    "revision": "por-verificar",
+    "notaRevision": "La serie RRC 480 tiene muchas subdivisiones segun monetario y titulatura; confirmar en CRRO que /8 es la que empareja DICT PERPETVO con L. Aemilius Buca."
+  },
+  {
+    "id": "pompeyo-hijos-hispania",
+    "nombre": "Denario de los hijos de Pompeyo en Hispania",
+    "bloque": "propaganda",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -46, "hasta": -45, "texto": "46 - 45 a. C." },
+    "ceca": "Hispania Ulterior",
+    "autoridad": "Cn. Pompeius filius, con M. Poblicius como legado",
+    "anverso": {
+      "descripcion": "Cabeza de Roma a derecha con casco corintio, de rasgos severos. Alrededor, la leyenda con el nombre del legado responsable de la emision.",
+      "leyenda": "M·POBLICI LEG·PRO PR",
+      "leyendaTraducida": "De Marco Poblicio, legado propretor"
+    },
+    "reverso": {
+      "descripcion": "Figura femenina que personifica a Hispania, de pie a derecha con larga cabellera, ofreciendo una palma a un soldado togado o armado que desembarca apoyando el pie sobre una proa de nave; entre ambos, la escena de acogida. Alrededor, el nombre de Pompeyo.",
+      "leyenda": "CN·MAGNVS IMP",
+      "leyendaTraducida": "Cneo Magno, imperator"
+    },
+    "mito": null,
+    "significado": "Documenta la ultima resistencia pompeyana. Tras la muerte de Pompeyo Magno en Egipto, sus hijos Cneo y Sexto reorganizan la guerra en Hispania, donde el apellido conservaba enorme prestigio desde las campanas del padre. El reverso escenifica esa relacion: la provincia personificada recibe y ofrece la palma al hijo del general, es decir, afirma que Hispania esta con ellos. Terminara en Munda, en marzo de 45 a. C., con la derrota y la muerte de Cneo.",
+    "variantes": "Hay diferencias en la titulatura y en los atributos de la figura que desembarca. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 469/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-469.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/pompeyo-hijos-hispania/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-469.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza de Roma con casco corintio de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/pompeyo-hijos-hispania/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-469.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con la personificacion de Hispania ofreciendo una palma a un soldado sobre una proa"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Pompeyo", "Hispania", "guerra civil", "Munda"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en CRRO la composicion exacta del reverso de RRC 469/1 y la titulatura de Cn. Pompeius filius."
+  }
+]

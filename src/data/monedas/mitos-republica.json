@@ -1,0 +1,523 @@
+[
+  {
+    "id": "pompeius-fostlus-loba",
+    "nombre": "Denario de Sexto Pompeyo Fostlo",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 19,
+    "fecha": { "desde": -137, "hasta": -137, "texto": "137 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Sex. Pompeius Fostlus, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza de Roma a derecha con casco alado; delante, un capis o jarra ritual; bajo la barbilla, la marca de valor.",
+      "leyenda": "X"
+    },
+    "reverso": {
+      "descripcion": "La loba a derecha con la cabeza vuelta, amamantando a Romulo y Remo. A la izquierda, el pastor Fastulo de pie apoyado en su cayado, contemplando la escena. Al fondo, la higuera Ruminal con un pajaro carpintero posado en el tronco y dos aves mas en las ramas altas. En exergo, la leyenda.",
+      "leyenda": "SEX·PO FOSTLVS / ROMA",
+      "leyendaTraducida": "Sexto Pompeyo Fostlo. Roma"
+    },
+    "mito": {
+      "titulo": "Fastulo, el pastor que encontro a los gemelos",
+      "texto": "Fastulo era el pastor de los rebanios reales de Alba Longa que hallo la cesta de Romulo y Remo al pie del Palatino y los llevo a su cabana para que los criara su mujer, Aca Larentia. La higuera del fondo es la ficus Ruminalis, el arbol bajo el cual encallo la cesta, y que en epoca historica todavia se mostraba en el Comicio como reliquia viva de la fundacion. El pajaro carpintero no es adorno: era el ave sagrada de Marte, y la tradicion contaba que, junto con la loba, ayudo a alimentar a los ninos. Todo el reverso es, por tanto, un mapa del lugar exacto donde nacio Roma."
+    },
+    "significado": "Es la pieza que abre la epoca dorada de la moneda republicana. Hasta este momento los reversos repetian tipos genericos del Estado; aqui un magistrado de veintitantos anios usa el dinero publico para argumentar que su familia esta emparentada con la fundacion de la ciudad, porque su cognomen Fostlus lo vincula al pastor Fastulo. Es propaganda familiar pagada con moneda estatal, y a partir de ahora sera la norma. El emisor era, ademas, abuelo de Pompeyo Magno.",
+    "variantes": "Se distinguen subvariantes por la presencia o ausencia del capis y por la posicion de la marca de valor. Se recoge la variante mayoritaria con capis.",
+    "referencias": { "rrc": "RRC 235/1", "sydenham": "Syd. 461" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-235.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/pompeius-fostlus-loba/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-235.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza de Roma con casco alado y jarra ritual delante"
+      },
+      "reverso": {
+        "src": "/assets/monedas/pompeius-fostlus-loba/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-235.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con la loba amamantando a los gemelos, el pastor Fastulo y la higuera Ruminal"
+      }
+    },
+    "etiquetas": ["plata", "denario", "loba", "Romulo y Remo", "Fastulo", "fundacion", "monetario"],
+    "revision": "verificada"
+  },
+  {
+    "id": "caesius-lares-praestites",
+    "nombre": "Denario de L. Cesio con los Lares Prestites",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 19,
+    "fecha": { "desde": -112, "hasta": -111, "texto": "c. 112 - 111 a. C." },
+    "ceca": "Roma",
+    "autoridad": "L. Caesius, triunviro monetal",
+    "anverso": {
+      "descripcion": "Busto juvenil de Veyove visto de espaldas y vuelto a izquierda, desnudo, blandiendo un rayo con la mano derecha alzada. Es una de las representaciones mas inusuales de toda la serie republicana por su escorzo."
+    },
+    "reverso": {
+      "descripcion": "Los dos Lares Prestites sentados a derecha, jovenes y con lanza, con un perro entre ambos; encima, busto de Vulcano con tenazas. A los lados, las letras de control y el nombre del monetario.",
+      "leyenda": "LA·RE / L·CAESI",
+      "leyendaTraducida": "Lares. De Lucio Cesio"
+    },
+    "mito": {
+      "titulo": "Los Lares que guardan la ciudad",
+      "texto": "Los Lares eran espiritus protectores del lugar, y cada casa romana tenia el suyo en un pequeno altar domestico. Los Lares Prestites eran los de rango mas alto: protegian a la ciudad entera, y su templo estaba en lo alto de la Via Sacra. Ovidio cuenta que se les representaba con un perro a los pies porque, como el, montan guardia, ladran ante el extranio y son fieles al umbral. El perro de esta moneda no es una mascota: es el atributo que explica la funcion del dios."
+    },
+    "significado": "Muestra hasta que punto la moneda republicana podia ser erudita. El monetario elige dos divinidades oscuras incluso para los romanos, Veyove y los Lares Prestites, ligadas ambas a cultos arcaicos de la ciudad, y confia en que el publico las descifre. Es tambien un raro ejemplo de anverso en escorzo, que rompe el perfil canonico de la moneda antigua.",
+    "variantes": "Existen numerosas subvariantes por las letras de control del campo. Se recoge la composicion mayoritaria.",
+    "referencias": { "rrc": "RRC 298/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-298.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/caesius-lares-praestites/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-298.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con busto de Veyove de espaldas blandiendo un rayo"
+      },
+      "reverso": {
+        "src": "/assets/monedas/caesius-lares-praestites/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-298.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con los dos Lares Prestites sentados con lanzas y un perro entre ellos"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Lares", "Veyove", "Vulcano", "monetario"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en CRRO la lectura exacta de la leyenda y las variantes de control de RRC 298/1."
+  },
+  {
+    "id": "titurius-sabinus-rapto",
+    "nombre": "Denario del rapto de las sabinas",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -89, "hasta": -89, "texto": "89 a. C." },
+    "ceca": "Roma",
+    "autoridad": "L. Titurius L.f. Sabinus, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza barbada y descubierta del rey sabino Tito Tacio a derecha; detras, la leyenda con su nombre, y bajo la barbilla, una palma.",
+      "leyenda": "SABIN",
+      "leyendaTraducida": "Sabino"
+    },
+    "reverso": {
+      "descripcion": "Dos soldados romanos avanzando en direcciones opuestas, cada uno cargando en brazos a una mujer que se debate con los brazos alzados. En exergo, el nombre del monetario.",
+      "leyenda": "L·TITVRI",
+      "leyendaTraducida": "De Lucio Titurio"
+    },
+    "mito": {
+      "titulo": "El rapto de las sabinas",
+      "texto": "Recien fundada, Roma era una ciudad de hombres sin mujeres, y los pueblos vecinos se negaban a conceder matrimonios a aquella banda de fugitivos. Romulo organizo entonces unos juegos en honor de Neptuno Ecuestre e invito a los sabinos con sus familias; en mitad del espectaculo, a una senial convenida, los romanos se llevaron a las jovenes. La guerra que siguio termino de forma inesperada: las propias raptadas, ya casadas y con hijos, se interpusieron entre sus padres y sus maridos en pleno campo de batalla y forzaron la paz. Roma y los sabinos se fundieron en un solo pueblo, y Tito Tacio reino junto a Romulo."
+    },
+    "significado": "El monetario descendia de familia sabina y presume de ello justo cuando la cuestion es politicamente incandescente: en 89 a. C. Roma esta en plena Guerra Social contra sus aliados italicos, que exigen la ciudadania. Recordar que la propia Roma nacio de la fusion con un pueblo italico, y que un rey sabino compartio trono con Romulo, es un argumento de actualidad disfrazado de mito antiguo.",
+    "variantes": "El mismo monetario emitio en paralelo el reverso del castigo de Tarpeya. Dentro del tipo del rapto hay subvariantes por los simbolos del campo; se recoge la mayoritaria.",
+    "referencias": { "rrc": "RRC 344/1", "sydenham": "Syd. 698" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-344.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/titurius-sabinus-rapto/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-344.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza barbada del rey sabino Tito Tacio de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/titurius-sabinus-rapto/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-344.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con dos soldados romanos cargando en brazos a dos mujeres sabinas"
+      }
+    },
+    "etiquetas": ["plata", "denario", "sabinas", "Tito Tacio", "Romulo", "Guerra Social"],
+    "revision": "verificada"
+  },
+  {
+    "id": "titurius-sabinus-tarpeya",
+    "nombre": "Denario del castigo de Tarpeya",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -89, "hasta": -89, "texto": "89 a. C." },
+    "ceca": "Roma",
+    "autoridad": "L. Titurius L.f. Sabinus, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza barbada y descubierta de Tito Tacio a derecha, con la leyenda de su nombre detras y una palma bajo la barbilla.",
+      "leyenda": "SABIN",
+      "leyendaTraducida": "Sabino"
+    },
+    "reverso": {
+      "descripcion": "Tarpeya de frente, hundida hasta la cintura entre escudos, con los brazos alzados en gesto de suplica; a cada lado, un soldado sabino en el momento de arrojar su escudo sobre ella. Arriba, un creciente lunar o una estrella.",
+      "leyenda": "L·TITVRI",
+      "leyendaTraducida": "De Lucio Titurio"
+    },
+    "mito": {
+      "titulo": "Tarpeya, la traidora aplastada por su premio",
+      "texto": "Tarpeya era hija del comandante de la ciudadela romana durante la guerra con los sabinos. Segun la tradicion se dejo sobornar y prometio abrir la puerta del Capitolio a cambio de lo que los sabinos llevaban en el brazo izquierdo, pensando en sus brazaletes de oro. Cumplio su parte, y ellos cumplieron la suya de forma literal: en el brazo izquierdo llevaban tambien los escudos, y la sepultaron bajo ellos. De su nombre viene la roca Tarpeya, el precipicio del Capitolio desde el que se despenaba a los traidores y que siguio usandose como lugar de ejecucion durante toda la historia de Roma."
+    },
+    "significado": "Es uno de los reversos narrativos mas ambiciosos de la moneda antigua: cuenta una historia completa con desenlace moral en un disco de dieciocho milimetros. El mismo monetario emite a la vez el rapto de las sabinas y este castigo, componiendo un diptico sobre la relacion entre Roma y los sabinos que combina orgullo de linaje y advertencia contra la traicion, en plena Guerra Social.",
+    "variantes": "Hay subvariantes segun aparezca creciente, estrella o ambos sobre la escena. Se recoge la mayoritaria.",
+    "referencias": { "rrc": "RRC 344/2", "sydenham": "Syd. 699" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-344.2",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/titurius-sabinus-tarpeya/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-344.2",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza barbada del rey sabino Tito Tacio"
+      },
+      "reverso": {
+        "src": "/assets/monedas/titurius-sabinus-tarpeya/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-344.2",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con Tarpeya sepultada entre escudos y dos soldados sabinos arrojandolos"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Tarpeya", "Tito Tacio", "traicion", "Capitolio"],
+    "revision": "verificada"
+  },
+  {
+    "id": "marcius-censorinus-marsias",
+    "nombre": "Denario de Marcio Censorino con Marsias",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -82, "hasta": -82, "texto": "82 a. C." },
+    "ceca": "Roma",
+    "autoridad": "L. Marcius Censorinus, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Apolo a derecha, de estilo cuidado y cabello largo recogido, sin leyenda en el campo."
+    },
+    "reverso": {
+      "descripcion": "Marsias caminando a izquierda, calvo y barbado, con el brazo derecho alzado y un odre de vino al hombro izquierdo. Detras, una columna sobre la que se alza una estatua de Victoria. A la derecha, el nombre del monetario en vertical.",
+      "leyenda": "L·CENSOR",
+      "leyendaTraducida": "Lucio Censorino"
+    },
+    "mito": {
+      "titulo": "Marsias, el satiro que reto a Apolo",
+      "texto": "Marsias era un satiro frigio que encontro la flauta doble que Atenea habia tirado y llego a tocarla tan bien que desafio a Apolo y su lira. Perdio el certamen, y el castigo fue atroz: Apolo lo desollo vivo colgado de un pino. En Roma, sin embargo, Marsias tuvo una segunda vida completamente distinta. Su estatua en el Foro, junto a los tribunales, se habia convertido en simbolo de libertas, la libertad civica, y era el punto donde acudian los plebeyos y los deudores liberados. Por eso aparece aqui caminando con el brazo en alto, y no desollado."
+    },
+    "significado": "Reune en las dos caras al verdugo y a la victima de un mismo mito, pero los usa con sentidos opuestos: Apolo como referencia de la gens Marcia, Marsias como emblema de libertad politica. Se acuna en 82 a. C., el anio en que Sila toma Roma y establece su dictadura, lo que convierte la estatua de la libertad en una declaracion nada inocente.",
+    "variantes": "El tipo se emitio con varios simbolos y numerales de control. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 363/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-363.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/marcius-censorinus-marsias/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-363.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza laureada de Apolo de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/marcius-censorinus-marsias/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-363.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con el satiro Marsias caminando con odre al hombro junto a columna con Victoria"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Marsias", "Apolo", "libertas", "Foro"],
+    "revision": "verificada"
+  },
+  {
+    "id": "procilius-juno-sospita",
+    "nombre": "Denario de Procilio con Juno Sospita",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -80, "hasta": -80, "texto": "c. 80 a. C." },
+    "ceca": "Roma",
+    "autoridad": "L. Procilius, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Jupiter a derecha; detras, la marca de valor y el simbolo de control correspondiente a la emision.",
+      "leyenda": "S·C",
+      "leyendaTraducida": "Por decreto del Senado"
+    },
+    "reverso": {
+      "descripcion": "Juno Sospita avanzando a derecha, cubierta con la piel de cabra cuyos cuernos le enmarcan la cabeza, blandiendo una lanza con la derecha y embrazando un escudo; a sus pies, una serpiente erguida. A la derecha, el nombre del monetario.",
+      "leyenda": "L·PROCILI·F",
+      "leyendaTraducida": "Lucio Procilio, hijo"
+    },
+    "mito": {
+      "titulo": "Juno Sospita y la serpiente de Lanuvio",
+      "texto": "Juno Sospita, la Salvadora, era la diosa de Lanuvio, ciudad latina incorporada a Roma, y su aspecto es inconfundible: piel de cabra a modo de capucha con los cuernos hacia arriba, lanza, escudo y zapatos de punta curva. En su santuario habitaba una serpiente sagrada a la que se sometia cada anio a una prueba: una doncella entraba a ciegas en la cueva con una ofrenda de torta de cebada. Si la serpiente aceptaba el alimento, la joven habia probado su virginidad y el anio seria fertil; si lo rechazaba, se auguraba mal anio. Propercio describe el rito con detalle todavia en epoca de Augusto."
+    },
+    "significado": "Es la representacion mas caracteristica de una divinidad estrictamente italica, sin traduccion griega posible, y demuestra que el repertorio republicano no se limitaba al panteon olimpico. El culto de Lanuvio se habia integrado en la religion oficial romana, y ponerlo en el denario es afirmar que lo latino es tan romano como lo capitolino.",
+    "variantes": "La emision presenta numerosos simbolos de control. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 379/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-379.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/procilius-juno-sospita/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-379.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza laureada de Jupiter de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/procilius-juno-sospita/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-379.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con Juno Sospita con piel de cabra, lanza y escudo junto a una serpiente"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Juno Sospita", "Lanuvio", "serpiente", "Jupiter"],
+    "revision": "por-verificar",
+    "notaRevision": "Verificar en CRRO la presencia y posicion exacta de S·C y de la serpiente en la variante mayoritaria de RRC 379/1."
+  },
+  {
+    "id": "roscius-fabatus-doncella-serpiente",
+    "nombre": "Denario de Roscio Fabato con la doncella y la serpiente",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario serrado",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -64, "hasta": -64, "texto": "64 a. C." },
+    "ceca": "Roma",
+    "autoridad": "L. Roscius Fabatus, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza de Juno Sospita a derecha, cubierta con la piel de cabra anudada bajo el cuello y con los cuernos sobre la frente. Detras, un simbolo de control. El canto de la moneda esta dentado.",
+      "leyenda": "L·ROSCI",
+      "leyendaTraducida": "Lucio Roscio"
+    },
+    "reverso": {
+      "descripcion": "Muchacha de pie a derecha, con la tunica cenida, tendiendo la mano hacia una serpiente erguida que se alza ante ella; a sus pies o detras, el simbolo de control que empareja con el del anverso. En exergo, el resto del nombre.",
+      "leyenda": "FABATI",
+      "leyendaTraducida": "Fabato"
+    },
+    "mito": {
+      "titulo": "La prueba anual de la cueva de Lanuvio",
+      "texto": "Este reverso ilustra el rito que en la moneda de Procilio solo se insinuaba. Cada anio, en el bosque sagrado de Juno Sospita en Lanuvio, las jovenes de la ciudad descendian con los ojos vendados a una gruta llevando tortas de cebada en la mano. Dentro vivia una gran serpiente. Si el animal aceptaba la ofrenda, se proclamaba la castidad de la muchacha y se esperaba una cosecha abundante; si la rechazaba, la deshonra era publica y el anio se daba por perdido. El cognomen del monetario, Fabatus, derivado de faba, el haba, parece un guino al grano de la ofrenda."
+    },
+    "significado": "Es una de las pocas monedas antiguas que documenta un ritual religioso concreto en accion, y no solo a la divinidad que lo recibe. El canto dentado, caracteristico de esta emision, se ha explicado tradicionalmente como medida contra el forrado fraudulento de monedas, aunque hoy se discute que fuera eficaz y se considera mas bien una marca de emision.",
+    "variantes": "La emision es celebre por su enorme repertorio de simbolos de control emparejados entre anverso y reverso, con cientos de combinaciones. Se recoge el tipo, no la combinacion concreta.",
+    "referencias": { "rrc": "RRC 412/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-412.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/roscius-fabatus-doncella-serpiente/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-412.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario serrado de plata con cabeza de Juno Sospita cubierta con piel de cabra"
+      },
+      "reverso": {
+        "src": "/assets/monedas/roscius-fabatus-doncella-serpiente/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-412.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con una joven ofreciendo alimento a una serpiente erguida"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Juno Sospita", "Lanuvio", "serpiente", "rito", "serrado"],
+    "revision": "verificada"
+  },
+  {
+    "id": "pomponius-musa-clio",
+    "nombre": "Denario de Pomponio Musa con Clio",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -66, "hasta": -66, "texto": "c. 66 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Q. Pomponius Musa, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Apolo a derecha, con el cabello recogido en mono y un rizo cayendo sobre el cuello. En el campo, el atributo que identifica a la Musa del reverso."
+    },
+    "reverso": {
+      "descripcion": "Clio de pie a izquierda, apoyando el codo en una columna, sosteniendo un rollo de papiro abierto y con una caja de rollos a sus pies. A los lados, el nombre del monetario.",
+      "leyenda": "Q·POMPONI MVSA",
+      "leyendaTraducida": "Quinto Pomponio Musa"
+    },
+    "mito": {
+      "titulo": "Las nueve Musas y Apolo Musageta",
+      "texto": "Las Musas eran hijas de Jupiter y Mnemosine, la Memoria, y presidian cada una un ambito de la creacion: Clio la historia, Calliope la poesia epica, Talia la comedia, Melpomene la tragedia, Terpsicore la danza, Erato la poesia amorosa, Euterpe la musica de flauta, Polimnia los himnos y Urania la astronomia. Apolo las dirigia con el sobrenombre de Musageta, conductor de las Musas. Cada una se reconoce por su atributo, y por eso Clio aparece siempre con el rollo abierto: la historia es lo que queda escrito."
+    },
+    "significado": "Es la broma erudita mas elegante de la numismatica republicana. El monetario se llamaba Musa de cognomen, y aprovecho su magistratura para emitir una serie completa con las nueve Musas, una por cada reverso, todas con el mismo Apolo en el anverso identificado por un atributo distinto. Coleccionar la serie entera era, ya en la Antiguedad, un juego. Es tambien la mejor guia visual conservada para identificar a cada Musa por su atributo.",
+    "variantes": "La serie tiene nueve reversos distintos, uno por Musa, dentro de RRC 410. Se recoge aqui Clio como representante de la serie completa.",
+    "referencias": { "rrc": "RRC 410/5" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-410.5",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/pomponius-musa-clio/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-410.5",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza laureada de Apolo y un pequeno atributo en el campo"
+      },
+      "reverso": {
+        "src": "/assets/monedas/pomponius-musa-clio/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-410.5",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con la Musa Clio de pie sosteniendo un rollo de papiro abierto"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Musas", "Clio", "Apolo", "serie"],
+    "revision": "por-verificar",
+    "notaRevision": "La serie RRC 410 es segura; conviene confirmar en CRRO que la subdivision /5 corresponde exactamente a Clio y no a otra Musa."
+  },
+  {
+    "id": "marcius-philippus-ancus",
+    "nombre": "Denario de Marcio Filipo con Anco Marcio",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -56, "hasta": -56, "texto": "c. 56 a. C." },
+    "ceca": "Roma",
+    "autoridad": "L. Marcius Philippus, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza diademada del rey Anco Marcio a derecha; detras, un lituo, el baston curvo de los augures. Debajo, la leyenda con el nombre del rey.",
+      "leyenda": "ANCVS",
+      "leyendaTraducida": "Anco"
+    },
+    "reverso": {
+      "descripcion": "Estatua ecuestre a derecha sobre una arqueria de cinco arcos que representa un acueducto; bajo los arcos, una flor. A la izquierda, en vertical, la leyenda del monumento.",
+      "leyenda": "PHILIPPVS / AQVA MAR",
+      "leyendaTraducida": "Filipo. Agua Marcia"
+    },
+    "mito": {
+      "titulo": "Anco Marcio, el cuarto rey",
+      "texto": "Anco Marcio fue, segun la tradicion, el cuarto rey de Roma y nieto de Numa Pompilio. Se le atribuia haber extendido la ciudad hasta el Janiculo, haber fundado Ostia en la desembocadura del Tiber y haber tendido el primer puente sobre el rio, el Pons Sublicius, construido enteramente de madera sin un solo clavo de metal para poder desmontarlo ante un ataque. El lituo del anverso alude a su vinculo con la religion augural heredada de Numa: en la memoria romana, Anco es el rey que combino la piedad de su abuelo con la accion practica."
+    },
+    "significado": "Une en una sola moneda el mito y la obra publica. La gens Marcia decia descender de Anco Marcio, y un antepasado del monetario habia construido en 144 a. C. el Aqua Marcia, el acueducto de mejor agua de Roma. El reverso muestra literalmente esa obra, con la estatua ecuestre familiar encima. El mensaje es doble: sangre real legendaria y servicio publico verificable, que es exactamente como se construia el prestigio en la Republica tardia.",
+    "variantes": "Hay ejemplares con la flor bajo los arcos en distinta posicion. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 425/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-425.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/marcius-philippus-ancus/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-425.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza diademada del rey Anco Marcio y un lituo detras"
+      },
+      "reverso": {
+        "src": "/assets/monedas/marcius-philippus-ancus/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-425.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con estatua ecuestre sobre los arcos del acueducto Agua Marcia"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Anco Marcio", "reyes", "acueducto", "monetario"],
+    "revision": "verificada"
+  },
+  {
+    "id": "hostilius-saserna-galia",
+    "nombre": "Denario de Hostilio Saserna con el caudillo galo",
+    "bloque": "mitos-republica",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -48, "hasta": -48, "texto": "48 a. C." },
+    "ceca": "Roma",
+    "autoridad": "L. Hostilius Saserna, triunviro monetal",
+    "anverso": {
+      "descripcion": "Cabeza de un guerrero galo a derecha, barbado, con el cabello largo y erizado en mechones, de rasgos individualizados y expresion tensa. Detras, un escudo galo alargado."
+    },
+    "reverso": {
+      "descripcion": "Guerrero galo de pie en un carro de guerra a derecha, blandiendo una lanza y volviendose hacia atras, mientras el auriga sujeta las riendas. En exergo, el nombre del monetario.",
+      "leyenda": "L·HOSTILIVS SASERNA",
+      "leyendaTraducida": "Lucio Hostilio Saserna"
+    },
+    "mito": null,
+    "significado": "No hay mito en esta moneda, y esa es su importancia: se acuna en 48 a. C., recien terminada la conquista de la Galia, y su tema es una noticia. El retrato del anverso se ha identificado tradicionalmente con Vercingetorix, aunque no hay leyenda que lo confirme y la propuesta sigue discutida. En cualquier caso es uno de los primeros rostros no romanos e individualizados de la serie, y muestra el desplazamiento del reverso republicano desde la mitologia familiar hacia la actualidad militar de los generales del momento.",
+    "variantes": "El monetario emitio varios tipos con temas galos. Se recoge el mas difundido.",
+    "referencias": { "rrc": "RRC 448/2" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-448.2",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/hostilius-saserna-galia/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-448.2",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza de guerrero galo barbado de cabello erizado"
+      },
+      "reverso": {
+        "src": "/assets/monedas/hostilius-saserna-galia/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-448.2",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con guerrero galo blandiendo lanza sobre un carro de guerra con auriga"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Galia", "Vercingetorix", "conquista", "actualidad"],
+    "revision": "verificada"
+  }
+]

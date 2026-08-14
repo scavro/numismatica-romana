@@ -1,0 +1,308 @@
+[
+  {
+    "id": "aes-grave-as-jano",
+    "nombre": "As de aes grave con Jano bifronte",
+    "bloque": "aes-grave",
+    "denominacion": "As",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": 265,
+    "diametroMm": 63,
+    "fecha": { "desde": -225, "hasta": -217, "texto": "c. 225 - 217 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Jano bifronte, con los dos rostros barbados mirando en direcciones opuestas y unidos por la nuca, ocupando todo el disco. Encima, la marca de valor I.",
+      "leyenda": "I"
+    },
+    "reverso": {
+      "descripcion": "Proa de nave de guerra a derecha, con el espolon marcado, la borda y el castillo de proa. Encima, la marca de valor I.",
+      "leyenda": "I"
+    },
+    "mito": {
+      "titulo": "Jano, el dios de los umbrales",
+      "texto": "Jano no tiene equivalente griego: es una divinidad genuinamente romana, la del paso y el comienzo. Sus dos caras miran a la vez a lo que viene y a lo que queda atras, y por eso preside las puertas, los principios de mes y el primer mes del anio, que lleva su nombre. Su templo en el Foro tenia una regla celebre: las puertas permanecian abiertas mientras Roma estuviese en guerra y solo se cerraban en tiempo de paz. Segun la tradicion se cerraron apenas dos o tres veces en toda la historia republicana, y Augusto presumira en sus Res Gestae de haberlas cerrado tres veces el solo."
+    },
+    "significado": "Es la moneda romana por antonomasia antes del denario y la unidad sobre la que se construye todo el sistema de cuentas. Pesa mas de un cuarto de kilo, lo que da la medida de hasta que punto era dinero para transacciones reales y no para el bolsillo. El as fija ademas la pareja de tipos que definira el bronce romano durante mas de dos siglos: una divinidad en el anverso y la proa de nave en el reverso.",
+    "variantes": "La serie de la proa se emitio durante decadas con pesos decrecientes, del patron libral al sextantal. Se recoge aqui la variante mayoritaria de peso reducido, la mas frecuente en colecciones.",
+    "referencias": { "rrc": "RRC 35/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-35.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-grave-as-jano/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Gran moneda de bronce fundido con la cabeza doble de Jano bifronte barbado"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-grave-as-jano/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de bronce fundido con proa de nave de guerra romana hacia la derecha"
+      }
+    },
+    "etiquetas": ["aes grave", "bronce", "Jano", "as", "proa"],
+    "revision": "verificada"
+  },
+  {
+    "id": "aes-grave-semis-saturno",
+    "nombre": "Semis de aes grave con Saturno",
+    "bloque": "aes-grave",
+    "denominacion": "Semis (1/2 as)",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": 132,
+    "diametroMm": 50,
+    "fecha": { "desde": -225, "hasta": -217, "texto": "c. 225 - 217 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza laureada y barbada de Saturno a izquierda, de perfil, ocupando el disco. Detras, la marca de valor S, inicial de semis.",
+      "leyenda": "S"
+    },
+    "reverso": {
+      "descripcion": "Proa de nave a derecha, identica en composicion a la del as pero a menor escala. Encima, la marca de valor S.",
+      "leyenda": "S"
+    },
+    "mito": {
+      "titulo": "Saturno y la edad de oro del Lacio",
+      "texto": "Los romanos contaban que Saturno, destronado por su hijo Jupiter, huyo al Lacio y reino alli en una edad de oro sin propiedad, sin esclavos y sin trabajo forzado. De esa leyenda venia el nombre de Saturnia como antiguo apelativo de Italia. Su fiesta, las Saturnales de diciembre, escenificaba cada anio ese mundo invertido: se suspendian los tribunales, los esclavos comian con sus amos y se intercambiaban regalos. No es casual que el erario publico de Roma, el aerarium Saturni, estuviese en el templo de Saturno al pie del Capitolio: el dios de la abundancia guardaba el dinero del Estado."
+    },
+    "significado": "El semis muestra el principio de lectura del sistema: media unidad, media letra de valor. La eleccion de Saturno para el medio as no es arbitraria; vincula la denominacion con el dios en cuyo templo se custodiaba literalmente el tesoro publico romano.",
+    "variantes": "Como el resto de la serie, se conocen ejemplares de patron libral mas pesados. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 35/2" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-35.2",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-grave-semis-saturno/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.2",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de bronce fundido con cabeza laureada y barbada de Saturno de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-grave-semis-saturno/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.2",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de bronce con proa de nave y la letra S como marca de valor"
+      }
+    },
+    "etiquetas": ["aes grave", "bronce", "Saturno", "semis", "proa"],
+    "revision": "verificada"
+  },
+  {
+    "id": "aes-grave-triens-minerva",
+    "nombre": "Triens de aes grave con Minerva",
+    "bloque": "aes-grave",
+    "denominacion": "Triens (1/3 de as)",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": 88,
+    "diametroMm": 43,
+    "fecha": { "desde": -225, "hasta": -217, "texto": "c. 225 - 217 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza de Minerva a izquierda tocada con casco corintio echado hacia atras, dejando ver el rostro. Debajo, cuatro globulos como marca de valor.",
+      "leyenda": "····"
+    },
+    "reverso": {
+      "descripcion": "Proa de nave a derecha. Encima o debajo, los mismos cuatro globulos que indican cuatro unciae, es decir, un tercio del as.",
+      "leyenda": "····"
+    },
+    "mito": {
+      "titulo": "Minerva y la triada capitolina",
+      "texto": "Minerva es la version romana de Atenea, nacida ya adulta y armada de la cabeza de Jupiter, y como ella preside a la vez la guerra razonada y los oficios que requieren destreza: la carpinteria, la medicina, el tejido, la escritura. En Roma formaba con Jupiter y Juno la triada capitolina, los tres dioses que compartian el gran templo del Capitolio, centro religioso del Estado. Su fiesta, los Quinquatrus de marzo, era dia de asueto para los estudiantes y de honra para los artesanos."
+    },
+    "significado": "El triens es la pieza que mejor explica el sistema de globulos: cuatro puntos, cuatro unciae, un tercio de as. Ese lenguaje de puntos permitia usar la moneda sin saber leer, algo esencial en una sociedad de alfabetizacion limitada, y sobrevivio en el bronce romano mucho despues de que las cifras romanas se generalizasen.",
+    "variantes": "Se documentan casos con el casco de Minerva de tipo distinto y con los globulos dispuestos en otra posicion. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 35/3" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-35.3",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-grave-triens-minerva/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.3",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de bronce fundido con cabeza de Minerva con casco corintio de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-grave-triens-minerva/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.3",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de bronce con proa de nave y cuatro globulos como marca de valor"
+      }
+    },
+    "etiquetas": ["aes grave", "bronce", "Minerva", "triens", "proa"],
+    "revision": "verificada"
+  },
+  {
+    "id": "aes-grave-quadrans-hercules",
+    "nombre": "Quadrans de aes grave con Hercules",
+    "bloque": "aes-grave",
+    "denominacion": "Quadrans (1/4 de as)",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": 66,
+    "diametroMm": 38,
+    "fecha": { "desde": -225, "hasta": -217, "texto": "c. 225 - 217 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza de Hercules joven a izquierda, cubierta con la piel del leon de Nemea anudada al cuello y con las fauces del animal sobre la frente. Detras, tres globulos.",
+      "leyenda": "···"
+    },
+    "reverso": {
+      "descripcion": "Proa de nave a derecha con los mismos tres globulos, que equivalen a tres unciae o un cuarto de as.",
+      "leyenda": "···"
+    },
+    "mito": {
+      "titulo": "Hercules en el Foro Boario",
+      "texto": "Los romanos no consideraban a Hercules un dios prestado sino un visitante que habia estado alli. La leyenda contaba que, de vuelta con los bueyes de Gerion, acampo a orillas del Tiber y le fue robado parte del ganado por Caco, un monstruo que escupia fuego y vivia en una cueva del Aventino; Hercules lo mato y fundo en el lugar el Ara Maxima. Ese altar, en el Foro Boario, era uno de los cultos mas antiguos de la ciudad, y la piel del leon de Nemea que lleva en la moneda alude al primero de sus doce trabajos."
+    },
+    "significado": "Ademas de completar la serie, el quadrans documenta la temprana romanizacion de Hercules, convertido de heroe griego en fundador de un culto local. En terminos economicos es una de las piezas de uso cotidiano mas humilde del sistema: siglos despues, el quadrans seguira siendo el precio proverbial de la entrada a los banos publicos.",
+    "variantes": "Existen ejemplares con la piel de leon representada de forma mas o menos detallada. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 35/4" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-35.4",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-grave-quadrans-hercules/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.4",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de bronce con cabeza de Hercules cubierta por la piel del leon de Nemea"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-grave-quadrans-hercules/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.4",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de bronce con proa de nave y tres globulos como marca de valor"
+      }
+    },
+    "etiquetas": ["aes grave", "bronce", "Hercules", "quadrans", "proa"],
+    "revision": "verificada"
+  },
+  {
+    "id": "aes-grave-sextans-mercurio",
+    "nombre": "Sextans de aes grave con Mercurio",
+    "bloque": "aes-grave",
+    "denominacion": "Sextans (1/6 de as)",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": 44,
+    "diametroMm": 33,
+    "fecha": { "desde": -225, "hasta": -217, "texto": "c. 225 - 217 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza de Mercurio a izquierda tocada con el petaso alado, el sombrero de ala ancha de los viajeros. Debajo, dos globulos como marca de valor.",
+      "leyenda": "··"
+    },
+    "reverso": {
+      "descripcion": "Proa de nave a derecha con los dos globulos correspondientes, equivalentes a dos unciae o un sexto de as.",
+      "leyenda": "··"
+    },
+    "mito": {
+      "titulo": "Mercurio, dios del trato y de la ganancia",
+      "texto": "Mercurio es el mensajero de los dioses, pero su nombre lo delata como algo mas concreto: viene de merx, la mercancia, y de ahi mercator, comerciante. Su templo en el Aventino se dedico en 495 a. C. y estaba ligado al gremio de los mercaderes, que celebraban su fiesta el 15 de mayo rociandose con agua de su fuente para purificar los negocios del anio. Heredero del Hermes griego, conservaba tambien su oficio mas inquietante: guiar las almas de los muertos hasta el umbral del inframundo."
+    },
+    "significado": "En una moneda de valor pequeno, destinada al menudeo diario, la eleccion del dios del comercio es transparente. El sextans muestra que la asignacion de divinidades a denominaciones no era decorativa sino que tenia una logica interna legible para cualquier usuario.",
+    "variantes": "Se conocen variantes en la orientacion del petaso y en la posicion de los globulos. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 35/5" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-35.5",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-grave-sextans-mercurio/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.5",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de bronce con cabeza de Mercurio tocada con el petaso alado"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-grave-sextans-mercurio/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.5",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de bronce con proa de nave y dos globulos como marca de valor"
+      }
+    },
+    "etiquetas": ["aes grave", "bronce", "Mercurio", "sextans", "proa", "comercio"],
+    "revision": "verificada"
+  },
+  {
+    "id": "aes-grave-uncia-roma",
+    "nombre": "Uncia de aes grave con Roma",
+    "bloque": "aes-grave",
+    "denominacion": "Uncia (1/12 de as)",
+    "metal": "bronce",
+    "tecnica": "fundicion",
+    "pesoG": 22,
+    "diametroMm": 26,
+    "fecha": { "desde": -225, "hasta": -217, "texto": "c. 225 - 217 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza de Roma a izquierda con casco frigio o atico, de rasgos juveniles. Detras, un unico globulo que marca el valor minimo de la serie.",
+      "leyenda": "·"
+    },
+    "reverso": {
+      "descripcion": "Proa de nave a derecha con un solo globulo, equivalente a una uncia, la doceava parte del as.",
+      "leyenda": "·"
+    },
+    "mito": {
+      "titulo": "Roma como diosa de si misma",
+      "texto": "La cabeza femenina con casco que aparece en tantas monedas romanas no es una diosa del panteon tradicional sino la personificacion de la propia ciudad. Es una idea de origen griego, la de divinizar a una comunidad politica, que Roma adopto y convirtio en su firma visual: mas que un culto, era un escudo de armas. Curiosamente, el culto formal a Dea Roma se desarrollo antes en las ciudades griegas de Oriente, que levantaron templos a la potencia que las habia sometido, que en la propia Roma."
+    },
+    "significado": "Cierra por abajo la escala del sistema y demuestra su coherencia: la denominacion mas pequena lleva el emblema de la ciudad entera. La uncia es tambien la unidad que da nombre a la fraccion doceava en latin, y de ahi pasara a la onza y a la pulgada de las lenguas modernas.",
+    "variantes": "El tipo de casco varia entre emisiones. Se recoge la variante mayoritaria.",
+    "referencias": { "rrc": "RRC 35/6" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-35.6",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/aes-grave-uncia-roma/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.6",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Pequena moneda de bronce con cabeza de Roma con casco de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/aes-grave-uncia-roma/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-35.6",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de bronce con proa de nave y un solo globulo como marca de valor"
+      }
+    },
+    "etiquetas": ["aes grave", "bronce", "Roma", "uncia", "proa"],
+    "revision": "verificada"
+  }
+]

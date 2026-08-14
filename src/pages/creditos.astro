@@ -1,0 +1,247 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { monedas } from "../lib/monedas";
+
+const conFoto = monedas.filter(
+  (m) => m.imagenes.anverso.origen !== null && m.imagenes.reverso.origen !== null
+);
+const sinFoto = monedas.filter(
+  (m) => m.imagenes.anverso.origen === null || m.imagenes.reverso.origen === null
+);
+const porVerificar = monedas.filter((m) => m.revision === "por-verificar");
+
+const fuentes = [
+  {
+    nombre: "Crawford, Roman Republican Coinage (RRC)",
+    detalle:
+      "Cambridge University Press, 1974. Referencia estandar para toda la moneda republicana; es la numeracion que usan las fichas de este catalogo."
+  },
+  {
+    nombre: "Roman Imperial Coinage I, segunda edicion (RIC I²)",
+    detalle:
+      "Sutherland y Carson, Spink, 1984. Referencia para las emisiones de Augusto."
+  },
+  {
+    nombre: "Coinage of the Roman Republic Online (CRRO)",
+    detalle:
+      "American Numismatic Society. Base de datos abierta que reune ejemplares de museos de todo el mundo bajo la numeracion de Crawford."
+  },
+  {
+    nombre: "Online Coins of the Roman Empire (OCRE)",
+    detalle:
+      "American Numismatic Society. Equivalente para la moneda imperial, indexado por RIC."
+  },
+  {
+    nombre: "Historia Numorum Italy",
+    detalle: "Referencia para el material premonetal y las series italicas."
+  }
+];
+---
+
+<BaseLayout
+  titulo="Creditos y licencias | Numismatica Romana"
+  descripcion="Origen de las imagenes, licencias, bibliografia de referencia y estado de verificacion del catalogo."
+>
+  <header class="cabecera">
+    <p class="nr-eyebrow">Transparencia</p>
+    <h1 class="cabecera__titulo">Creditos, licencias y estado del catalogo</h1>
+    <p class="nr-lede">
+      Un catalogo numismatico sin procedencia declarada no sirve de nada. Esta pagina dice de
+      donde sale cada cosa y que queda por comprobar.
+    </p>
+  </header>
+
+  <section class="nr-panel">
+    <h3>Estado de las fotografias</h3>
+    <p>
+      {conFoto.length} de {monedas.length} piezas tienen fotografia de anverso y reverso con
+      origen y licencia declarados. Las {sinFoto.length} restantes se muestran con un
+      <strong>facsimil esquematico</strong>: un disco generado con el metal, la denominacion y la
+      leyenda reales de la pieza. No es una fotografia y no pretende parecerlo.
+    </p>
+    <p>
+      Las fotografias se incorporan mediante <code>npm run images:fetch</code>, que descarga cada
+      original desde la institucion indicada en el corpus, lo convierte a WebP y lo deja en
+      <code>public/assets/monedas/</code>. Mientras el manifiesto no tenga URL de origen, el
+      facsimil sigue en su sitio.
+    </p>
+  </section>
+
+  <section class="nr-section">
+    <h2 class="seccion__titulo">Politica de imagenes</h2>
+    <p class="nr-prose">
+      Se priorizan fondos de dominio publico y licencias libres, en este orden: colecciones de la
+      American Numismatic Society, material de Wikimedia Commons con licencia CC BY o CC BY-SA, y
+      colecciones institucionales con licencia declarada. Se evitan las imagenes de casas de
+      subastas con derechos reservados.
+    </p>
+    <p class="nr-prose">
+      Toda imagen incorporada conserva en el corpus su institucion, su licencia, su credito y la
+      URL del objeto original, y aparece listada en la tabla de esta pagina. Si detectas una
+      atribucion incorrecta, es un error que corregir, no una licencia que asumir.
+    </p>
+  </section>
+
+  {
+    conFoto.length > 0 && (
+      <section class="nr-section">
+        <h2 class="seccion__titulo">Imagenes incorporadas</h2>
+        <div class="nr-scroll-x">
+          <table class="tabla">
+            <thead>
+              <tr>
+                <th scope="col">Pieza</th>
+                <th scope="col">Institucion</th>
+                <th scope="col">Licencia</th>
+                <th scope="col">Credito</th>
+              </tr>
+            </thead>
+            <tbody>
+              {conFoto.map((m) => (
+                <tr>
+                  <th scope="row">
+                    <a href={`/moneda/${m.id}`}>{m.nombre}</a>
+                  </th>
+                  <td>{m.imagenes.anverso.institucion}</td>
+                  <td class="nr-meta">{m.imagenes.anverso.licencia}</td>
+                  <td>{m.imagenes.anverso.credito}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="nr-section">
+    <h2 class="seccion__titulo">Bibliografia y bases de datos</h2>
+    <dl class="fuentes">
+      {
+        fuentes.map((fuente) => (
+          <div class="fuente">
+            <dt class="fuente__nombre">{fuente.nombre}</dt>
+            <dd class="fuente__detalle">{fuente.detalle}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section class="nr-section">
+    <h2 class="seccion__titulo">Fichas pendientes de verificar</h2>
+    <p class="nr-prose">
+      Estas {porVerificar.length} fichas tienen el tipo y el contexto historico solidos, pero su
+      numero exacto de catalogo o algun detalle de la descripcion necesita comprobarse contra la
+      ficha de CRRO u OCRE. Se marcan en el catalogo con una etiqueta visible en lugar de
+      presentarse como definitivas.
+    </p>
+    <ul class="pendientes">
+      {
+        porVerificar.map((m) => (
+          <li class="pendiente">
+            <a href={`/moneda/${m.id}`}>{m.nombre}</a>
+            <span class="nr-meta">{m.notaRevision}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</BaseLayout>
+
+<style>
+  .cabecera {
+    padding-block: clamp(16px, 3vw, 32px) 8px;
+  }
+
+  .cabecera__titulo {
+    font-size: clamp(1.8rem, 4.4vw, 2.8rem);
+    margin-bottom: 16px;
+  }
+
+  .seccion__titulo {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    margin-bottom: 16px;
+  }
+
+  code {
+    font-family: var(--nr-font-mono);
+    font-size: 0.85em;
+    padding: 2px 6px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 3px;
+    color: var(--nr-gold-soft);
+  }
+
+  .tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--nr-font-sans);
+    font-size: 0.86rem;
+    min-width: 620px;
+  }
+
+  .tabla th,
+  .tabla td {
+    text-align: left;
+    padding: 10px 16px 10px 0;
+    border-bottom: 1px solid var(--nr-border);
+    vertical-align: top;
+  }
+
+  .tabla thead th {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--nr-text-faint);
+    font-weight: 500;
+  }
+
+  .tabla td {
+    color: var(--nr-text-soft);
+  }
+
+  .fuentes {
+    margin: 0;
+    display: grid;
+    gap: 1px;
+    background: var(--nr-border);
+  }
+
+  .fuente {
+    padding: 16px 4px;
+    background: var(--nr-bg);
+  }
+
+  .fuente__nombre {
+    font-family: var(--nr-font-display);
+    color: var(--nr-text);
+    margin-bottom: 4px;
+  }
+
+  .fuente__detalle {
+    margin: 0;
+    color: var(--nr-text-soft);
+    font-size: 0.92rem;
+  }
+
+  .pendientes {
+    list-style: none;
+    margin: 20px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 1px;
+    background: var(--nr-border);
+  }
+
+  .pendiente {
+    display: grid;
+    gap: 4px;
+    padding: 14px 4px;
+    background: var(--nr-bg);
+  }
+
+  .pendiente span {
+    color: var(--nr-text-muted);
+  }
+</style>

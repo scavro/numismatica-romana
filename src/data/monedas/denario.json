@@ -1,0 +1,257 @@
+[
+  {
+    "id": "denario-anonimo-dioscuros",
+    "nombre": "Primer denario con los Dioscuros",
+    "bloque": "denario",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 4.5,
+    "diametroMm": 19,
+    "fecha": { "desde": -211, "hasta": -206, "texto": "desde c. 211 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza de Roma a derecha con casco alado de tipo frigio, el cabello recogido en tres mechones y pendiente en forma de racimo. Detras de la nuca, la marca de valor.",
+      "leyenda": "X",
+      "leyendaTraducida": "Diez, es decir, diez ases"
+    },
+    "reverso": {
+      "descripcion": "Los Dioscuros a caballo al galope a derecha, con lanza en ristre, manto al viento y gorro conico coronado por una estrella. En exergo, la leyenda dentro de un marco lineal en relieve.",
+      "leyenda": "ROMA",
+      "leyendaTraducida": "Roma"
+    },
+    "mito": {
+      "titulo": "Castor y Polux en el lago Regilo",
+      "texto": "Castor y Polux, hijos de Leda, eran gemelos de padre distinto: uno mortal, otro engendrado por Jupiter. Cuando Castor murio, Polux renuncio a la mitad de su inmortalidad para compartirla con su hermano, y ambos pasaron a alternar dias entre el cielo y el mundo de los muertos, hasta convertirse en la constelacion de Geminis. Roma los adopto por una razon muy concreta: la tradicion contaba que en la batalla del lago Regilo, hacia 499 a. C., dos jinetes de belleza sobrenatural aparecieron combatiendo del lado romano y despues fueron vistos abrevando sus caballos en la fuente Yuturna del Foro, donde anunciaron la victoria. Su templo se levanto en ese punto exacto."
+    },
+    "significado": "Es el nacimiento de la moneda mas influyente de la Antiguedad. Creado hacia 211 a. C. en el peor momento de la Segunda Guerra Punica, el denario sustituyo un sistema arruinado por otro estable que duraria mas de cuatro siglos y medio, y dio nombre a monedas que aun se acunaban en el siglo XX, del dinar al dinero. Su marca X declara literalmente lo que vale: diez ases. El tipo, ademas, es impersonal por decision politica: habla la Republica, no un magistrado.",
+    "variantes": "Hacia 141 a. C. la marca de valor cambio a XVI al retasarse el denario en dieciseis ases, y poco despues volvio la X como simbolo convencional. Se recoge aqui el tipo original con X.",
+    "referencias": { "rrc": "RRC 44/5" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-44.5",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/denario-anonimo-dioscuros/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-44.5",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza de Roma con casco alado y marca de valor X"
+      },
+      "reverso": {
+        "src": "/assets/monedas/denario-anonimo-dioscuros/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-44.5",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con los Dioscuros a caballo al galope con lanzas y estrellas sobre los gorros"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Dioscuros", "Roma", "reforma"],
+    "revision": "verificada"
+  },
+  {
+    "id": "quinario-anonimo",
+    "nombre": "Quinario anonimo",
+    "bloque": "denario",
+    "denominacion": "Quinario (1/2 denario)",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 2.25,
+    "diametroMm": 15,
+    "fecha": { "desde": -211, "hasta": -206, "texto": "desde c. 211 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza de Roma a derecha con casco alado, identica en composicion a la del denario pero a menor modulo. Detras, la marca de valor.",
+      "leyenda": "V",
+      "leyendaTraducida": "Cinco, es decir, cinco ases"
+    },
+    "reverso": {
+      "descripcion": "Los Dioscuros a caballo al galope a derecha con las lanzas caladas, replicando el reverso del denario. En exergo, la leyenda en marco lineal.",
+      "leyenda": "ROMA",
+      "leyendaTraducida": "Roma"
+    },
+    "mito": null,
+    "significado": "El quinario completa la escala de plata por abajo y demuestra la coherencia interna de la reforma: mismos tipos, mismo mensaje, valor mitad y marca V. Se acuno en cantidades mucho menores que el denario y desaparecio pronto de la circulacion, para reaparecer a finales del siglo II a. C. con el tipo de la Victoria, heredado del victoriato.",
+    "variantes": "No presenta variantes significativas en su primera emision.",
+    "referencias": { "rrc": "RRC 44/6" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-44.6",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/quinario-anonimo/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-44.6",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Pequena moneda de plata con cabeza de Roma con casco alado y marca de valor V"
+      },
+      "reverso": {
+        "src": "/assets/monedas/quinario-anonimo/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-44.6",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata con los Dioscuros a caballo, leyenda ROMA en exergo"
+      }
+    },
+    "etiquetas": ["plata", "quinario", "Dioscuros", "reforma"],
+    "revision": "verificada"
+  },
+  {
+    "id": "sestercio-republicano",
+    "nombre": "Sestercio de plata republicano",
+    "bloque": "denario",
+    "denominacion": "Sestercio (1/4 de denario)",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 1.13,
+    "diametroMm": 12,
+    "fecha": { "desde": -211, "hasta": -206, "texto": "desde c. 211 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza de Roma a derecha con casco alado, en un modulo diminuto que apenas deja espacio para el detalle. Detras, la marca de valor en forma de dos y medio.",
+      "leyenda": "IIS",
+      "leyendaTraducida": "Dos ases y medio"
+    },
+    "reverso": {
+      "descripcion": "Los Dioscuros a caballo al galope a derecha, muy esquematizados por el tamano de la pieza. En exergo, la leyenda.",
+      "leyenda": "ROMA",
+      "leyendaTraducida": "Roma"
+    },
+    "mito": null,
+    "significado": "Es la moneda romana mas pequena del sistema republicano y la que explica un nombre que hara fortuna: sestertius viene de semis tertius, el tercero a medias, esto es, dos unidades y media. De ahi su marca IIS. Aunque como pieza fisica de plata fue efimera, el sestercio sobrevivio como unidad de cuenta y en el siglo I a. C. era ya la moneda en la que los romanos expresaban patrimonios, precios y fortunas. Augusto lo resucitara como gran moneda de oricalco.",
+    "variantes": "Sin variantes relevantes en la emision inicial.",
+    "referencias": { "rrc": "RRC 44/7" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-44.7",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/sestercio-republicano/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-44.7",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda diminuta de plata con cabeza de Roma con casco y marca de valor IIS"
+      },
+      "reverso": {
+        "src": "/assets/monedas/sestercio-republicano/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-44.7",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata muy pequeno con los Dioscuros a caballo esquematizados"
+      }
+    },
+    "etiquetas": ["plata", "sestercio", "Dioscuros", "reforma", "unidad de cuenta"],
+    "revision": "verificada"
+  },
+  {
+    "id": "as-sextantal-jano-proa",
+    "nombre": "As sextantal acunado",
+    "bloque": "denario",
+    "denominacion": "As",
+    "metal": "bronce",
+    "tecnica": "acunacion",
+    "pesoG": 54,
+    "diametroMm": 34,
+    "fecha": { "desde": -211, "hasta": -200, "texto": "desde c. 211 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Jano bifronte, con los dos rostros barbados unidos por la nuca. Encima, la marca de valor I. La pieza ya no esta fundida en molde sino golpeada entre cunos.",
+      "leyenda": "I"
+    },
+    "reverso": {
+      "descripcion": "Proa de nave a derecha con el espolon y la borda marcados; encima, la marca de valor I, y debajo, en exergo, la leyenda.",
+      "leyenda": "ROMA",
+      "leyendaTraducida": "Roma"
+    },
+    "mito": null,
+    "significado": "Documenta el cambio tecnico decisivo del bronce romano: se abandona la fundicion en molde y se pasa a la acunacion entre cunos, lo que solo es posible porque el peso del as ha caido a un sexto de libra, unos 54 gramos. La misma reforma que crea el denario reduce el bronce a moneda fiduciaria de menudeo. El peso seguira bajando durante el siglo II a. C. hasta el patron uncial, hacia 141 a. C., cuando el denario pasa a valer dieciseis ases en lugar de diez.",
+    "variantes": "La serie se emitio despues con marcas de magistrados y simbolos de control. Se recoge el tipo anonimo mayoritario.",
+    "referencias": { "rrc": "RRC 56/2" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-56.2",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/as-sextantal-jano-proa/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-56.2",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de bronce acunada con la cabeza doble laureada de Jano bifronte"
+      },
+      "reverso": {
+        "src": "/assets/monedas/as-sextantal-jano-proa/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-56.2",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de bronce con proa de nave, marca I y leyenda ROMA en exergo"
+      }
+    },
+    "etiquetas": ["bronce", "as", "Jano", "proa", "reforma"],
+    "revision": "verificada"
+  },
+  {
+    "id": "denario-luna-biga",
+    "nombre": "Denario de Luna en biga",
+    "bloque": "denario",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.9,
+    "diametroMm": 18,
+    "fecha": { "desde": -169, "hasta": -158, "texto": "c. 169 - 158 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Republica romana, emision anonima",
+    "anverso": {
+      "descripcion": "Cabeza de Roma a derecha con casco alado y marca de valor detras de la nuca, siguiendo el modelo fijado en la reforma.",
+      "leyenda": "X"
+    },
+    "reverso": {
+      "descripcion": "Luna conduciendo una biga a derecha, con el creciente lunar sobre la cabeza; sostiene las riendas con la mano izquierda y una fusta con la derecha. En exergo, la leyenda.",
+      "leyenda": "ROMA",
+      "leyendaTraducida": "Roma"
+    },
+    "mito": {
+      "titulo": "Luna, la que atraviesa la noche",
+      "texto": "Luna es la personificacion romana de la luna, equivalente a la Selene griega, y se la representa siempre con el creciente asomando tras los hombros o sobre la frente. Su carro de dos caballos es el contrapunto exacto del carro solar de cuatro: la noche va mas ligera que el dia. En el culto romano acabo confundiendose con Diana, que asumio la faceta lunar, y su templo del Aventino era antiguo y muy popular. En la moneda, sin embargo, su funcion es sobre todo formal: dar variedad a un reverso que llevaba medio siglo repitiendo lo mismo."
+    },
+    "significado": "Marca el fin del monopolio de los Dioscuros. A partir de mediados del siglo II a. C. el reverso del denario empieza a alternar Dioscuros, Luna en biga, Victoria en biga y Diana, y esa apertura del repertorio es el primer sintoma del proceso que llevara a los magistrados monetales a elegir tema propio. La rigidez de 211 a. C. dura poco mas de dos generaciones.",
+    "variantes": "La serie de bigas se acuno con multiples simbolos de control y firmas de magistrado. Se recoge el tipo anonimo mayoritario.",
+    "referencias": { "rrc": "RRC 187/1" },
+    "enlacePermanente": "https://numismatics.org/crro/id/rrc-187.1",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/denario-luna-biga/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-187.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con cabeza de Roma con casco alado y marca de valor"
+      },
+      "reverso": {
+        "src": "/assets/monedas/denario-luna-biga/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/crro/id/rrc-187.1",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata con Luna conduciendo un carro de dos caballos y creciente lunar"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Luna", "biga"],
+    "revision": "por-verificar",
+    "notaRevision": "Tipo y periodo solidos, pero conviene confirmar en CRRO la subdivision exacta de RRC 187 y el rango de fechas antes de darlo por cerrado."
+  }
+]

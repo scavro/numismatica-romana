@@ -1,0 +1,97 @@
+---
+import "../styles/global.css";
+
+type Props = {
+  titulo: string;
+  descripcion?: string;
+};
+
+const { titulo, descripcion = "Catalogo de numismatica romana desde la fundacion de Roma hasta la muerte de Augusto." } =
+  Astro.props;
+
+const canonica = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin);
+const ruta = Astro.url.pathname.replace(/\/$/, "") || "/";
+
+const navegacion = [
+  { href: "/", etiqueta: "Inicio" },
+  { href: "/tipos", etiqueta: "Tipos de moneda" },
+  { href: "/catalogo", etiqueta: "Catalogo" },
+  { href: "/anatomia", etiqueta: "Como se lee" },
+  { href: "/glosario", etiqueta: "Glosario" },
+  { href: "/creditos", etiqueta: "Creditos" }
+];
+
+const datosEstructurados = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Numismatica Romana",
+  url: (Astro.site ?? Astro.url.origin).toString(),
+  description:
+    "Catalogo divulgativo de la moneda romana desde los origenes de la ciudad hasta la muerte de Augusto.",
+  inLanguage: "es"
+};
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={descripcion} />
+    <meta name="theme-color" content="#0b0a08" />
+    <link rel="canonical" href={canonica.href} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Numismatica Romana" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={canonica.href} />
+    <meta property="og:locale" content="es_ES" />
+    <meta name="twitter:card" content="summary" />
+    <title>{titulo}</title>
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(datosEstructurados)} />
+  </head>
+
+  <body>
+    <div class="nr-shell">
+      <header class="nr-header">
+        <div class="nr-wrap nr-header__inner">
+          <a class="nr-brand" href="/">Numismatica <span>Romana</span></a>
+          <nav class="nr-nav" aria-label="Principal">
+            {
+              navegacion.map((item) => (
+                <a
+                  href={item.href}
+                  aria-current={
+                    item.href === "/" ? (ruta === "/" ? "page" : undefined) : ruta.startsWith(item.href) ? "page" : undefined
+                  }
+                >
+                  {item.etiqueta}
+                </a>
+              ))
+            }
+          </nav>
+        </div>
+      </header>
+
+      <main class="nr-main">
+        <div class="nr-wrap">
+          <slot />
+        </div>
+      </main>
+
+      <footer class="nr-footer">
+        <div class="nr-wrap">
+          <p>
+            Catalogo divulgativo. Las referencias siguen a Crawford (RRC) para la Republica y a
+            RIC I<sup>2</sup> para Augusto, con enlaces permanentes a
+            <a href="https://numismatics.org/crro/" rel="noopener noreferrer">CRRO</a> y
+            <a href="https://numismatics.org/ocre/" rel="noopener noreferrer">OCRE</a>
+            de la American Numismatic Society.
+          </p>
+          <p>Creditos y licencias de las imagenes en <a href="/creditos">Creditos</a>.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

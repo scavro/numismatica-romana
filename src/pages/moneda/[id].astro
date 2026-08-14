@@ -1,0 +1,328 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CoinViewer from "../../components/CoinViewer.astro";
+import { monedas, bloquePorId, formatearAnio } from "../../lib/monedas";
+import type { Coin } from "../../lib/schemas/coin.schema";
+
+export function getStaticPaths() {
+  return monedas.map((moneda) => ({
+    params: { id: moneda.id },
+    props: { moneda }
+  }));
+}
+
+const { moneda } = Astro.props as { moneda: Coin };
+
+const bloque = bloquePorId(moneda.bloque);
+const indice = monedas.findIndex((m) => m.id === moneda.id);
+const anterior = indice > 0 ? monedas[indice - 1] : undefined;
+const siguiente = indice < monedas.length - 1 ? monedas[indice + 1] : undefined;
+
+// El metal ya tiene su propio chip con color: no se repite como etiqueta.
+const etiquetasVisibles = moneda.etiquetas.filter((e) => e !== moneda.metal).slice(0, 6);
+
+const referencias = Object.entries(moneda.referencias).filter(([, v]) => Boolean(v)) as [
+  string,
+  string
+][];
+
+const etiquetasCatalogo: Record<string, string> = {
+  rrc: "Crawford",
+  ric: "RIC",
+  sydenham: "Sydenham",
+  bmcrr: "BMCRR",
+  hn: "Historia Numorum"
+};
+
+const filas: { clave: string; valor: string }[] = [
+  { clave: "Denominacion", valor: moneda.denominacion },
+  { clave: "Metal", valor: moneda.metal },
+  { clave: "Tecnica", valor: moneda.tecnica === "fundicion" ? "Fundicion en molde" : "Acunacion entre cunos" },
+  { clave: "Peso", valor: moneda.pesoG !== null ? `${moneda.pesoG} g aprox.` : "Variable, sin normalizar" },
+  {
+    clave: "Modulo",
+    valor: moneda.diametroMm
+      ? `${moneda.diametroMm} mm de diametro`
+      : moneda.dimensionesMm
+        ? `${moneda.dimensionesMm.alto} x ${moneda.dimensionesMm.ancho} mm`
+        : "Irregular"
+  },
+  { clave: "Datacion", valor: moneda.fecha.texto },
+  { clave: "Ceca", valor: moneda.ceca },
+  { clave: "Autoridad emisora", valor: moneda.autoridad }
+];
+---
+
+<BaseLayout
+  titulo={`${moneda.nombre} | Numismatica Romana`}
+  descripcion={`${moneda.denominacion} de ${moneda.fecha.texto}. ${moneda.significado.slice(0, 150)}…`}
+>
+  <nav class="migas nr-meta" aria-label="Ruta">
+    <a href="/catalogo">Catalogo</a>
+    <span aria-hidden="true">/</span>
+    <a href={`/catalogo#${bloque.id}`}>{bloque.titulo}</a>
+  </nav>
+
+  <article class="ficha">
+    <header class="ficha__cabecera">
+      <p class="nr-eyebrow">
+        {bloque.titulo} · {formatearAnio(moneda.fecha.desde)}
+        {moneda.fecha.hasta !== moneda.fecha.desde && ` — ${formatearAnio(moneda.fecha.hasta)}`}
+      </p>
+      <h1 class="ficha__titulo">{moneda.nombre}</h1>
+      <div class="nr-chips">
+        <span class="nr-chip nr-chip--metal" style={`--chip-metal:var(--metal-${moneda.metal})`}>
+          {moneda.metal}
+        </span>
+        {etiquetasVisibles.map((e) => <span class="nr-chip">{e}</span>)}
+        {moneda.revision === "por-verificar" && <span class="nr-chip nr-chip--aviso">Referencia por verificar</span>}
+      </div>
+    </header>
+
+    <div class="ficha__cuerpo">
+      <div class="ficha__visor">
+        <CoinViewer moneda={moneda} tamano={340} />
+      </div>
+
+      <div class="ficha__datos">
+        <table class="nr-datos">
+          <tbody>
+            {
+              filas.map((fila) => (
+                <tr>
+                  <th scope="row">{fila.clave}</th>
+                  <td>{fila.valor}</td>
+                </tr>
+              ))
+            }
+            <tr>
+              <th scope="row">Referencias</th>
+              <td>
+                {referencias.map(([clave, valor], i) => (
+                  <>
+                    {i > 0 && " · "}
+                    <span title={etiquetasCatalogo[clave] ?? clave}>{valor}</span>
+                  </>
+                ))}
+                {
+                  moneda.enlacePermanente && (
+                    <>
+                      <br />
+                      <a href={moneda.enlacePermanente} rel="noopener noreferrer" target="_blank">
+                        Ficha en {moneda.enlacePermanente.includes("/crro/") ? "CRRO" : "OCRE"}
+                      </a>
+                    </>
+                  )
+                }
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <section class="caras">
+      <div class="cara">
+        <p class="nr-eyebrow">Anverso</p>
+        {moneda.anverso.leyenda && <p class="nr-legend">{moneda.anverso.leyenda}</p>}
+        {
+          moneda.anverso.leyendaTraducida && (
+            <p class="cara__traduccion">«{moneda.anverso.leyendaTraducida}»</p>
+          )
+        }
+        <p class="cara__descripcion">{moneda.anverso.descripcion}</p>
+      </div>
+
+      <div class="cara">
+        <p class="nr-eyebrow">Reverso</p>
+        {moneda.reverso.leyenda && <p class="nr-legend">{moneda.reverso.leyenda}</p>}
+        {
+          moneda.reverso.leyendaTraducida && (
+            <p class="cara__traduccion">«{moneda.reverso.leyendaTraducida}»</p>
+          )
+        }
+        <p class="cara__descripcion">{moneda.reverso.descripcion}</p>
+      </div>
+    </section>
+
+    {
+      moneda.mito && (
+        <section class="nr-panel mito">
+          <p class="nr-eyebrow">El mito</p>
+          <h2>{moneda.mito.titulo}</h2>
+          <p>{moneda.mito.texto}</p>
+        </section>
+      )
+    }
+
+    <section class="bloque-texto">
+      <h2 class="bloque-texto__titulo">Por que importa</h2>
+      <p class="nr-prose">{moneda.significado}</p>
+    </section>
+
+    {
+      moneda.variantes && (
+        <section class="bloque-texto">
+          <h2 class="bloque-texto__titulo">Sobre las variantes</h2>
+          <p class="nr-prose">{moneda.variantes}</p>
+        </section>
+      )
+    }
+
+    {
+      moneda.revision === "por-verificar" && moneda.notaRevision && (
+        <aside class="nota-revision">
+          <p class="nr-eyebrow">Nota de revision</p>
+          <p>{moneda.notaRevision}</p>
+        </aside>
+      )
+    }
+  </article>
+
+  <nav class="paginacion" aria-label="Navegacion entre piezas">
+    {
+      anterior ? (
+        <a href={`/moneda/${anterior.id}`} class="paginacion__enlace">
+          <span class="nr-meta">Anterior</span>
+          <span>{anterior.nombre}</span>
+        </a>
+      ) : (
+        <span />
+      )
+    }
+    {
+      siguiente && (
+        <a href={`/moneda/${siguiente.id}`} class="paginacion__enlace paginacion__enlace--der">
+          <span class="nr-meta">Siguiente</span>
+          <span>{siguiente.nombre}</span>
+        </a>
+      )
+    }
+  </nav>
+</BaseLayout>
+
+<style>
+  .migas {
+    display: flex;
+    gap: 10px;
+    padding-block: 6px 24px;
+  }
+
+  .ficha__cabecera {
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--nr-border);
+    margin-bottom: 34px;
+  }
+
+  .ficha__titulo {
+    font-size: clamp(1.9rem, 4.6vw, 3rem);
+    margin-bottom: 18px;
+  }
+
+  .ficha__cuerpo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(26px, 5vw, 56px);
+    align-items: start;
+  }
+
+  @media (max-width: 860px) {
+    .ficha__cuerpo {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .ficha__visor {
+    display: flex;
+    justify-content: center;
+    padding: clamp(20px, 4vw, 40px);
+    background: radial-gradient(ellipse at 50% 35%, rgba(201, 162, 39, 0.08), transparent 70%);
+    border: 1px solid var(--nr-border);
+    border-radius: var(--nr-radius-lg);
+  }
+
+  .caras {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: clamp(20px, 4vw, 40px);
+    margin-block: clamp(36px, 6vw, 60px);
+  }
+
+  .cara {
+    padding-top: 20px;
+    border-top: 2px solid var(--nr-gold-dim);
+  }
+
+  .cara__traduccion {
+    color: var(--nr-text-muted);
+    font-style: italic;
+    margin-bottom: 12px;
+  }
+
+  .cara__descripcion {
+    color: var(--nr-text-soft);
+    margin: 0;
+  }
+
+  .mito {
+    margin-block: clamp(30px, 5vw, 50px);
+  }
+
+  .mito h2 {
+    font-size: 1.25rem;
+    color: var(--nr-gold-soft);
+    margin-bottom: 12px;
+  }
+
+  .mito p:last-child {
+    margin-bottom: 0;
+    color: var(--nr-text-soft);
+  }
+
+  .bloque-texto {
+    margin-block: clamp(28px, 5vw, 44px);
+  }
+
+  .bloque-texto__titulo {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+  }
+
+  .nota-revision {
+    padding: 16px 20px;
+    border: 1px dashed var(--nr-border-gold);
+    border-radius: var(--nr-radius);
+    color: var(--nr-text-muted);
+    font-size: 0.9rem;
+  }
+
+  .nota-revision p:last-child {
+    margin-bottom: 0;
+  }
+
+  .paginacion {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: clamp(40px, 7vw, 72px);
+    padding-top: 28px;
+    border-top: 1px solid var(--nr-border);
+  }
+
+  .paginacion__enlace {
+    display: grid;
+    gap: 4px;
+    text-decoration: none;
+    color: var(--nr-text-soft);
+    max-width: 46%;
+  }
+
+  .paginacion__enlace:hover {
+    color: var(--nr-gold-soft);
+  }
+
+  .paginacion__enlace--der {
+    text-align: right;
+    margin-left: auto;
+  }
+</style>

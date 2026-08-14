@@ -1,0 +1,437 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   NUMISMATICA ROMANA
+   Paleta de gabinete: fondo de vitrina oscura, metales al frente.
+   Los tokens estan pensados para poder convivir despues con los de
+   Uchronia Romae sin colisionar (todos van prefijados con --nr-).
+   ============================================================ */
+
+:root {
+  --nr-font-display: "Cinzel", "Cormorant Garamond", Georgia, serif;
+  --nr-font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --nr-font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --nr-font-mono: ui-monospace, "SFMono-Regular", "Menlo", monospace;
+
+  --nr-bg: #0b0a08;
+  --nr-bg-deep: #060505;
+  --nr-surface: #14110d;
+  --nr-elevated: #1d1813;
+  --nr-feature: #262019;
+
+  --nr-text: #f0e9df;
+  --nr-text-soft: #b8ab99;
+  --nr-text-muted: #8a7d6c;
+  --nr-text-faint: #5c5347;
+
+  --nr-gold: #c9a227;
+  --nr-gold-soft: #e2c469;
+  --nr-gold-dim: #8a6f1c;
+  --nr-silver: #b9c0c6;
+  --nr-silver-soft: #dde2e6;
+  --nr-bronze: #a1683a;
+  --nr-bronze-soft: #cf9560;
+  --nr-copper: #9c5a34;
+  --nr-orichalcum: #c4922f;
+
+  --nr-border: rgba(240, 233, 223, 0.11);
+  --nr-border-strong: rgba(240, 233, 223, 0.24);
+  --nr-border-gold: rgba(201, 162, 39, 0.42);
+
+  --nr-radius: 3px;
+  --nr-radius-lg: 6px;
+
+  --nr-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --nr-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --nr-shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+
+  --nr-max: 1180px;
+  --nr-max-prose: 68ch;
+}
+
+/* Colores por metal, usados en fichas, filtros y en el visor 3D. */
+:root {
+  --metal-oro: #d4af37;
+  --metal-plata: #c3cad0;
+  --metal-bronce: #a67244;
+  --metal-cobre: #a85c33;
+  --metal-oricalco: #c99b34;
+  --metal-electro: #d8c98a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--nr-bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(201, 162, 39, 0.09) 0%, transparent 60%),
+    radial-gradient(ellipse 120% 90% at 50% 40%, transparent 50%, rgba(0, 0, 0, 0.5) 100%);
+  background-attachment: fixed;
+  color: var(--nr-text);
+  font-family: var(--nr-font-serif);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--nr-font-display);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: 0.01em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0 0 1em;
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--nr-gold-soft);
+  text-decoration-color: rgba(201, 162, 39, 0.4);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--nr-gold);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 2px solid var(--nr-gold);
+  outline-offset: 3px;
+}
+
+/* ---------- Estructura ---------- */
+
+.nr-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.nr-wrap {
+  width: 100%;
+  max-width: var(--nr-max);
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 32px);
+}
+
+.nr-main {
+  flex: 1;
+  padding-block: clamp(32px, 6vw, 64px);
+}
+
+.nr-section {
+  margin-block: clamp(48px, 8vw, 88px);
+}
+
+.nr-prose {
+  max-width: var(--nr-max-prose);
+  color: var(--nr-text-soft);
+}
+
+.nr-prose strong {
+  color: var(--nr-text);
+  font-weight: 600;
+}
+
+/* ---------- Cabecera y navegacion ---------- */
+
+.nr-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  backdrop-filter: blur(12px);
+  background: rgba(11, 10, 8, 0.86);
+  border-bottom: 1px solid var(--nr-border);
+}
+
+.nr-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 62px;
+  flex-wrap: wrap;
+  padding-block: 8px;
+}
+
+.nr-brand {
+  font-family: var(--nr-font-display);
+  font-size: 1.02rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--nr-text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nr-brand span {
+  color: var(--nr-gold);
+}
+
+.nr-nav {
+  display: flex;
+  gap: clamp(10px, 2vw, 22px);
+  flex-wrap: wrap;
+}
+
+.nr-nav a {
+  font-family: var(--nr-font-sans);
+  font-size: 0.76rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--nr-text-muted);
+  text-decoration: none;
+  padding-block: 6px;
+  border-bottom: 1px solid transparent;
+}
+
+.nr-nav a:hover {
+  color: var(--nr-text);
+}
+
+.nr-nav a[aria-current="page"] {
+  color: var(--nr-gold);
+  border-bottom-color: var(--nr-gold);
+}
+
+/* ---------- Pie ---------- */
+
+.nr-footer {
+  border-top: 1px solid var(--nr-border);
+  padding-block: 36px;
+  font-family: var(--nr-font-sans);
+  font-size: 0.8rem;
+  color: var(--nr-text-faint);
+}
+
+.nr-footer a {
+  color: var(--nr-text-muted);
+}
+
+/* ---------- Tipografia de apoyo ---------- */
+
+.nr-eyebrow {
+  font-family: var(--nr-font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--nr-gold-dim);
+  margin-bottom: 12px;
+}
+
+.nr-lede {
+  font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+  color: var(--nr-text-soft);
+  max-width: 62ch;
+}
+
+.nr-meta {
+  font-family: var(--nr-font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--nr-text-muted);
+}
+
+/* ---------- Rejillas ---------- */
+
+.nr-grid {
+  display: grid;
+  gap: clamp(18px, 3vw, 30px);
+  grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
+}
+
+/* ---------- Tarjeta de moneda ---------- */
+
+.nr-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  background: linear-gradient(165deg, var(--nr-surface), var(--nr-bg-deep));
+  border: 1px solid var(--nr-border);
+  border-radius: var(--nr-radius-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nr-card:hover {
+  border-color: var(--nr-border-gold);
+  transform: translateY(-3px);
+  box-shadow: var(--nr-shadow);
+}
+
+.nr-card__title {
+  font-family: var(--nr-font-display);
+  font-size: 1.02rem;
+  color: var(--nr-text);
+  line-height: 1.3;
+}
+
+.nr-card__sub {
+  font-family: var(--nr-font-sans);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  color: var(--nr-text-muted);
+  text-transform: uppercase;
+}
+
+.nr-card__body {
+  font-size: 0.92rem;
+  color: var(--nr-text-soft);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- Etiquetas ---------- */
+
+.nr-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--nr-font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--nr-border);
+  color: var(--nr-text-muted);
+  background: rgba(255, 255, 255, 0.02);
+  white-space: nowrap;
+}
+
+.nr-chip--metal::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--chip-metal, var(--nr-text-muted));
+  box-shadow: 0 0 6px var(--chip-metal, transparent);
+}
+
+.nr-chip--aviso {
+  border-color: rgba(201, 162, 39, 0.4);
+  color: var(--nr-gold-soft);
+}
+
+.nr-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+/* ---------- Tabla de datos ---------- */
+
+.nr-datos {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--nr-font-sans);
+  font-size: 0.86rem;
+}
+
+.nr-datos th,
+.nr-datos td {
+  text-align: left;
+  padding: 9px 12px 9px 0;
+  border-bottom: 1px solid var(--nr-border);
+  vertical-align: top;
+}
+
+.nr-datos th {
+  color: var(--nr-text-muted);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  width: 38%;
+  white-space: nowrap;
+}
+
+.nr-datos td {
+  color: var(--nr-text-soft);
+}
+
+/* ---------- Bloques de texto destacados ---------- */
+
+.nr-panel {
+  padding: clamp(20px, 3vw, 30px);
+  background: linear-gradient(160deg, var(--nr-surface), transparent);
+  border: 1px solid var(--nr-border);
+  border-left: 2px solid var(--nr-gold-dim);
+  border-radius: var(--nr-radius);
+}
+
+.nr-panel h3 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  color: var(--nr-gold-soft);
+}
+
+.nr-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.nr-legend {
+  font-family: var(--nr-font-mono);
+  font-size: 0.88rem;
+  letter-spacing: 0.09em;
+  color: var(--nr-gold-soft);
+  word-break: break-word;
+}
+
+/* ---------- Utilidades ---------- */
+
+.nr-scroll-x {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

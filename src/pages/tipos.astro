@@ -1,0 +1,327 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { monedas } from "../lib/monedas";
+
+/**
+ * Mapa de denominaciones del periodo. Es la puerta de entrada al catalogo:
+ * antes de mirar piezas concretas conviene saber que tipos de moneda existian
+ * y como se relacionaban entre si.
+ */
+const sistemas = [
+  {
+    id: "premonetal",
+    titulo: "Sin moneda",
+    rango: "s. VIII - c. 300 a. C.",
+    nota: "El valor se mide a peso. No hay denominaciones porque no hay piezas normalizadas.",
+    piezas: [
+      { nombre: "Aes rude", metal: "bronce", peso: "irregular", valor: "Se pesa en cada pago" },
+      { nombre: "Ramo secco", metal: "bronce", peso: "irregular", valor: "Lingote fraccionable" },
+      { nombre: "Aes signatum", metal: "bronce", peso: "1.500 - 1.600 g", valor: "Lingote garantizado por el Estado" }
+    ]
+  },
+  {
+    id: "aes-grave",
+    titulo: "El bronce fundido",
+    rango: "c. 280 - 211 a. C.",
+    nota: "Primer sistema de denominaciones romano. La unidad es el as, dividido en doce unciae, y el valor se lee en globulos.",
+    piezas: [
+      { nombre: "As", metal: "bronce", peso: "265 - 324 g", valor: "1 as = 12 unciae" },
+      { nombre: "Semis", metal: "bronce", peso: "~132 g", valor: "1/2 as · marca S" },
+      { nombre: "Triens", metal: "bronce", peso: "~88 g", valor: "1/3 de as · 4 globulos" },
+      { nombre: "Quadrans", metal: "bronce", peso: "~66 g", valor: "1/4 de as · 3 globulos" },
+      { nombre: "Sextans", metal: "bronce", peso: "~44 g", valor: "1/6 de as · 2 globulos" },
+      { nombre: "Uncia", metal: "bronce", peso: "~22 g", valor: "1/12 de as · 1 globulo" }
+    ]
+  },
+  {
+    id: "plata-arcaica",
+    titulo: "La plata de patron griego",
+    rango: "c. 320 - 212 a. C.",
+    nota: "Moneda romana pensada para circular fuera del Lacio, con pesos tomados del sistema griego.",
+    piezas: [
+      { nombre: "Didracma", metal: "plata", peso: "~7,3 g", valor: "Patron griego, para el sur de Italia" },
+      { nombre: "Quadrigatus", metal: "plata", peso: "~6,8 g", valor: "Didracma tardio, 6 escrupulos" },
+      { nombre: "Victoriato", metal: "plata", peso: "~3,4 g", valor: "Sin marca de valor, para el exterior" }
+    ]
+  },
+  {
+    id: "denario",
+    titulo: "El sistema del denario",
+    rango: "c. 211 - 44 a. C.",
+    nota: "La reforma de 211 a. C. articula plata y bronce en una sola escala. Hacia 141 a. C. el denario pasa de 10 a 16 ases.",
+    piezas: [
+      { nombre: "Denario", metal: "plata", peso: "4,5 g y luego 3,9 g", valor: "10 ases · despues 16 · marca X" },
+      { nombre: "Quinario", metal: "plata", peso: "~2,25 g", valor: "1/2 denario · marca V" },
+      { nombre: "Sestercio", metal: "plata", peso: "~1,13 g", valor: "1/4 de denario · marca IIS" },
+      { nombre: "As sextantal", metal: "bronce", peso: "~54 g y bajando", valor: "Unidad de bronce, ya acunada" },
+      { nombre: "Aureo", metal: "oro", peso: "8 - 11 g", valor: "Excepcional hasta Cesar" }
+    ]
+  },
+  {
+    id: "augusto",
+    titulo: "El sistema de Augusto",
+    rango: "desde c. 23 a. C.",
+    nota: "Primera escala completa y coherente de oro, plata, laton y cobre. El color del metal indica el valor.",
+    piezas: [
+      { nombre: "Aureo", metal: "oro", peso: "~7,85 g", valor: "25 denarios" },
+      { nombre: "Quinario de oro", metal: "oro", peso: "~3,9 g", valor: "1/2 aureo" },
+      { nombre: "Denario", metal: "plata", peso: "~3,8 g", valor: "4 sestercios · 16 ases" },
+      { nombre: "Quinario de plata", metal: "plata", peso: "~1,9 g", valor: "1/2 denario" },
+      { nombre: "Sestercio", metal: "oricalco", peso: "~25 g", valor: "4 ases · laton amarillo" },
+      { nombre: "Dupondio", metal: "oricalco", peso: "~12,5 g", valor: "2 ases · laton amarillo" },
+      { nombre: "As", metal: "cobre", peso: "~11 g", valor: "4 cuadrantes · cobre rojizo" },
+      { nombre: "Semis", metal: "cobre", peso: "~3,8 g", valor: "1/2 as" },
+      { nombre: "Quadrans", metal: "cobre", peso: "~3,2 g", valor: "1/4 de as" }
+    ]
+  }
+];
+
+const cadenaAugustea = [
+  { pieza: "1 aureo", igual: "25 denarios", metal: "oro" },
+  { pieza: "1 denario", igual: "4 sestercios", metal: "plata" },
+  { pieza: "1 sestercio", igual: "2 dupondios", metal: "oricalco" },
+  { pieza: "1 dupondio", igual: "2 ases", metal: "oricalco" },
+  { pieza: "1 as", igual: "4 cuadrantes", metal: "cobre" }
+];
+
+const contexto = [
+  { concepto: "Paga anual de un legionario bajo Augusto", cifra: "900 sestercios" },
+  { concepto: "Censo minimo para pertenecer al orden ecuestre", cifra: "400.000 sestercios" },
+  { concepto: "Censo minimo del orden senatorial", cifra: "1.000.000 de sestercios" },
+  { concepto: "Entrada a los banos publicos", cifra: "1 cuadrante" },
+  { concepto: "Modio de trigo (unos 8,7 litros), precio corriente", cifra: "3 - 4 sestercios" }
+];
+
+const cuenta = (id: string) => monedas.filter((m) => m.bloque === id).length;
+---
+
+<BaseLayout
+  titulo="Tipos de moneda | Numismatica Romana"
+  descripcion="Las denominaciones romanas entre 753 a. C. y 14 d. C.: del aes rude al sistema de Augusto, con pesos, metales y equivalencias."
+>
+  <header class="cabecera">
+    <p class="nr-eyebrow">Antes de empezar</p>
+    <h1 class="cabecera__titulo">Que tipos de moneda hubo en este periodo</h1>
+    <p class="nr-lede">
+      Roma no tuvo un sistema monetario, sino cinco sucesivos, cada uno construido sobre las
+      ruinas del anterior. Esta pagina es el mapa: que piezas existieron, cuanto pesaban y como
+      se cambiaban entre si.
+    </p>
+  </header>
+
+  {
+    sistemas.map((sistema) => (
+      <section class="sistema">
+        <header class="sistema__cabecera">
+          <div>
+            <p class="nr-eyebrow">{sistema.rango}</p>
+            <h2 class="sistema__titulo">{sistema.titulo}</h2>
+          </div>
+          <p class="sistema__nota nr-prose">
+            {sistema.nota}
+            {cuenta(sistema.id) > 0 && (
+              <>
+                {" "}
+                <a href={`/catalogo#${sistema.id}`}>Ver las {cuenta(sistema.id)} piezas del catalogo.</a>
+              </>
+            )}
+          </p>
+        </header>
+
+        <div class="nr-scroll-x">
+          <table class="tabla">
+            <thead>
+              <tr>
+                <th scope="col">Denominacion</th>
+                <th scope="col">Metal</th>
+                <th scope="col">Peso tipico</th>
+                <th scope="col">Valor</th>
+              </tr>
+            </thead>
+            <tbody>
+              {sistema.piezas.map((pieza) => (
+                <tr>
+                  <th scope="row">{pieza.nombre}</th>
+                  <td>
+                    <span class="nr-chip nr-chip--metal" style={`--chip-metal:var(--metal-${pieza.metal})`}>
+                      {pieza.metal}
+                    </span>
+                  </td>
+                  <td class="nr-meta">{pieza.peso}</td>
+                  <td>{pieza.valor}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ))
+  }
+
+  <section class="nr-section">
+    <p class="nr-eyebrow">La escala completa</p>
+    <h2 class="sistema__titulo">Como encajan entre si desde 23 a. C.</h2>
+    <ol class="cadena">
+      {
+        cadenaAugustea.map((paso) => (
+          <li class="cadena__paso" style={`--m:var(--metal-${paso.metal})`}>
+            <span class="cadena__pieza">{paso.pieza}</span>
+            <span class="cadena__igual" aria-hidden="true">=</span>
+            <span class="cadena__valor">{paso.igual}</span>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="nr-prose">
+      Encadenando toda la escala, un aureo de oro equivale a 1.600 cuadrantes de cobre. Esa
+      distancia entre el extremo alto y el bajo del sistema es la que permite que la misma moneda
+      sirva para comprar una finca y para pagar el bano.
+    </p>
+  </section>
+
+  <section class="nr-section">
+    <p class="nr-eyebrow">Para hacerse una idea</p>
+    <h2 class="sistema__titulo">Que compraba ese dinero</h2>
+    <div class="nr-scroll-x">
+      <table class="tabla">
+        <tbody>
+          {
+            contexto.map((fila) => (
+              <tr>
+                <th scope="row">{fila.concepto}</th>
+                <td class="cifra">{fila.cifra}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="nr-meta contexto__aviso">
+      Cifras de orden de magnitud, tomadas de valores citados por las fuentes antiguas. Los
+      precios variaban enormemente segun la epoca, la region y la cosecha.
+    </p>
+  </section>
+</BaseLayout>
+
+<style>
+  .cabecera {
+    padding-block: clamp(16px, 3vw, 32px) 8px;
+  }
+
+  .cabecera__titulo {
+    font-size: clamp(1.8rem, 4.4vw, 2.8rem);
+    margin-bottom: 16px;
+  }
+
+  .sistema {
+    margin-block: clamp(38px, 6vw, 64px);
+  }
+
+  .sistema__cabecera {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(16px, 4vw, 40px);
+    align-items: start;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--nr-border);
+  }
+
+  @media (max-width: 820px) {
+    .sistema__cabecera {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .sistema__titulo {
+    font-size: clamp(1.35rem, 3vw, 1.9rem);
+  }
+
+  .sistema__nota {
+    margin: 0;
+    font-size: 0.96rem;
+  }
+
+  .tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--nr-font-sans);
+    font-size: 0.88rem;
+    min-width: 520px;
+  }
+
+  .tabla th,
+  .tabla td {
+    text-align: left;
+    padding: 11px 16px 11px 0;
+    border-bottom: 1px solid var(--nr-border);
+    vertical-align: middle;
+  }
+
+  .tabla thead th {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--nr-text-faint);
+    font-weight: 500;
+  }
+
+  .tabla tbody th {
+    font-family: var(--nr-font-display);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--nr-text);
+    white-space: nowrap;
+  }
+
+  .tabla td {
+    color: var(--nr-text-soft);
+  }
+
+  .cifra {
+    font-family: var(--nr-font-mono);
+    color: var(--nr-gold-soft);
+    white-space: nowrap;
+  }
+
+  .cadena {
+    list-style: none;
+    margin: 26px 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+
+  .cadena__paso {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    border: 1px solid var(--nr-border);
+    border-left: 3px solid var(--m);
+    border-radius: var(--nr-radius);
+    background: linear-gradient(100deg, color-mix(in srgb, var(--m) 8%, transparent), transparent 60%);
+    flex-wrap: wrap;
+  }
+
+  .cadena__pieza {
+    font-family: var(--nr-font-display);
+    font-size: 1.05rem;
+    min-width: 9ch;
+  }
+
+  .cadena__igual {
+    color: var(--nr-text-faint);
+  }
+
+  .cadena__valor {
+    color: var(--nr-text-soft);
+    font-family: var(--nr-font-sans);
+    font-size: 0.9rem;
+  }
+
+  .contexto__aviso {
+    margin-top: 14px;
+    max-width: 70ch;
+  }
+</style>

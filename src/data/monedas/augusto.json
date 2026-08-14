@@ -1,0 +1,620 @@
+[
+  {
+    "id": "octavio-aegypto-capta",
+    "nombre": "Denario AEGYPTO CAPTA",
+    "bloque": "augusto",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -28, "hasta": -27, "texto": "c. 28 - 27 a. C." },
+    "ceca": "Ceca itinerante en Oriente o Roma",
+    "autoridad": "C. Iulius Caesar Octavianus, imperator",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Octavio a derecha, ya sin barba, con el retrato juvenil e idealizado que sera canonico durante todo el reinado. Alrededor, su titulatura consular.",
+      "leyenda": "CAESAR COS·VI",
+      "leyendaTraducida": "Cesar, consul por sexta vez"
+    },
+    "reverso": {
+      "descripcion": "Cocodrilo del Nilo caminando a derecha sobre linea de suelo, tratado con detalle de escamas y fauces. Encima, la leyenda que anuncia la anexion.",
+      "leyenda": "AEGYPTO CAPTA",
+      "leyendaTraducida": "Conquistado Egipto"
+    },
+    "mito": null,
+    "significado": "Anuncia el final de las guerras civiles y el hecho economico que hara posible el Principado. Con la muerte de Cleopatra en 30 a. C., Egipto no se convierte en una provincia mas sino en propiedad personal del princeps, administrada por un prefecto de rango ecuestre y vetada a los senadores. Su trigo alimentara Roma y su tesoro saneara las finanzas del Estado. El cocodrilo se convierte a partir de aqui en el emblema estandar de Egipto en la iconografia romana.",
+    "variantes": "Existen emisiones paralelas con hipopotamo y con la leyenda dispuesta de otro modo. Se recoge la variante mayoritaria del cocodrilo.",
+    "referencias": { "ric": "RIC I² 275" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.275",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/octavio-aegypto-capta/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.275",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con la cabeza laureada de Octavio joven de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/octavio-aegypto-capta/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.275",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con un cocodrilo del Nilo y la leyenda AEGYPTO CAPTA"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Octavio", "Egipto", "Cleopatra", "conquista"],
+    "revision": "verificada"
+  },
+  {
+    "id": "augusto-ob-civis-servatos",
+    "nombre": "Denario de la corona civica",
+    "bloque": "augusto",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -27, "hasta": -26, "texto": "c. 27 - 26 a. C." },
+    "ceca": "Hispania (Colonia Patricia) o Roma",
+    "autoridad": "Imperator Caesar Augustus",
+    "anverso": {
+      "descripcion": "Cabeza descubierta o laureada de Augusto a derecha, con el retrato oficial de rasgos juveniles y mechones ordenados sobre la frente. Alrededor, el nuevo nombre concedido en enero de 27 a. C.",
+      "leyenda": "CAESAR AVGVSTVS",
+      "leyendaTraducida": "Cesar Augusto"
+    },
+    "reverso": {
+      "descripcion": "Corona civica de hojas de roble con las cintas anudadas, ocupando el campo, y en su interior la leyenda que explica el motivo de la concesion.",
+      "leyenda": "OB CIVIS SERVATOS",
+      "leyendaTraducida": "Por haber salvado a los ciudadanos"
+    },
+    "mito": {
+      "titulo": "La corona de roble, el mayor honor del soldado",
+      "texto": "La corona civica era, en la escala de condecoraciones militares romanas, la mas alta que podia recibir un ciudadano despues de la corona graminea. Se concedia a quien hubiera salvado la vida de un conciudadano en combate manteniendo el terreno, y estaba hecha de hojas de roble, el arbol de Jupiter. Su valor era enorme precisamente porque era barata: no premiaba la conquista sino la proteccion. Cuando el Senado se la concede a Augusto en 27 a. C. junto al nombre nuevo y a las coronas de laurel de su puerta, esta reformulando su poder entero en esos terminos."
+    },
+    "significado": "Es la moneda que explica la operacion politica de 27 a. C. mejor que ningun texto. Augusto no aparece como conquistador sino como salvador de ciudadanos, es decir, el hombre que puso fin a las guerras civiles. La corona civica se convierte en emblema permanente del regimen y colgara sobre la puerta de su casa en el Palatino durante el resto de su vida.",
+    "variantes": "El tipo se emite en denario y aureo con leyendas y coronas de composicion ligeramente distinta. Se recoge el denario mayoritario.",
+    "referencias": { "ric": "RIC I² 277" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.277",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-ob-civis-servatos/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.277",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con el retrato oficial de Augusto de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-ob-civis-servatos/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.277",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con corona civica de hojas de roble y la leyenda OB CIVIS SERVATOS"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Augusto", "corona civica", "27 a. C.", "Principado"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE la ceca y el rango de fechas de RIC I² 277; la atribucion a Colonia Patricia se discute."
+  },
+  {
+    "id": "augusto-capricornio",
+    "nombre": "Denario del Capricornio",
+    "bloque": "augusto",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -18, "hasta": -16, "texto": "c. 18 - 16 a. C." },
+    "ceca": "Hispania (Colonia Patricia)",
+    "autoridad": "Imperator Caesar Augustus",
+    "anverso": {
+      "descripcion": "Cabeza descubierta de Augusto a derecha, con el retrato canonico de la madurez temprana. Alrededor, la leyenda con su nombre.",
+      "leyenda": "AVGVSTVS",
+      "leyendaTraducida": "Augusto"
+    },
+    "reverso": {
+      "descripcion": "Capricornio a derecha, criatura de medio cuerpo de cabra y cola de pez, sosteniendo un globo entre las patas delanteras; sobre el lomo, una cornucopia, y bajo el, un timon. Alrededor o en exergo, la leyenda.",
+      "leyenda": "AVGVSTVS",
+      "leyendaTraducida": "Augusto"
+    },
+    "mito": {
+      "titulo": "El Capricornio, signo de un nacimiento politico",
+      "texto": "El Capricornio es una criatura hibrida procedente de la astrologia babilonica que los griegos identificaron con la cabra Amaltea, nodriza de Jupiter, colocada entre las estrellas. Augusto lo adopto como emblema personal, y Suetonio cuenta que hizo acunar moneda con el porque bajo ese signo se habia producido su concepcion, no su nacimiento, que fue en septiembre. Los atributos que lo acompanan explican el mensaje sin necesidad de horoscopo: el globo es el dominio del mundo, el timon el gobierno, la cornucopia la abundancia que trae la paz."
+    },
+    "significado": "Es el emblema personal de Augusto, tan reconocible que aparecera en estandartes de legion, gemas, corazas y edificios durante siglos. La moneda muestra la nueva forma de propaganda del regimen: en lugar de proclamar victorias concretas, propone un simbolo abstracto que asocia el poder del princeps con el orden del cosmos, sugiriendo que su gobierno estaba escrito de antemano.",
+    "variantes": "Se emite en denario y aureo, con y sin timon. Se recoge la variante mayoritaria.",
+    "referencias": { "ric": "RIC I² 126" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.126",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-capricornio/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.126",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con la cabeza descubierta de Augusto de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-capricornio/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.126",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con un Capricornio sosteniendo un globo, con cornucopia y timon"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Augusto", "Capricornio", "astrologia", "emblema"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE la correspondencia de RIC I² 126 con la variante que incluye timon y cornucopia."
+  },
+  {
+    "id": "augusto-signis-receptis",
+    "nombre": "Denario SIGNIS RECEPTIS",
+    "bloque": "augusto",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -19, "hasta": -18, "texto": "c. 19 - 18 a. C." },
+    "ceca": "Roma o ceca oriental",
+    "autoridad": "Imperator Caesar Augustus",
+    "anverso": {
+      "descripcion": "Cabeza descubierta de Augusto a derecha con el retrato oficial. Alrededor, la leyenda con su nombre y titulos.",
+      "leyenda": "CAESAR AVGVSTVS",
+      "leyendaTraducida": "Cesar Augusto"
+    },
+    "reverso": {
+      "descripcion": "Parto arrodillado a derecha, vestido a la oriental con pantalones y gorro frigio, tendiendo con ambas manos un estandarte legionario en gesto de entrega. Alrededor, la leyenda.",
+      "leyenda": "SIGNIS RECEPTIS",
+      "leyendaTraducida": "Recuperados los estandartes"
+    },
+    "mito": null,
+    "significado": "Celebra la reparacion de la mayor humillacion militar que Roma recordaba. En 53 a. C., en Carras, los partos habian aniquilado al ejercito de Craso y capturado las aguilas legionarias; para la mentalidad romana perder un aguila era perder el alma de la legion. En 20 a. C. Augusto recupero los estandartes por via diplomatica, sin combatir, y monto con ello una campana de propaganda desproporcionada: monedas, el escudo de la coraza de Prima Porta, un arco triunfal. El mensaje es deliberado: la nueva Roma consigue con autoridad lo que la vieja no consiguio con legiones.",
+    "variantes": "Se emite tambien con el tipo del arco triunfal y con el templo de Marte Ultor. Se recoge la variante mayoritaria del parto arrodillado.",
+    "referencias": { "ric": "RIC I² 287" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.287",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-signis-receptis/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.287",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con el retrato de Augusto de perfil a derecha"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-signis-receptis/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.287",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con un parto arrodillado entregando un estandarte legionario"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Augusto", "partos", "Carras", "estandartes", "diplomacia"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE la ceca de RIC I² 287 y si la leyenda del anverso corresponde a esta variante concreta."
+  },
+  {
+    "id": "augusto-cometa-divus-iulius",
+    "nombre": "Denario del cometa de Julio",
+    "bloque": "augusto",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -19, "hasta": -18, "texto": "c. 19 - 18 a. C." },
+    "ceca": "Ceca hispana o italiana",
+    "autoridad": "Imperator Caesar Augustus",
+    "anverso": {
+      "descripcion": "Cabeza descubierta de Augusto a derecha, con el retrato canonico y sin corona. Alrededor, la leyenda con su nombre.",
+      "leyenda": "CAESAR AVGVSTVS",
+      "leyendaTraducida": "Cesar Augusto"
+    },
+    "reverso": {
+      "descripcion": "Cometa de ocho rayos con la cola dirigida hacia arriba, ocupando el centro del campo. Alrededor, la leyenda que lo identifica.",
+      "leyenda": "DIVVS IVLIVS",
+      "leyendaTraducida": "El divino Julio"
+    },
+    "mito": {
+      "titulo": "El sidus Iulium",
+      "texto": "El cometa de julio del 44 a. C., visible siete dias durante los juegos funerarios de Cesar, fue declarado prueba de su ascension al cielo. Los romanos lo llamaron sidus Iulium, el astro juliano, y a partir de entonces la estrella se aniadio a las estatuas de Cesar sobre la frente. Plinio conservo un fragmento de las memorias de Augusto donde este admite que, mientras el pueblo creia que el astro anunciaba la divinizacion de su padre, el lo interpreto en privado como una senial referida a si mismo. Es una de las pocas veces en que Augusto explica por escrito como fabricaba su propia imagen."
+    },
+    "significado": "Reduce a un unico simbolo geometrico todo el argumento dinastico: si Cesar es un dios y esa es la senial que lo prueba, el heredero es hijo de dios. Que Augusto siga acunando este tipo veinticinco anios despues del cometa muestra que no era un recuerdo sino un pilar permanente de la legitimidad del regimen.",
+    "variantes": "Existen variantes con la cola del cometa hacia abajo y con distinto numero de rayos. Se recoge la mayoritaria.",
+    "referencias": { "ric": "RIC I² 37" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.37",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-cometa-divus-iulius/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.37",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con la cabeza descubierta de Augusto de perfil"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-cometa-divus-iulius/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.37",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso con un cometa de ocho rayos y la leyenda DIVVS IVLIVS"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Augusto", "cometa", "Cesar", "divinizacion"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE la subdivision exacta de RIC I² 37 y la orientacion de la cola en la variante mayoritaria."
+  },
+  {
+    "id": "augusto-aureo-gaius-lucius",
+    "nombre": "Aureo de Cayo y Lucio Cesares",
+    "bloque": "augusto",
+    "denominacion": "Aureo",
+    "metal": "oro",
+    "tecnica": "acunacion",
+    "pesoG": 7.85,
+    "diametroMm": 19,
+    "fecha": { "desde": -2, "hasta": 4, "texto": "2 a. C. - 4 d. C." },
+    "ceca": "Lugdunum",
+    "autoridad": "Imperator Caesar Augustus",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Augusto a derecha, con el retrato oficial ya maduro pero sin senales de edad. Alrededor, la titulatura completa con el titulo de padre de la patria.",
+      "leyenda": "CAESAR AVGVSTVS DIVI F PATER PATRIAE",
+      "leyendaTraducida": "Cesar Augusto, hijo del divino, padre de la patria"
+    },
+    "reverso": {
+      "descripcion": "Cayo y Lucio Cesares de pie de frente, togados, cada uno con la mano apoyada en un escudo y una lanza plantada detras; entre ambos, arriba, un simpulum y un lituo, insignias sacerdotales. En exergo, la leyenda.",
+      "leyenda": "C·L·CAESARES AVGVSTI F COS DESIG PRINC IVVENT",
+      "leyendaTraducida": "Cayo y Lucio Cesares, hijos de Augusto, consules designados, principes de la juventud"
+    },
+    "mito": null,
+    "significado": "Es la moneda de la sucesion, y una de las de mayor tirada de todo el reinado. Augusto adopto a sus nietos Cayo y Lucio, hijos de Julia y Agripa, y los presento como herederos con quince y doce anios, exhibiendolos en el dinero de todo el Imperio. El plan fracaso: Lucio murio en Marsella en el 2 d. C. y Cayo en Licia en el 4 d. C., lo que obligo a Augusto a adoptar a Tiberio. La moneda quedo como testimonio de una dinastia que no llego a existir.",
+    "variantes": "Se emite en aureo y denario con la misma composicion. Se recoge el aureo, y el denario equivalente es RIC I² 207.",
+    "referencias": { "ric": "RIC I² 206" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.206",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-aureo-gaius-lucius/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.206",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de oro con la cabeza laureada de Augusto de perfil a derecha"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-aureo-gaius-lucius/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.206",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de oro con Cayo y Lucio Cesares togados con escudos y lanzas"
+      }
+    },
+    "etiquetas": ["oro", "aureo", "Augusto", "Cayo y Lucio", "sucesion", "Lugdunum"],
+    "revision": "verificada"
+  },
+  {
+    "id": "augusto-denario-gaius-lucius",
+    "nombre": "Denario de Cayo y Lucio Cesares",
+    "bloque": "augusto",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -2, "hasta": 4, "texto": "2 a. C. - 4 d. C." },
+    "ceca": "Lugdunum",
+    "autoridad": "Imperator Caesar Augustus",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Augusto a derecha con la titulatura completa alrededor, en la version en plata del tipo dinastico.",
+      "leyenda": "CAESAR AVGVSTVS DIVI F PATER PATRIAE",
+      "leyendaTraducida": "Cesar Augusto, hijo del divino, padre de la patria"
+    },
+    "reverso": {
+      "descripcion": "Cayo y Lucio Cesares de pie de frente, togados, con escudos y lanzas; entre las cabezas, simpulum y lituo. En exergo, la leyenda de sus titulos.",
+      "leyenda": "C·L·CAESARES AVGVSTI F COS DESIG PRINC IVVENT",
+      "leyendaTraducida": "Cayo y Lucio Cesares, hijos de Augusto, consules designados, principes de la juventud"
+    },
+    "mito": null,
+    "significado": "Es, con diferencia, el denario mas abundante del reinado de Augusto y probablemente la moneda romana mas conocida del cambio de era: circulo por todo el Imperio en cantidades enormes y llego incluso a la India, donde aparece en tesorillos junto a otras piezas augusteas. Su ubicuidad la convirtio en el rostro con el que la mayoria de los habitantes del Imperio conocia a su princeps.",
+    "variantes": "Hay subvariantes por la presencia o ausencia del simpulum y el lituo y por su orientacion. Se recoge la mayoritaria, con ambas insignias.",
+    "referencias": { "ric": "RIC I² 207" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.207",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-denario-gaius-lucius/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.207",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con la cabeza laureada de Augusto de perfil a derecha"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-denario-gaius-lucius/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.207",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata con Cayo y Lucio Cesares togados con escudos y lanzas"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Augusto", "Cayo y Lucio", "sucesion", "Lugdunum"],
+    "revision": "verificada"
+  },
+  {
+    "id": "augusto-sestercio-oricalco",
+    "nombre": "Sestercio de oricalco",
+    "bloque": "augusto",
+    "denominacion": "Sestercio",
+    "metal": "oricalco",
+    "tecnica": "acunacion",
+    "pesoG": 25,
+    "diametroMm": 35,
+    "fecha": { "desde": -23, "hasta": -15, "texto": "desde c. 23 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Emision senatorial bajo Augusto, con nombre de triunviro monetal",
+    "anverso": {
+      "descripcion": "Corona civica de hojas de roble encerrando la leyenda dedicatoria en tres o cuatro lineas, flanqueada a veces por dos ramas de laurel. La composicion prescinde por completo del retrato.",
+      "leyenda": "OB CIVIS SERVATOS",
+      "leyendaTraducida": "Por haber salvado a los ciudadanos"
+    },
+    "reverso": {
+      "descripcion": "Leyenda circular con el nombre del triunviro monetal responsable de la emision, y en el centro las letras que indican la autoridad emisora.",
+      "leyenda": "S·C",
+      "leyendaTraducida": "Por decreto del Senado"
+    },
+    "mito": null,
+    "significado": "Es la pieza clave de la reforma de c. 23 a. C. y una leccion de reparto de poder. Augusto se reserva el oro y la plata; el bronce y el laton quedan formalmente en manos del Senado, y por eso llevan las letras S C bien visibles. La innovacion tecnica es el oricalco, un laton de cobre y cinc de color amarillo dorado que distingue a simple vista el sestercio y el dupondio del cobre rojizo del as. El sestercio se convierte asi en la moneda de referencia para precios y patrimonios, y lo seguira siendo trescientos anios.",
+    "variantes": "Cada anio cambia el nombre del triunviro monetal, generando decenas de variantes. Se recoge la composicion tipo, no un magistrado concreto.",
+    "referencias": { "ric": "RIC I² 377" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.377",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-sestercio-oricalco/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.377",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Gran moneda de laton amarillo con corona civica de roble rodeando una leyenda"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-sestercio-oricalco/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.377",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de laton con las letras S C grandes y el nombre del magistrado alrededor"
+      }
+    },
+    "etiquetas": ["oricalco", "sestercio", "Augusto", "Senado", "reforma", "corona civica"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE la referencia concreta de la serie de triunviros monetales; RIC I² 377 corresponde a un magistrado especifico."
+  },
+  {
+    "id": "augusto-dupondio-oricalco",
+    "nombre": "Dupondio de oricalco",
+    "bloque": "augusto",
+    "denominacion": "Dupondio",
+    "metal": "oricalco",
+    "tecnica": "acunacion",
+    "pesoG": 12.5,
+    "diametroMm": 28,
+    "fecha": { "desde": -23, "hasta": -15, "texto": "desde c. 23 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Emision senatorial bajo Augusto, con nombre de triunviro monetal",
+    "anverso": {
+      "descripcion": "Leyenda circular con el nombre y titulos de Augusto rodeando un campo central donde se inscribe el resto del texto, sin retrato en las emisiones de este grupo.",
+      "leyenda": "AVGVSTVS TRIBVNIC POTEST",
+      "leyendaTraducida": "Augusto, con potestad tribunicia"
+    },
+    "reverso": {
+      "descripcion": "Nombre del triunviro monetal en leyenda circular, con las letras de autoridad senatorial ocupando el centro del campo.",
+      "leyenda": "S·C",
+      "leyendaTraducida": "Por decreto del Senado"
+    },
+    "mito": null,
+    "significado": "Completa por arriba la escala del bronce y demuestra la logica del sistema: mismo metal amarillo que el sestercio, la mitad de valor, la mitad de peso. La mencion de la potestad tribunicia no es decorativa: era el poder que permitia a Augusto proteger a la plebe y vetar, y desde el ano en que empezo a contarla, en 23 a. C., se convirtio en la forma oficial de datar su reinado sin usar el lenguaje de la monarquia.",
+    "variantes": "Como el sestercio, varia el magistrado responsable cada anio. Se recoge la composicion tipo.",
+    "referencias": { "ric": "RIC I² 379" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.379",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-dupondio-oricalco/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.379",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de laton amarillo con leyenda circular y campo central inscrito"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-dupondio-oricalco/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.379",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de laton con las letras S C y el nombre del triunviro monetal"
+      }
+    },
+    "etiquetas": ["oricalco", "dupondio", "Augusto", "Senado", "reforma", "potestad tribunicia"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE la referencia exacta del dupondio dentro de la serie de triunviros monetales."
+  },
+  {
+    "id": "augusto-as-altar-lugdunum",
+    "nombre": "As del altar de Lugdunum",
+    "bloque": "augusto",
+    "denominacion": "As",
+    "metal": "cobre",
+    "tecnica": "acunacion",
+    "pesoG": 11,
+    "diametroMm": 27,
+    "fecha": { "desde": -10, "hasta": 10, "texto": "c. 10 a. C. - 10 d. C." },
+    "ceca": "Lugdunum",
+    "autoridad": "Imperator Caesar Augustus",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Augusto a derecha, con la titulatura completa alrededor incluyendo el titulo de padre de la patria en las emisiones tardias.",
+      "leyenda": "CAESAR PONT MAX",
+      "leyendaTraducida": "Cesar, pontifice maximo"
+    },
+    "reverso": {
+      "descripcion": "El altar de Roma y Augusto en Lugdunum, decorado con la corona civica entre laureles, flanqueado por dos columnas rematadas por Victorias que sostienen coronas. En exergo, la leyenda.",
+      "leyenda": "ROM ET AVG",
+      "leyendaTraducida": "A Roma y a Augusto"
+    },
+    "mito": null,
+    "significado": "Documenta como se organizo la lealtad de las provincias. El altar de Lugdunum, inaugurado en 12 a. C., era el centro del culto imperial de las Tres Galias: cada anio se reunian alli los delegados de sesenta pueblos galos para el sacrificio comun. Es una solucion politica elegante: en Occidente Augusto no acepta ser adorado como dios en vida a titulo personal, pero si admite el culto conjunto a Roma y a su persona, lo que convierte la religion en instrumento de cohesion provincial. La moneda es abundantisima en toda Galia, Germania y Britania.",
+    "variantes": "Se distinguen varios grupos por la titulatura del anverso y por el detalle de las figuras sobre el altar. Se recoge la composicion mayoritaria.",
+    "referencias": { "ric": "RIC I² 230" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.230",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-as-altar-lugdunum/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.230",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Moneda de cobre con la cabeza laureada de Augusto de perfil a derecha"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-as-altar-lugdunum/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.230",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de cobre con el altar de Lugdunum flanqueado por columnas con Victorias"
+      }
+    },
+    "etiquetas": ["cobre", "as", "Augusto", "Lugdunum", "culto imperial", "Galia"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE que RIC I² 230 corresponde al grupo de titulatura descrito; la serie del altar tiene varios grupos."
+  },
+  {
+    "id": "augusto-toro-lugdunum",
+    "nombre": "Denario del toro de Lugdunum",
+    "bloque": "augusto",
+    "denominacion": "Denario",
+    "metal": "plata",
+    "tecnica": "acunacion",
+    "pesoG": 3.8,
+    "diametroMm": 19,
+    "fecha": { "desde": -15, "hasta": -13, "texto": "c. 15 - 13 a. C." },
+    "ceca": "Lugdunum",
+    "autoridad": "Imperator Caesar Augustus",
+    "anverso": {
+      "descripcion": "Cabeza laureada de Augusto a derecha, con el retrato oficial de la ceca gala, de trazo algo mas duro que el de Roma. Alrededor, la leyenda.",
+      "leyenda": "AVGVSTVS DIVI F",
+      "leyendaTraducida": "Augusto, hijo del divino"
+    },
+    "reverso": {
+      "descripcion": "Toro embistiendo a derecha, con la cabeza baja, las patas delanteras flexionadas y el lomo tenso, sobre linea de suelo. En exergo, la leyenda.",
+      "leyenda": "IMP·X",
+      "leyendaTraducida": "Aclamado imperator por decima vez"
+    },
+    "mito": null,
+    "significado": "Es uno de los reversos mas plasticos de toda la moneda romana y suele senalarse como cima artistica del grabado augusteo. El toro embistiendo se ha interpretado como emblema de fuerza y fecundidad y como referencia a la fundacion colonial, ya que el rito romano de fundacion de ciudades incluia trazar el pomerium con un arado tirado por un toro y una vaca. Muestra ademas la importancia de Lugdunum, que en esta epoca es la principal ceca imperial de metales preciosos, por delante de la propia Roma.",
+    "variantes": "Existen variantes con el toro embistiendo a izquierda y con distinta numeracion de aclamaciones. Se recoge la mayoritaria.",
+    "referencias": { "ric": "RIC I² 167" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.167",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-toro-lugdunum/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.167",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Denario de plata con la cabeza laureada de Augusto de perfil a derecha"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-toro-lugdunum/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.167",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de plata con un toro embistiendo hacia la derecha con la cabeza baja"
+      }
+    },
+    "etiquetas": ["plata", "denario", "Augusto", "toro", "Lugdunum", "arte"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE la subdivision de RIC I² 167 y la direccion de la embestida en la variante mayoritaria."
+  },
+  {
+    "id": "augusto-quadrans",
+    "nombre": "Cuadrante de los triunviros monetales",
+    "bloque": "augusto",
+    "denominacion": "Quadrans",
+    "metal": "cobre",
+    "tecnica": "acunacion",
+    "pesoG": 3.2,
+    "diametroMm": 16,
+    "fecha": { "desde": -9, "hasta": -4, "texto": "c. 9 - 4 a. C." },
+    "ceca": "Roma",
+    "autoridad": "Emision senatorial, triunviros monetales",
+    "anverso": {
+      "descripcion": "Altar o instrumentos rituales en el centro del campo, rodeados por los nombres de los tres magistrados monetales del anio. No hay retrato: es moneda estrictamente senatorial.",
+      "leyenda": "III·VIR·A·A·A·F·F",
+      "leyendaTraducida": "Triunviro para fundir y acunar bronce, plata y oro"
+    },
+    "reverso": {
+      "descripcion": "Las letras de autoridad senatorial ocupando el centro del campo, rodeadas por el resto de la leyenda con los nombres de los magistrados.",
+      "leyenda": "S·C",
+      "leyendaTraducida": "Por decreto del Senado"
+    },
+    "mito": null,
+    "significado": "Cierra por abajo el sistema augusteo y es la moneda del gasto minimo: con un cuadrante se pagaba la entrada a las termas. Su leyenda conserva ademas el titulo completo de los magistrados monetales, tresviri auro argento aere flando feriundo, encargados de fundir y acunar los tres metales, una formula que venia intacta de la Republica media. En la moneda mas pequena del sistema sobrevive el nombre de la institucion mas antigua que la produce.",
+    "variantes": "Cada anio cambian los tres nombres y los simbolos del anverso, generando muchas variantes. Se recoge la composicion tipo.",
+    "referencias": { "ric": "RIC I² 420" },
+    "enlacePermanente": "https://numismatics.org/ocre/id/ric.1(2).aug.420",
+    "imagenes": {
+      "anverso": {
+        "src": "/assets/monedas/augusto-quadrans/anverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.420",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Pequena moneda de cobre con instrumentos rituales y leyenda circular"
+      },
+      "reverso": {
+        "src": "/assets/monedas/augusto-quadrans/reverso.webp",
+        "origen": null,
+        "referencia": "https://numismatics.org/ocre/id/ric.1(2).aug.420",
+        "institucion": "American Numismatic Society",
+        "licencia": "pendiente",
+        "credito": "Pendiente de confirmar en la ficha de origen",
+        "alt": "Reverso de cobre con las letras S C grandes rodeadas de leyenda"
+      }
+    },
+    "etiquetas": ["cobre", "quadrans", "Augusto", "Senado", "triunviros monetales"],
+    "revision": "por-verificar",
+    "notaRevision": "Confirmar en OCRE la referencia concreta dentro de la serie de cuadrantes de triunviros monetales."
+  }
+]

@@ -1,0 +1,376 @@
+---
+/**
+ * Visor de moneda en tres dimensiones.
+ *
+ * - Volteo real en CSS 3D: dos caras y un canto cilindrico construido con
+ *   segmentos, de modo que al girar se ve el grosor de la pieza.
+ * - Relieve metalico por WebGL: la luz sigue al puntero y realza el relieve
+ *   derivado de la propia imagen (ver `src/scripts/relieve.ts`).
+ * - Se puede arrastrar para girar y soltar para que encaje en la cara mas
+ *   cercana. Con teclado, la barra espaciadora o Enter voltean.
+ */
+import CoinFace from "./CoinFace.astro";
+import type { Coin } from "../lib/schemas/coin.schema";
+
+type Props = {
+  moneda: Coin;
+  tamano?: number;
+  mostrarEscala?: boolean;
+};
+
+const { moneda, tamano = 280, mostrarEscala = true } = Astro.props;
+
+const esLingote = moneda.diametroMm === null && !!moneda.dimensionesMm;
+
+// El grosor aparente no pretende ser exacto: transmite la diferencia entre una
+// laminilla de plata y un disco de bronce colado de dos centimetros.
+const grosorPx = Math.max(
+  5,
+  Math.round(tamano * (moneda.tecnica === "fundicion" ? 0.075 : 0.028))
+);
+
+const SEGMENTOS = 60;
+const radio = tamano / 2;
+const anchoSegmento = Math.ceil((2 * Math.PI * radio) / SEGMENTOS) + 2;
+
+const segmentos = Array.from({ length: SEGMENTOS }, (_, i) => (i * 360) / SEGMENTOS);
+
+const colorMetal = `var(--metal-${moneda.metal}, #b9a179)`;
+
+// Escala comparativa: el diametro real frente a una referencia fija de 70 mm.
+const mmReales = moneda.diametroMm ?? moneda.dimensionesMm?.ancho ?? null;
+const porcentajeEscala = mmReales ? Math.min(100, (mmReales / 70) * 100) : null;
+---
+
+<figure
+  class:list={["coin3d", esLingote && "coin3d--lingote"]}
+  style={`--coin-size:${tamano}px; --coin-thickness:${grosorPx}px; --coin-metal:${colorMetal}; --seg-w:${anchoSegmento}px; --coin-radius:${radio}px;`}
+  data-coin-viewer
+>
+  <div class="coin3d__stage">
+    <button
+      class="coin3d__coin"
+      type="button"
+      data-coin
+      aria-live="polite"
+      aria-label={`${moneda.nombre}. Mostrando el anverso. Activa para ver el reverso.`}
+    >
+      <span class="coin3d__face coin3d__face--obv" data-face="anverso">
+        <CoinFace
+          imagen={moneda.imagenes.anverso}
+          metal={moneda.metal}
+          leyenda={moneda.anverso.leyenda}
+          denominacion={moneda.denominacion}
+          cara="anverso"
+          forma={esLingote ? "lingote" : "disco"}
+        />
+        <canvas class="coin3d__relief" data-relief aria-hidden="true"></canvas>
+      </span>
+
+      <span class="coin3d__face coin3d__face--rev" data-face="reverso">
+        <CoinFace
+          imagen={moneda.imagenes.reverso}
+          metal={moneda.metal}
+          leyenda={moneda.reverso.leyenda}
+          denominacion={moneda.denominacion}
+          cara="reverso"
+          forma={esLingote ? "lingote" : "disco"}
+        />
+        <canvas class="coin3d__relief" data-relief aria-hidden="true"></canvas>
+      </span>
+
+      <span class="coin3d__edge" aria-hidden="true">
+        {
+          segmentos.map((angulo) => (
+            <span class="coin3d__edge-seg" style={`--a:${angulo}deg`} />
+          ))
+        }
+      </span>
+    </button>
+  </div>
+
+  <figcaption class="coin3d__caption">
+    <span class="coin3d__hint" data-hint>Anverso · pulsa o arrastra para girar</span>
+    {
+      mostrarEscala && porcentajeEscala !== null && (
+        <span class="coin3d__scale" title="Tamanio real comparado con una referencia de 70 mm">
+          <span class="coin3d__scale-bar">
+            <span class="coin3d__scale-fill" style={`width:${porcentajeEscala}%`} />
+          </span>
+          <span class="nr-meta">{mmReales} mm</span>
+        </span>
+      )
+    }
+  </figcaption>
+</figure>
+
+<style>
+  .coin3d {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .coin3d__stage {
+    width: var(--coin-size);
+    height: var(--coin-size);
+    perspective: 1100px;
+    perspective-origin: 50% 45%;
+  }
+
+  .coin3d__coin {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: grab;
+    transform-style: preserve-3d;
+    transform: rotateY(var(--spin, 0deg)) rotateX(var(--tilt, 0deg));
+    transition: transform 0.75s cubic-bezier(0.22, 0.85, 0.3, 1);
+    touch-action: pan-y;
+  }
+
+  .coin3d__coin[data-dragging="true"] {
+    cursor: grabbing;
+    transition: none;
+  }
+
+  .coin3d__face {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    box-shadow:
+      inset 0 0 0 1px rgba(255, 255, 255, 0.09),
+      0 0 34px rgba(0, 0, 0, 0.55);
+  }
+
+  .coin3d--lingote .coin3d__face,
+  .coin3d--lingote :global(.coin-face__img) {
+    border-radius: 8px;
+  }
+
+  .coin3d__face--obv {
+    transform: translateZ(calc(var(--coin-thickness) / 2));
+  }
+
+  .coin3d__face--rev {
+    transform: rotateY(180deg) translateZ(calc(var(--coin-thickness) / 2));
+  }
+
+  .coin3d__relief {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+
+  .coin3d__relief[data-listo="true"] {
+    opacity: 1;
+  }
+
+  /* Canto: un cilindro construido con segmentos planos alrededor del eje Z. */
+  .coin3d__edge {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    pointer-events: none;
+  }
+
+  .coin3d__edge-seg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: var(--seg-w);
+    height: var(--coin-thickness);
+    margin-left: calc(var(--seg-w) / -2);
+    margin-top: calc(var(--coin-thickness) / -2);
+    background: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--coin-metal) 42%, #000),
+      color-mix(in srgb, var(--coin-metal) 78%, #000),
+      color-mix(in srgb, var(--coin-metal) 30%, #000)
+    );
+    transform: rotateZ(var(--a)) translateY(calc(var(--coin-radius) * -1)) rotateX(90deg);
+    backface-visibility: hidden;
+  }
+
+  .coin3d--lingote .coin3d__edge {
+    display: none;
+  }
+
+  .coin3d__caption {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .coin3d__hint {
+    font-family: var(--nr-font-sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--nr-text-muted);
+  }
+
+  .coin3d__scale {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .coin3d__scale-bar {
+    display: block;
+    width: 90px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .coin3d__scale-fill {
+    display: block;
+    height: 100%;
+    background: var(--coin-metal);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .coin3d__coin {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  import { montarRelieve, fuenteDeCara, type ControladorRelieve } from "../scripts/relieve";
+
+  const reduceMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function iniciar(figura: HTMLElement): void {
+    const coin = figura.querySelector<HTMLElement>("[data-coin]");
+    const hint = figura.querySelector<HTMLElement>("[data-hint]");
+    if (!coin) return;
+
+    let giro = 0;
+    const controladores = new Map<HTMLElement, ControladorRelieve>();
+
+    const caraVisible = (): "anverso" | "reverso" => {
+      const normalizado = ((giro % 360) + 360) % 360;
+      return normalizado > 90 && normalizado < 270 ? "reverso" : "anverso";
+    };
+
+    const aplicar = () => {
+      coin.style.setProperty("--spin", `${giro}deg`);
+      const cara = caraVisible();
+      if (hint) hint.textContent = `${cara === "anverso" ? "Anverso" : "Reverso"} · pulsa o arrastra para girar`;
+      coin.setAttribute(
+        "aria-label",
+        `${figura.dataset.nombre ?? "Moneda"}. Mostrando el ${cara}. Activa para girar.`
+      );
+    };
+
+    const voltear = () => {
+      giro += 180;
+      aplicar();
+    };
+
+    // --- Relieve WebGL, una vez por cara ---
+    for (const cara of figura.querySelectorAll<HTMLElement>("[data-face]")) {
+      const canvas = cara.querySelector<HTMLCanvasElement>("[data-relief]");
+      if (!canvas) continue;
+
+      void fuenteDeCara(cara).then((fuente) => {
+        if (!fuente) return;
+        const control = montarRelieve(canvas, fuente);
+        if (!control) return;
+        controladores.set(cara, control);
+        canvas.dataset.listo = "true";
+      });
+    }
+
+    // --- Luz que sigue al puntero ---
+    if (!reduceMovimiento) {
+      figura.addEventListener("pointermove", (evento) => {
+        const caja = coin.getBoundingClientRect();
+        const x = (evento.clientX - caja.left) / caja.width;
+        const y = 1 - (evento.clientY - caja.top) / caja.height;
+        for (const control of controladores.values()) {
+          control.luz(Math.min(Math.max(x, -0.4), 1.4), Math.min(Math.max(y, -0.4), 1.4));
+        }
+        if (!arrastrando) {
+          const inclinacion = (0.5 - (evento.clientY - caja.top) / caja.height) * 12;
+          coin.style.setProperty("--tilt", `${inclinacion}deg`);
+        }
+      });
+
+      figura.addEventListener("pointerleave", () => {
+        coin.style.setProperty("--tilt", "0deg");
+        for (const control of controladores.values()) control.luz(0.32, 0.72);
+      });
+    }
+
+    // --- Arrastrar para girar ---
+    let arrastrando = false;
+    let xInicial = 0;
+    let giroInicial = 0;
+    let movido = 0;
+
+    coin.addEventListener("pointerdown", (evento) => {
+      arrastrando = true;
+      movido = 0;
+      xInicial = evento.clientX;
+      giroInicial = giro;
+      coin.dataset.dragging = "true";
+      coin.setPointerCapture(evento.pointerId);
+    });
+
+    coin.addEventListener("pointermove", (evento) => {
+      if (!arrastrando) return;
+      const delta = evento.clientX - xInicial;
+      movido = Math.max(movido, Math.abs(delta));
+      giro = giroInicial + delta * 0.6;
+      coin.style.setProperty("--spin", `${giro}deg`);
+    });
+
+    const soltar = (evento: PointerEvent) => {
+      if (!arrastrando) return;
+      arrastrando = false;
+      delete coin.dataset.dragging;
+      if (coin.hasPointerCapture(evento.pointerId)) coin.releasePointerCapture(evento.pointerId);
+      // Encaja en la cara mas cercana.
+      giro = Math.round(giro / 180) * 180;
+      aplicar();
+    };
+
+    coin.addEventListener("pointerup", soltar);
+    coin.addEventListener("pointercancel", soltar);
+
+    // Un arrastre no debe contar tambien como clic de volteo.
+    coin.addEventListener("click", (evento) => {
+      if (movido > 6) {
+        evento.preventDefault();
+        movido = 0;
+        return;
+      }
+      voltear();
+    });
+
+    aplicar();
+  }
+
+  for (const figura of document.querySelectorAll<HTMLElement>("[data-coin-viewer]")) {
+    iniciar(figura);
+  }
+</script>
