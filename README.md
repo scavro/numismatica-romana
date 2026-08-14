@@ -69,6 +69,7 @@ npm run dev        # http://localhost:4321
 | `npm run validate:coins` | Solo el corpus |
 | `npm run validate:images` | Coherencia entre corpus y ficheros en disco |
 | `npm run images:report` | Qué fotografías faltan y por qué |
+| `npm run images:resolve` | Resuelve el origen de cada foto vía CRRO/OCRE y lo escribe en el corpus |
 | `npm run images:fetch` | Descarga, recorta y convierte a WebP las fotografías |
 
 ## Estructura
@@ -103,16 +104,25 @@ el crédito. Mientras `origen` sea `null`, la web muestra el facsímil esquemát
 
 Para materializar las fotografías:
 
-1. Rellena `imagenes.<cara>.origen`, `institucion`, `licencia` y `credito` en
-   `src/data/monedas/*.json`, a partir de la ficha de CRRO u OCRE de esa pieza.
-2. Ejecuta `npm run images:fetch`. Descarga cada original, lo recorta a cuadrado, lo convierte a
-   WebP y lo deja en `public/assets/monedas/<id>/<cara>.webp`.
-3. `npm run validate:images` comprueba que no queden ficheros sin procedencia declarada.
+```bash
+npm run images:resolve -- --dry   # qué encontraría, sin escribir
+npm run images:resolve            # escribe origen, institución y licencia en el corpus
+git diff                          # revisar: la resolución automática no es autoridad
+npm run images:fetch              # descarga, recorta y convierte a WebP
+npm run validate:images           # impide servir nada sin procedencia declarada
+```
 
-**Política de licencias.** Se priorizan, por este orden: fondos de la American Numismatic
-Society, material de Wikimedia Commons con licencia CC BY o CC BY-SA, y colecciones
-institucionales con licencia declarada. Se evitan las imágenes de casas de subastas con derechos
-reservados. Toda imagen incorporada aparece listada en `/creditos`.
+`images:resolve` aprovecha que cada ficha guarda su enlace permanente a `numismatics.org`: esos
+registros son Linked Open Data y exponen las fotografías de sus ejemplares en `foaf:depiction`,
+así que de `RRC 235/1` se llega a la imagen sin buscarla a mano. La licencia se deduce de una
+tabla por institución; si una institución no está en la tabla, queda como `pendiente` y el
+validador **bloquea** esa imagen hasta que alguien la compruebe.
+
+**Dónde buscar y qué se puede usar:** ver [`docs/FUENTES-IMAGENES.md`](docs/FUENTES-IMAGENES.md),
+con las fuentes clasificadas por licencia. En resumen: Wikimedia Commons (donación de CNG, CC
+BY-SA), Smithsonian, Met, Cleveland y Yale son libres sin condiciones; Münzkabinett Berlin y el
+British Museum son excelentes pero **no comerciales**; y las casas de subastas y sus agregadores
+no se usan. Toda imagen incorporada aparece listada en `/creditos`.
 
 ## Referencias
 

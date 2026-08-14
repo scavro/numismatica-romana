@@ -13,6 +13,7 @@
     "validate": "tsx scripts/validate-all.ts",
     "validate:coins": "tsx scripts/validate-coins.ts",
     "validate:images": "tsx scripts/validate-images.ts",
+    "images:resolve": "tsx scripts/resolve-images.ts",
     "images:fetch": "tsx scripts/fetch-images.ts",
     "images:report": "tsx scripts/fetch-images.ts --report"
   },
