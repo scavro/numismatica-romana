@@ -49,6 +49,23 @@ const datosEstructurados = {
     <meta property="og:locale" content="es_ES" />
     <meta name="twitter:card" content="summary" />
     <title>{titulo}</title>
+
+    <!--
+      Se ejecuta antes de pintar para que el tema guardado no llegue tarde y
+      la pagina no parpadee de oscuro a claro. Deliberadamente no consulta
+      prefers-color-scheme: el modo oscuro es la identidad del sitio y el
+      cambio es siempre una decision explicita del lector.
+    -->
+    <script is:inline>
+      try {
+        const guardado = localStorage.getItem("nr-tema");
+        if (guardado === "claro" || guardado === "oscuro") {
+          document.documentElement.dataset.tema = guardado;
+        }
+      } catch {
+        /* Sin localStorage (modo privado estricto) se queda el tema por defecto. */
+      }
+    </script>
     <script is:inline type="application/ld+json" set:html={JSON.stringify(datosEstructurados)} />
   </head>
 
@@ -71,6 +88,11 @@ const datosEstructurados = {
               ))
             }
           </nav>
+
+          <button class="nr-tema" type="button" data-tema-boton aria-pressed="false">
+            <span class="nr-tema__icono" aria-hidden="true" data-tema-icono>◐</span>
+            <span class="nr-tema__texto" data-tema-texto>Modo claro</span>
+          </button>
         </div>
       </header>
 
@@ -93,5 +115,36 @@ const datosEstructurados = {
         </div>
       </footer>
     </div>
+
+    <script>
+      const raiz = document.documentElement;
+      const boton = document.querySelector<HTMLButtonElement>("[data-tema-boton]");
+      const icono = document.querySelector<HTMLElement>("[data-tema-icono]");
+      const texto = document.querySelector<HTMLElement>("[data-tema-texto]");
+
+      const pintar = (tema: "claro" | "oscuro") => {
+        raiz.dataset.tema = tema;
+        boton?.setAttribute("aria-pressed", String(tema === "claro"));
+        // El boton anuncia adonde lleva, no donde estas.
+        if (icono) icono.textContent = tema === "claro" ? "◑" : "◐";
+        if (texto) texto.textContent = tema === "claro" ? "Modo oscuro" : "Modo claro";
+        boton?.setAttribute(
+          "aria-label",
+          tema === "claro" ? "Cambiar a modo oscuro" : "Cambiar a modo claro"
+        );
+      };
+
+      pintar(raiz.dataset.tema === "claro" ? "claro" : "oscuro");
+
+      boton?.addEventListener("click", () => {
+        const siguiente = raiz.dataset.tema === "claro" ? "oscuro" : "claro";
+        pintar(siguiente);
+        try {
+          localStorage.setItem("nr-tema", siguiente);
+        } catch {
+          /* Si no se puede guardar, el cambio vale solo para esta pagina. */
+        }
+      });
+    </script>
   </body>
 </html>

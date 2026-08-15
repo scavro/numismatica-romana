@@ -1,3 +1,5 @@
+@import "./fonts.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -9,12 +11,31 @@
    Uchronia Romae sin colisionar (todos van prefijados con --nr-).
    ============================================================ */
 
+/* ------------------------------------------------------------
+   Invariantes: tipografia, ritmo y medidas. No dependen del tema.
+   ------------------------------------------------------------ */
 :root {
   --nr-font-display: "Cinzel", "Cormorant Garamond", Georgia, serif;
   --nr-font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --nr-font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --nr-font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --nr-font-mono: ui-monospace, "SFMono-Regular", "Menlo", monospace;
 
+  --nr-radius: 3px;
+  --nr-radius-lg: 6px;
+
+  --nr-max: 1180px;
+  --nr-max-prose: 68ch;
+
+  color-scheme: dark;
+}
+
+/* ------------------------------------------------------------
+   Tema oscuro: vitrina de gabinete. Es la identidad del sitio y el
+   modo por defecto, tambien cuando el sistema pide modo claro. El
+   cambio es siempre una decision explicita del lector.
+   ------------------------------------------------------------ */
+:root,
+:root[data-tema="oscuro"] {
   --nr-bg: #0b0a08;
   --nr-bg-deep: #060505;
   --nr-surface: #14110d;
@@ -29,36 +50,116 @@
   --nr-gold: #c9a227;
   --nr-gold-soft: #e2c469;
   --nr-gold-dim: #8a6f1c;
-  --nr-silver: #b9c0c6;
-  --nr-silver-soft: #dde2e6;
-  --nr-bronze: #a1683a;
-  --nr-bronze-soft: #cf9560;
-  --nr-copper: #9c5a34;
-  --nr-orichalcum: #c4922f;
+  --nr-gold-deep: #6b5514;
+  --nr-on-gold: #17130a;
 
   --nr-border: rgba(240, 233, 223, 0.11);
   --nr-border-strong: rgba(240, 233, 223, 0.24);
   --nr-border-gold: rgba(201, 162, 39, 0.42);
 
-  --nr-radius: 3px;
-  --nr-radius-lg: 6px;
+  /* Veladuras: el mismo gesto claro sobre oscuro, invertido en el tema claro. */
+  --nr-overlay-soft: rgba(255, 255, 255, 0.02);
+  --nr-overlay: rgba(255, 255, 255, 0.05);
+  --nr-sheen: rgba(255, 255, 255, 0.09);
+  --nr-sheen-fuerte: rgba(255, 255, 255, 0.07);
+
+  --nr-header-bg: rgba(11, 10, 8, 0.86);
+  --nr-glow: rgba(201, 162, 39, 0.09);
+  --nr-glow-fuerte: rgba(201, 162, 39, 0.08);
+  --nr-vignette: rgba(0, 0, 0, 0.5);
 
   --nr-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
   --nr-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
   --nr-shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+  --nr-shadow-pieza: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --nr-shadow-pieza-hover: 0 10px 26px rgba(0, 0, 0, 0.6);
+  --nr-shadow-moneda: 0 0 34px rgba(0, 0, 0, 0.55);
 
-  --nr-max: 1180px;
-  --nr-max-prose: 68ch;
-}
+  /* Diagrama de anatomia: no puede vivir de colores fijos en el SVG. */
+  --nr-diagrama-trazo: rgba(195, 202, 208, 0.5);
+  --nr-diagrama-trazo-suave: rgba(195, 202, 208, 0.28);
+  --nr-diagrama-punto: rgba(195, 202, 208, 0.6);
+  --nr-diagrama-metal-a: rgba(195, 202, 208, 0.55);
+  --nr-diagrama-metal-b: rgba(195, 202, 208, 0.22);
+  --nr-diagrama-metal-c: rgba(0, 0, 0, 0.5);
+  --nr-diagrama-texto: #dde2e6;
 
-/* Colores por metal, usados en fichas, filtros y en el visor 3D. */
-:root {
+  /* Sombra del facsimil: sobre vitrina oscura puede ser negra; sobre papel
+     ennegrece la pieza y hay que suavizarla. */
+  --nr-facsimil-borde: rgba(0, 0, 0, 0.72);
+  --nr-facsimil-vineta: rgba(0, 0, 0, 0.5);
+
   --metal-oro: #d4af37;
   --metal-plata: #c3cad0;
   --metal-bronce: #a67244;
   --metal-cobre: #a85c33;
   --metal-oricalco: #c99b34;
   --metal-electro: #d8c98a;
+}
+
+/* ------------------------------------------------------------
+   Tema claro: la misma coleccion sobre papel en lugar de vitrina.
+   Los metales se oscurecen para mantener el contraste; el oro puro
+   sobre papel blanco es ilegible.
+   ------------------------------------------------------------ */
+:root[data-tema="claro"] {
+  color-scheme: light;
+
+  --nr-bg: #f4efe4;
+  --nr-bg-deep: #e9e1d1;
+  --nr-surface: #fffdf7;
+  --nr-elevated: #fbf7ee;
+  --nr-feature: #f2ebdb;
+
+  --nr-text: #1d1810;
+  --nr-text-soft: #4a4034;
+  --nr-text-muted: #6f6455;
+  --nr-text-faint: #948979;
+
+  --nr-gold: #8a6a12;
+  --nr-gold-soft: #6d5310;
+  --nr-gold-dim: #9a7f2a;
+  --nr-gold-deep: #52400c;
+  --nr-on-gold: #fdf9ee;
+
+  --nr-border: rgba(29, 24, 16, 0.14);
+  --nr-border-strong: rgba(29, 24, 16, 0.3);
+  --nr-border-gold: rgba(138, 106, 18, 0.45);
+
+  --nr-overlay-soft: rgba(29, 24, 16, 0.025);
+  --nr-overlay: rgba(29, 24, 16, 0.06);
+  --nr-sheen: rgba(29, 24, 16, 0.12);
+  --nr-sheen-fuerte: rgba(255, 255, 255, 0.7);
+
+  --nr-header-bg: rgba(244, 239, 228, 0.88);
+  --nr-glow: rgba(184, 145, 42, 0.16);
+  --nr-glow-fuerte: rgba(184, 145, 42, 0.14);
+  --nr-vignette: rgba(120, 100, 60, 0.1);
+
+  --nr-shadow-sm: 0 1px 2px rgba(60, 48, 24, 0.12);
+  --nr-shadow: 0 10px 30px rgba(60, 48, 24, 0.16);
+  --nr-shadow-lg: 0 24px 60px rgba(60, 48, 24, 0.2);
+  --nr-shadow-pieza: 0 6px 18px rgba(60, 48, 24, 0.16);
+  --nr-shadow-pieza-hover: 0 10px 26px rgba(60, 48, 24, 0.24);
+  --nr-shadow-moneda: 0 6px 26px rgba(60, 48, 24, 0.28);
+
+  --nr-diagrama-trazo: rgba(70, 60, 42, 0.55);
+  --nr-diagrama-trazo-suave: rgba(70, 60, 42, 0.3);
+  --nr-diagrama-punto: rgba(70, 60, 42, 0.6);
+  --nr-diagrama-metal-a: rgba(150, 140, 120, 0.55);
+  --nr-diagrama-metal-b: rgba(150, 140, 120, 0.25);
+  --nr-diagrama-metal-c: rgba(90, 78, 52, 0.32);
+  --nr-diagrama-texto: #2c261a;
+
+  --nr-facsimil-borde: rgba(72, 60, 38, 0.42);
+  --nr-facsimil-vineta: rgba(72, 60, 38, 0.2);
+
+  --metal-oro: #a5811f;
+  --metal-plata: #7d858c;
+  --metal-bronce: #8a5a30;
+  --metal-cobre: #8a4a28;
+  --metal-oricalco: #9a7621;
+  --metal-electro: #9c8c4e;
 }
 
 * {
@@ -85,8 +186,8 @@ body {
   margin: 0;
   background-color: var(--nr-bg);
   background-image:
-    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(201, 162, 39, 0.09) 0%, transparent 60%),
-    radial-gradient(ellipse 120% 90% at 50% 40%, transparent 50%, rgba(0, 0, 0, 0.5) 100%);
+    radial-gradient(ellipse 80% 50% at 50% 0%, var(--nr-glow) 0%, transparent 60%),
+    radial-gradient(ellipse 120% 90% at 50% 40%, transparent 50%, var(--nr-vignette) 100%);
   background-attachment: fixed;
   color: var(--nr-text);
   font-family: var(--nr-font-serif);
@@ -115,7 +216,7 @@ p {
 
 a {
   color: var(--nr-gold-soft);
-  text-decoration-color: rgba(201, 162, 39, 0.4);
+  text-decoration-color: var(--nr-border-gold);
   text-underline-offset: 3px;
 }
 
@@ -174,7 +275,7 @@ img {
   top: 0;
   z-index: 40;
   backdrop-filter: blur(12px);
-  background: rgba(11, 10, 8, 0.86);
+  background: var(--nr-header-bg);
   border-bottom: 1px solid var(--nr-border);
 }
 
@@ -226,6 +327,44 @@ img {
 .nr-nav a[aria-current="page"] {
   color: var(--nr-gold);
   border-bottom-color: var(--nr-gold);
+}
+
+.nr-tema {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  font-family: var(--nr-font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--nr-text-muted);
+  background: var(--nr-overlay-soft);
+  border: 1px solid var(--nr-border);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nr-tema:hover {
+  color: var(--nr-gold-soft);
+  border-color: var(--nr-border-gold);
+}
+
+.nr-tema__icono {
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+@media (max-width: 560px) {
+  .nr-tema__texto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
 }
 
 /* ---------- Pie ---------- */
@@ -334,7 +473,7 @@ img {
   border-radius: 999px;
   border: 1px solid var(--nr-border);
   color: var(--nr-text-muted);
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--nr-overlay-soft);
   white-space: nowrap;
 }
 
@@ -348,7 +487,7 @@ img {
 }
 
 .nr-chip--aviso {
-  border-color: rgba(201, 162, 39, 0.4);
+  border-color: var(--nr-border-gold);
   color: var(--nr-gold-soft);
 }
 

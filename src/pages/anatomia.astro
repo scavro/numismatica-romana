@@ -91,20 +91,20 @@ const pasos = [
 
         <defs>
           <radialGradient id="metal" cx="38%" cy="30%" r="80%">
-            <stop offset="0%" stop-color="#c3cad0" stop-opacity="0.55" />
-            <stop offset="60%" stop-color="#c3cad0" stop-opacity="0.22" />
-            <stop offset="100%" stop-color="#000" stop-opacity="0.5" />
+            <stop offset="0%" class="grad-a" />
+            <stop offset="60%" class="grad-b" />
+            <stop offset="100%" class="grad-c" />
           </radialGradient>
         </defs>
 
-        <circle cx="220" cy="220" r="150" fill="url(#metal)" stroke="rgba(195,202,208,0.5)" stroke-width="2" />
-        <circle cx="220" cy="220" r="150" fill="none" stroke="rgba(201,162,39,0.55)" stroke-width="6" data-parte="canto" />
-        <circle cx="220" cy="220" r="132" fill="none" stroke="rgba(195,202,208,0.28)" stroke-width="1.5" />
+        <circle cx="220" cy="220" r="150" fill="url(#metal)" class="disco" stroke-width="2" />
+        <circle cx="220" cy="220" r="150" fill="none" class="canto" stroke-width="6" data-parte="canto" />
+        <circle cx="220" cy="220" r="132" fill="none" class="aro" stroke-width="1.5" />
 
         <!-- Tipo -->
         <g data-parte="tipo">
-          <circle cx="220" cy="205" r="62" fill="rgba(201,162,39,0.13)" stroke="rgba(201,162,39,0.6)" stroke-width="1.5" />
-          <text x="220" y="210" text-anchor="middle" font-size="15" fill="#e2c469" font-family="Georgia, serif">
+          <circle cx="220" cy="205" r="62" class="tipo-disco" stroke-width="1.5" />
+          <text x="220" y="210" text-anchor="middle" font-size="15" class="rotulo-oro">
             TIPO
           </text>
         </g>
@@ -112,30 +112,30 @@ const pasos = [
         <!-- Leyenda circular -->
         <g data-parte="leyenda">
           <path id="arco-leyenda" d="M 220 220 m -118 0 a 118 118 0 1 1 236 0" fill="none" />
-          <text font-size="19" fill="#dde2e6" font-family="Georgia, serif" letter-spacing="6">
+          <text font-size="19" class="rotulo" letter-spacing="6">
             <textPath href="#arco-leyenda" startOffset="50%" text-anchor="middle">LEYENDA</textPath>
           </text>
         </g>
 
         <!-- Marca de valor -->
         <g data-parte="marca">
-          <text x="318" y="212" text-anchor="middle" font-size="26" fill="#e2c469" font-family="Georgia, serif">
+          <text x="318" y="212" text-anchor="middle" font-size="26" class="rotulo-oro">
             X
           </text>
         </g>
 
         <!-- Campo -->
         <g data-parte="campo">
-          <circle cx="128" cy="248" r="5" fill="rgba(195,202,208,0.6)" />
-          <text x="112" y="278" text-anchor="middle" font-size="12" fill="#8a7d6c" font-family="Georgia, serif">
+          <circle cx="128" cy="248" r="5" class="punto" />
+          <text x="112" y="278" text-anchor="middle" font-size="12" class="rotulo-tenue">
             campo
           </text>
         </g>
 
         <!-- Exergo -->
         <g data-parte="exergo">
-          <line x1="146" y1="298" x2="294" y2="298" stroke="rgba(201,162,39,0.6)" stroke-width="1.5" />
-          <text x="220" y="326" text-anchor="middle" font-size="18" fill="#dde2e6" font-family="Georgia, serif" letter-spacing="4">
+          <line x1="146" y1="298" x2="294" y2="298" class="linea-exergo" stroke-width="1.5" />
+          <text x="220" y="326" text-anchor="middle" font-size="18" class="rotulo" letter-spacing="4">
             EXERGO
           </text>
         </g>
@@ -238,6 +238,58 @@ const pasos = [
   .diagrama svg {
     width: 100%;
     max-width: 420px;
+    font-family: var(--nr-font-display);
+  }
+
+  /* Los atributos de presentacion del SVG no leen custom properties, asi que
+     el color del diagrama vive aqui y cambia con el tema como todo lo demas. */
+  .diagrama .grad-a {
+    stop-color: var(--nr-diagrama-metal-a);
+  }
+
+  .diagrama .grad-b {
+    stop-color: var(--nr-diagrama-metal-b);
+  }
+
+  .diagrama .grad-c {
+    stop-color: var(--nr-diagrama-metal-c);
+  }
+
+  .diagrama .disco {
+    stroke: var(--nr-diagrama-trazo);
+  }
+
+  .diagrama .canto {
+    stroke: var(--nr-border-gold);
+  }
+
+  .diagrama .aro {
+    stroke: var(--nr-diagrama-trazo-suave);
+  }
+
+  .diagrama .tipo-disco {
+    fill: var(--nr-glow);
+    stroke: var(--nr-border-gold);
+  }
+
+  .diagrama .rotulo {
+    fill: var(--nr-diagrama-texto);
+  }
+
+  .diagrama .rotulo-oro {
+    fill: var(--nr-gold-soft);
+  }
+
+  .diagrama .rotulo-tenue {
+    fill: var(--nr-text-muted);
+  }
+
+  .diagrama .punto {
+    fill: var(--nr-diagrama-punto);
+  }
+
+  .diagrama .linea-exergo {
+    stroke: var(--nr-border-gold);
   }
 
   .diagrama svg [data-parte] {

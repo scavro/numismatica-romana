@@ -291,7 +291,7 @@ const filas: { clave: string; valor: string }[] = [
     padding: 7px 14px;
     border: 1px solid var(--nr-border);
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.02);
+    background: var(--nr-overlay-soft);
     color: var(--nr-text-muted);
     cursor: pointer;
     transition: all 0.2s ease;
@@ -305,7 +305,7 @@ const filas: { clave: string; valor: string }[] = [
   .visor__pestania[aria-selected="true"] {
     color: var(--nr-gold-soft);
     border-color: var(--nr-border-gold);
-    background: rgba(201, 162, 39, 0.1);
+    background: var(--nr-glow);
   }
 
   .visor__panel[hidden] {
@@ -316,7 +316,7 @@ const filas: { clave: string; valor: string }[] = [
     display: flex;
     justify-content: center;
     padding: clamp(20px, 4vw, 40px);
-    background: radial-gradient(ellipse at 50% 35%, rgba(201, 162, 39, 0.08), transparent 70%);
+    background: radial-gradient(ellipse at 50% 35%, var(--nr-glow-fuerte), transparent 70%);
     border: 1px solid var(--nr-border);
     border-radius: var(--nr-radius-lg);
   }

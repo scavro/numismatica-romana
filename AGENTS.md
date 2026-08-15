@@ -52,6 +52,16 @@ fundacion legendaria de Roma a la muerte de Augusto. Sitio Astro estatico, sin f
 - El contrato de `/api/coins.json` tiene un campo `version`. Cambiarlo solo cuando cambie la
   forma de los datos, no su contenido.
 
+## Reglas de tema
+
+- Hay dos temas y **todo color debe salir de un token**. Un color fijo en un componente rompe el
+  modo claro sin avisar, porque solo se nota mirando.
+- El modo oscuro es el defecto, tambien cuando el sistema pide claro: el cambio es siempre una
+  decision explicita del lector, y se guarda en `localStorage` bajo `nr-tema`.
+- El script que aplica el tema va en `<head>` y es sincrono, para que la pagina no parpadee.
+- Los SVG incrustados no pueden llevar colores fijos. Si un atributo de presentacion estorba, se
+  mueve el color a una clase CSS (ver el diagrama de `anatomia.astro`).
+
 ## Validaciones obligatorias
 
 Ejecutar cuando se toque corpus, esquema o codigo:

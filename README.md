@@ -39,7 +39,10 @@ de catálogo y un visor tridimensional.
   contrastar se marcan como tales en lugar de presentarse como definitivas.
 - **Corpus validado** — esquemas Zod más reglas históricas propias; el build falla antes que
   publicar una ficha rota.
-- **Sin peticiones externas** — nada de CDN, fuentes remotas ni analítica.
+- **Modo claro y modo oscuro** — el oscuro es el modo por defecto y la identidad del sitio; el
+  claro es una decisión explícita del lector, que se recuerda entre páginas.
+- **Sin peticiones externas** — nada de CDN, fuentes remotas ni analítica. Cinzel, Cormorant
+  Garamond y DM Sans van autoalojadas, las mismas que Uchronia Romae.
 
 ## Stack
 
@@ -179,6 +182,15 @@ El proyecto está diseñado para poder integrarse después con
 La vía más directa de integración es que Uchronia consuma ese endpoint para ilustrar personajes y
 etapas con la moneda real del momento. La alternativa, montar estas rutas dentro de aquel sitio
 Astro, solo requiere copiar `src/data`, `src/lib` y `src/components`.
+
+## Documentación
+
+| Documento | Para qué |
+|-|-|
+| [`docs/FUENTES-IMAGENES.md`](docs/FUENTES-IMAGENES.md) | Dónde conseguir las fotografías y qué licencia tiene cada fuente |
+| [`docs/VERIFICACION-FICHAS.md`](docs/VERIFICACION-FICHAS.md) | Cómo cerrar las 18 fichas marcadas como `por-verificar` |
+| [`docs/DESPLIEGUE.md`](docs/DESPLIEGUE.md) | Configuración de Cloudflare Pages, para cuando haya fotos |
+| [`AGENTS.md`](AGENTS.md) | Reglas permanentes del proyecto |
 
 ## Licencia
 
