@@ -1,3 +1,6 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+
 import { CoinsFileSchema, type Coin, type Bloque } from "./schemas/coin.schema";
 
 import premonetal from "../data/monedas/premonetal.json";
@@ -94,6 +97,16 @@ export function etiquetasFrecuentes(limite = 24): string[] {
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, limite)
     .map(([etiqueta]) => etiqueta);
+}
+
+/**
+ * Un modelo declarado en el corpus solo cuenta si su fichero esta en disco.
+ * Se resuelve en tiempo de build, asi que la ficha nunca ofrece una pestania
+ * que lleve a un hueco vacio.
+ */
+export function tieneModelo3d(moneda: Coin): boolean {
+  if (!moneda.modelo3d) return false;
+  return existsSync(join(process.cwd(), "public", moneda.modelo3d.src));
 }
 
 /** Metales presentes en el corpus, en orden de aparicion cronologica. */

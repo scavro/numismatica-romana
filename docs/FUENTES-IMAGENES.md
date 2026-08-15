@@ -77,9 +77,27 @@ La licencia se deduce de una tabla por institución en `resolve-images.ts`. Si u
 está en la tabla, la licencia queda como `pendiente` y el validador **bloquea** la publicación de
 esa imagen hasta que alguien la compruebe. Preferimos bloquear a suponer.
 
-## Sobre el 3D real
+## Los escaneos 3D
 
 El Smithsonian publica [modelos 3D de numismática](https://3d.si.edu/collections/numismatics)
-bajo CC0. Son escaneos reales, no relieve derivado de una foto. Cubren pocas piezas y pesan
-mucho, así que no sustituyen al shader actual, pero para tres o cuatro monedas emblemáticas sería
-una mejora real y con licencia limpia.
+bajo CC0, a través de [Smithsonian Open Access](https://www.si.edu/openaccess). Son escaneos
+reales por fotogrametría, no relieve derivado de una foto.
+
+El soporte está implementado: `scripts/fetch-models.ts` consulta la API, escribe la procedencia
+en el corpus y descarga los `.glb`; `src/scripts/modelo3d.ts` los muestra con three.js cargado
+bajo demanda. Se ha verificado de extremo a extremo con un modelo de prueba generado localmente
+—carga, orientación de cara, iluminación, órbita— y después retirado.
+
+**Lo que no se sabe todavía:** cuántas piezas romanas de este catálogo tienen escaneo. La
+National Numismatic Collection pertenece al National Museum of American History y su
+digitalización 3D está muy escorada hacia moneda estadounidense, así que el resultado podría ser
+bajo o cero. El corpus trata `modelo3d` como opcional precisamente por eso.
+
+Otras vías, si el Smithsonian no cubre lo que necesitamos:
+
+- **Sketchfab** tiene escaneos de numismática antigua subidos por museos y aficionados, muchos
+  con licencia CC. Hay que comprobar la licencia modelo a modelo.
+- **Museos con programa de fotogrametría propio**: varios gabinetes europeos publican escaneos
+  puntuales de piezas destacadas.
+- **Escaneo propio**: la fotogrametría de una moneda es factible con cámara y plato giratorio,
+  si en algún momento hay acceso físico a piezas.

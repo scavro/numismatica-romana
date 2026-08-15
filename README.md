@@ -21,8 +21,12 @@ de catálogo y un visor tridimensional.
 
 ## Características
 
-- **Visor 3D real** — volteo en CSS 3D con canto cilíndrico construido por segmentos, arrastre
+- **Visor de moneda** — volteo en CSS 3D con canto cilíndrico construido por segmentos, arrastre
   para girar y encaje en la cara más cercana.
+- **Escaneos tridimensionales reales** — cuando una pieza tiene un modelo glTF con licencia
+  libre, la ficha añade una pestaña con geometría de verdad, orbitable, iluminada con un entorno
+  de estudio generado en memoria. three.js se carga bajo demanda: las fichas sin modelo no
+  descargan ni un byte de él.
 - **Relieve metálico por WebGL** — un mapa de normales derivado por Sobel de la propia imagen,
   iluminado por una luz que sigue al puntero. Es la luz rasante del flexo de un gabinete, no un
   efecto inventado.
@@ -45,7 +49,8 @@ de catálogo y un visor tridimensional.
 | **TypeScript** | Modo estricto |
 | **[Zod](https://zod.dev)** | Contrato del corpus |
 | **Tailwind (PostCSS)** | Reset y utilidades; el grueso es CSS propio con tokens |
-| **WebGL** | Shader de relieve, sin dependencias |
+| **WebGL** | Shader de relieve, escrito a mano y sin dependencias |
+| **three.js** | Solo para los escaneos glTF, cargado con `import()` dinámico |
 
 **Requisito:** Node `>= 22`.
 
@@ -71,6 +76,9 @@ npm run dev        # http://localhost:4321
 | `npm run images:report` | Qué fotografías faltan y por qué |
 | `npm run images:resolve` | Resuelve el origen de cada foto vía CRRO/OCRE y lo escribe en el corpus |
 | `npm run images:fetch` | Descarga, recorta y convierte a WebP las fotografías |
+| `npm run models:report` | Qué escaneos 3D hay declarados y cuáles faltan en disco |
+| `npm run models:search` | Busca escaneos en la API abierta del Smithsonian |
+| `npm run models:fetch` | Descarga los `.glb` declarados en el corpus |
 
 ## Estructura
 
@@ -83,8 +91,10 @@ src/
 ├── lib/
 │   ├── schemas/           # contrato Zod de una pieza
 │   └── monedas.ts         # carga + validación en tiempo de build
-├── components/            # CoinViewer (3D), CoinFace, CoinCard
-├── scripts/relieve.ts     # shader WebGL
+├── components/            # CoinViewer, CoinFace, CoinCard, CoinModel3D
+├── scripts/
+│   ├── relieve.ts         # shader WebGL de relieve
+│   └── modelo3d.ts        # visor glTF con three.js
 ├── pages/
 │   ├── index.astro        # portada
 │   ├── tipos.astro        # denominaciones del periodo y equivalencias
@@ -123,6 +133,30 @@ con las fuentes clasificadas por licencia. En resumen: Wikimedia Commons (donaci
 BY-SA), Smithsonian, Met, Cleveland y Yale son libres sin condiciones; Münzkabinett Berlin y el
 British Museum son excelentes pero **no comerciales**; y las casas de subastas y sus agregadores
 no se usan. Toda imagen incorporada aparece listada en `/creditos`.
+
+## Los escaneos tridimensionales
+
+Opcionales y minoritarios: muy pocas monedas romanas están escaneadas con licencia libre. Cuando
+una pieza declara `modelo3d` **y** el `.glb` está en disco, la ficha muestra una pestaña adicional
+con el modelo real; si falta cualquiera de las dos cosas, la ficha se queda con el visor de
+siempre y no aparece ninguna pestaña vacía.
+
+```bash
+npm run models:report                                   # qué hay declarado
+SMITHSONIAN_API_KEY=... npm run models:search           # buscar en Smithsonian Open Access
+npm run models:fetch                                    # descargar los .glb
+```
+
+La clave de la API se pide gratis en [api.data.gov](https://api.data.gov/signup/) y va por
+entorno, nunca en el repositorio.
+
+**Advertencia sobre la cobertura:** la National Numismatic Collection pertenece al National
+Museum of American History, y su programa de digitalización 3D está muy escorado hacia moneda
+estadounidense. Cuántas de nuestras 53 piezas romanas tienen escaneo es algo que no se sabrá
+hasta consultar la API. El corpus está preparado para cualquier número, incluido cero.
+
+Los modelos siguen exactamente la misma regla de procedencia que las fotografías:
+`validate:images` bloquea cualquier `.glb` en disco que no declare origen y licencia.
 
 ## Referencias
 

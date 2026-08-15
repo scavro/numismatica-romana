@@ -29,6 +29,16 @@ fundacion legendaria de Roma a la muerte de Augusto. Sitio Astro estatico, sin f
   validador `validate:images` lo comprueba y falla si detecta un fichero sin procedencia.
 - No incorporar imagenes de casas de subastas con derechos reservados.
 
+## Reglas sobre modelos 3D
+
+- `modelo3d` es opcional y minoritario por diseno. La ficha solo muestra la pestania de escaneo
+  si el `.glb` existe realmente en disco: nunca una pestania que lleve a un hueco vacio.
+- Los modelos siguen la misma regla de procedencia que las imagenes. Un `.glb` en disco sin
+  `origen` y sin licencia declarada hace fallar `validate:images`.
+- Solo escaneos reales. **No generar geometria de moneda**: un modelo inventado presentado como
+  escaneo es una falsificacion, no una ilustracion.
+- three.js se carga siempre con `import()` dinamico, para que las fichas sin modelo no lo paguen.
+
 ## Reglas tecnicas
 
 - El corpus se valida en tiempo de build (`src/lib/monedas.ts`). Un JSON que no cumpla el

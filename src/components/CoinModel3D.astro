@@ -1,0 +1,136 @@
+---
+/**
+ * Panel del escaneo tridimensional real.
+ *
+ * Solo se renderiza si el fichero .glb existe en `public/` en el momento del
+ * build. Si el corpus declara un modelo pero todavia no se ha descargado, este
+ * componente no emite nada y la ficha se queda con el visor de siempre: mejor
+ * ausencia que un hueco roto.
+ */
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import type { Modelo3D } from "../lib/schemas/coin.schema";
+
+type Props = { modelo: Modelo3D; nombre: string };
+const { modelo, nombre } = Astro.props;
+
+const hayFichero = existsSync(join(process.cwd(), "public", modelo.src));
+---
+
+{
+  hayFichero && (
+    <figure class="modelo3d" data-modelo3d data-src={modelo.src}>
+      <div class="modelo3d__lienzo" data-lienzo role="img" aria-label={modelo.descripcion}>
+        <p class="modelo3d__estado" data-estado>Cargando el escaneo…</p>
+      </div>
+
+      <figcaption class="modelo3d__pie">
+        <p class="nr-eyebrow">Escaneo tridimensional</p>
+        <p class="modelo3d__ayuda">
+          Arrastra para orbitar alrededor de la pieza. Rueda para acercar.
+        </p>
+        <p class="nr-meta">
+          {modelo.institucion} · {modelo.licencia}
+          {modelo.referencia && (
+            <>
+              {" · "}
+              <a href={modelo.referencia} rel="noopener noreferrer" target="_blank">
+                Ficha del objeto
+              </a>
+            </>
+          )}
+        </p>
+        <p class="sr-only">{`Modelo tridimensional de ${nombre}. ${modelo.credito}`}</p>
+      </figcaption>
+    </figure>
+  )
+}
+
+<style>
+  .modelo3d {
+    margin: 0;
+    display: grid;
+    gap: 14px;
+  }
+
+  .modelo3d__lienzo {
+    position: relative;
+    aspect-ratio: 1;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(ellipse at 50% 35%, rgba(201, 162, 39, 0.09), transparent 70%);
+    border: 1px solid var(--nr-border);
+    border-radius: var(--nr-radius-lg);
+    overflow: hidden;
+    cursor: grab;
+    touch-action: none;
+  }
+
+  .modelo3d__lienzo:active {
+    cursor: grabbing;
+  }
+
+  .modelo3d__lienzo :global(canvas) {
+    display: block;
+  }
+
+  .modelo3d__estado {
+    margin: 0;
+    font-family: var(--nr-font-sans);
+    font-size: 0.74rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--nr-text-muted);
+  }
+
+  .modelo3d__estado[hidden] {
+    display: none;
+  }
+
+  .modelo3d__pie {
+    display: grid;
+    gap: 4px;
+    text-align: center;
+  }
+
+  .modelo3d__ayuda {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--nr-text-soft);
+  }
+</style>
+
+<script>
+  import { montarModelo } from "../scripts/modelo3d";
+
+  for (const figura of document.querySelectorAll<HTMLElement>("[data-modelo3d]")) {
+    const lienzo = figura.querySelector<HTMLElement>("[data-lienzo]");
+    const estado = figura.querySelector<HTMLElement>("[data-estado]");
+    const src = figura.dataset.src;
+    if (!lienzo || !src) continue;
+
+    // El escaneo pesa: no se carga hasta que el usuario se acerca a el.
+    const observador = new IntersectionObserver(
+      (entradas) => {
+        if (!entradas.some((e) => e.isIntersecting)) return;
+        observador.disconnect();
+
+        void montarModelo(lienzo, src, {
+          alSuceder(fase) {
+            if (!estado) return;
+            if (fase === "listo") {
+              estado.hidden = true;
+            } else if (fase === "error") {
+              estado.hidden = false;
+              estado.textContent = "No se ha podido cargar el escaneo";
+            }
+          }
+        });
+      },
+      { rootMargin: "300px" }
+    );
+
+    observador.observe(figura);
+  }
+</script>

@@ -1,7 +1,8 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CoinViewer from "../../components/CoinViewer.astro";
-import { monedas, bloquePorId, formatearAnio } from "../../lib/monedas";
+import CoinModel3D from "../../components/CoinModel3D.astro";
+import { monedas, bloquePorId, formatearAnio, tieneModelo3d } from "../../lib/monedas";
 import type { Coin } from "../../lib/schemas/coin.schema";
 
 export function getStaticPaths() {
@@ -17,6 +18,8 @@ const bloque = bloquePorId(moneda.bloque);
 const indice = monedas.findIndex((m) => m.id === moneda.id);
 const anterior = indice > 0 ? monedas[indice - 1] : undefined;
 const siguiente = indice < monedas.length - 1 ? monedas[indice + 1] : undefined;
+
+const hayModelo = tieneModelo3d(moneda);
 
 // El metal ya tiene su propio chip con color: no se repite como etiqueta.
 const etiquetasVisibles = moneda.etiquetas.filter((e) => e !== moneda.metal).slice(0, 6);
@@ -81,7 +84,42 @@ const filas: { clave: string; valor: string }[] = [
 
     <div class="ficha__cuerpo">
       <div class="ficha__visor">
-        <CoinViewer moneda={moneda} tamano={340} />
+        {
+          hayModelo && moneda.modelo3d ? (
+            <div class="visor" data-visor>
+              <div class="visor__pestanias" role="tablist" aria-label="Modo de visualizacion">
+                <button
+                  class="visor__pestania"
+                  role="tab"
+                  type="button"
+                  data-panel="caras"
+                  aria-selected="true"
+                >
+                  Anverso y reverso
+                </button>
+                <button
+                  class="visor__pestania"
+                  role="tab"
+                  type="button"
+                  data-panel="escaneo"
+                  aria-selected="false"
+                >
+                  Escaneo 3D
+                </button>
+              </div>
+
+              <div class="visor__panel" data-panel-contenido="caras">
+                <CoinViewer moneda={moneda} tamano={320} />
+              </div>
+
+              <div class="visor__panel" data-panel-contenido="escaneo" hidden>
+                <CoinModel3D modelo={moneda.modelo3d} nombre={moneda.nombre} />
+              </div>
+            </div>
+          ) : (
+            <CoinViewer moneda={moneda} tamano={340} />
+          )
+        }
       </div>
 
       <div class="ficha__datos">
@@ -232,6 +270,48 @@ const filas: { clave: string; valor: string }[] = [
     }
   }
 
+  .visor {
+    width: 100%;
+    display: grid;
+    gap: 18px;
+  }
+
+  .visor__pestanias {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .visor__pestania {
+    font-family: var(--nr-font-sans);
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 7px 14px;
+    border: 1px solid var(--nr-border);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.02);
+    color: var(--nr-text-muted);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .visor__pestania:hover {
+    color: var(--nr-text);
+    border-color: var(--nr-border-strong);
+  }
+
+  .visor__pestania[aria-selected="true"] {
+    color: var(--nr-gold-soft);
+    border-color: var(--nr-border-gold);
+    background: rgba(201, 162, 39, 0.1);
+  }
+
+  .visor__panel[hidden] {
+    display: none;
+  }
+
   .ficha__visor {
     display: flex;
     justify-content: center;
@@ -326,3 +406,22 @@ const filas: { clave: string; valor: string }[] = [
     margin-left: auto;
   }
 </style>
+
+<script>
+  for (const visor of document.querySelectorAll<HTMLElement>("[data-visor]")) {
+    const pestanias = [...visor.querySelectorAll<HTMLButtonElement>(".visor__pestania")];
+    const paneles = [...visor.querySelectorAll<HTMLElement>("[data-panel-contenido]")];
+
+    for (const pestania of pestanias) {
+      pestania.addEventListener("click", () => {
+        const objetivo = pestania.dataset.panel;
+        for (const otra of pestanias) {
+          otra.setAttribute("aria-selected", String(otra === pestania));
+        }
+        for (const panel of paneles) {
+          panel.hidden = panel.dataset.panelContenido !== objetivo;
+        }
+      });
+    }
+  }
+</script>

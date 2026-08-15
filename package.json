@@ -15,16 +15,21 @@
     "validate:images": "tsx scripts/validate-images.ts",
     "images:resolve": "tsx scripts/resolve-images.ts",
     "images:fetch": "tsx scripts/fetch-images.ts",
-    "images:report": "tsx scripts/fetch-images.ts --report"
+    "images:report": "tsx scripts/fetch-images.ts --report",
+    "models:report": "tsx scripts/fetch-models.ts --report",
+    "models:search": "tsx scripts/fetch-models.ts --search",
+    "models:fetch": "tsx scripts/fetch-models.ts"
   },
   "dependencies": {
     "astro": "^6.4.2",
     "tailwindcss": "^3.4.17",
+    "three": "^0.171.0",
     "zod": "^3.25.76"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
     "@types/node": "^22.10.2",
+    "@types/three": "^0.171.0",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.5.15",
     "sharp": "^0.34.2",

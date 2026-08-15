@@ -85,6 +85,23 @@ export const ImagenSchema = z.object({
   alt: z.string().min(15).max(300)
 });
 
+/**
+ * Modelo tridimensional real de la pieza, escaneado por fotogrametria.
+ *
+ * Es opcional y sera minoritario: muy pocas monedas romanas estan escaneadas
+ * con licencia libre. Cuando existe, sustituye al volteo simulado por la
+ * geometria de verdad. Cuando no, el visor de siempre sigue funcionando.
+ */
+export const Modelo3DSchema = z.object({
+  src: z.string().regex(/^\/assets\/modelos\/[a-z0-9-]+\.glb$/),
+  origen: z.string().url().nullable(),
+  referencia: z.string().url().nullable(),
+  institucion: z.string().min(2).max(120),
+  licencia: z.enum(LICENCIAS),
+  credito: z.string().min(2).max(200),
+  descripcion: z.string().min(15).max(300)
+});
+
 export const MitoSchema = z.object({
   titulo: z.string().min(3).max(90),
   texto: z.string().min(80).max(1200)
@@ -135,6 +152,8 @@ export const CoinSchema = z.object({
     anverso: ImagenSchema,
     reverso: ImagenSchema
   }),
+  /** Escaneo tridimensional real, cuando existe con licencia libre. */
+  modelo3d: Modelo3DSchema.nullable().default(null),
   etiquetas: z.array(z.string().min(2).max(40)).min(1).max(12),
   revision: z.enum(REVISIONES),
   notaRevision: z.string().max(400).optional()
@@ -146,3 +165,4 @@ export type Coin = z.infer<typeof CoinSchema>;
 export type Bloque = (typeof BLOQUES)[number];
 export type Metal = (typeof METALES)[number];
 export type Imagen = z.infer<typeof ImagenSchema>;
+export type Modelo3D = z.infer<typeof Modelo3DSchema>;
